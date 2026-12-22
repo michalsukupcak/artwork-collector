@@ -1,7 +1,15 @@
 package io.github.michalsukupcak.artworkcollector
 
 import android.content.ClipboardManager
+import androidx.activity.compose.setContent
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.requiredSize
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Modifier
 import androidx.compose.ui.test.assertIsDisplayed
+import androidx.compose.ui.test.doubleClick
 import androidx.compose.ui.test.hasContentDescription
 import androidx.compose.ui.test.hasScrollToNodeAction
 import androidx.compose.ui.test.hasText
@@ -14,16 +22,22 @@ import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
-import androidx.compose.ui.test.swipeLeft
-import androidx.compose.ui.test.doubleClick
 import androidx.compose.ui.test.performTouchInput
+import androidx.compose.ui.test.swipeLeft
+import androidx.compose.ui.unit.DpSize
+import androidx.compose.ui.unit.dp
+import androidx.lifecycle.ViewModelProvider
 import com.github.takahirom.roborazzi.captureRoboImage
+import io.github.michalsukupcak.artworkcollector.data.Status
+import io.github.michalsukupcak.artworkcollector.ui.LumenTheme
+import io.github.michalsukupcak.artworkcollector.ui.ViewerScreen
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
 import org.junit.Rule
 import org.junit.Test
 import org.junit.runner.RunWith
 import org.robolectric.RobolectricTestRunner
+import org.robolectric.RuntimeEnvironment
 import org.robolectric.annotation.Config
 import org.robolectric.annotation.GraphicsMode
 
@@ -103,6 +117,39 @@ class ScreensTest {
         rule.onNodeWithContentDescription("Close").assertIsDisplayed()
         rule.onNodeWithContentDescription("Close").performClick()
         rule.onNodeWithContentDescription("Select The Bard").assertIsDisplayed()
+    }
+
+    /** While the phone turns, Android can briefly give the picture no room at all. */
+    @Test fun viewerKeepsItsPlaceWhenSqueezed() {
+        waitFor("Fourteen painters")
+        val works = ViewModelProvider(rule.activity)[AppViewModel::class.java].collection!!.works("john-martin", Status.Browsing)
+        var size by mutableStateOf(DpSize(400.dp, 800.dp))
+        rule.runOnUiThread {
+            rule.activity.setContent { LumenTheme { Box(Modifier.requiredSize(size)) { ViewerScreen(works, 16, emptyList(), {}, {}, {}) } } }
+        }
+        rule.onNodeWithText("17 of 61").assertExists()
+        for (squeezed in listOf(DpSize(0.dp, 800.dp), DpSize(400.dp, 0.dp), DpSize(0.dp, 0.dp))) {
+            size = squeezed
+            rule.waitForIdle()
+            size = DpSize(800.dp, 400.dp)
+            rule.waitForIdle()
+            rule.onNodeWithText("17 of 61").assertExists()
+        }
+    }
+
+    /** Turning the phone keeps the same work open. */
+    @Test fun viewerKeepsItsPlaceWhenTurned() {
+        openMartin()
+        list().performScrollToNode(hasContentDescription("Select The Bard"))
+        tap("The Bard")
+        waitFor("17 of 61")
+        for (turn in listOf("w891dp-h411dp-land", PHONE, "w891dp-h411dp-land")) {
+            RuntimeEnvironment.setQualifiers(turn)
+            rule.activityRule.scenario.recreate()
+            waitFor(" of 61")
+            rule.onNodeWithText("17 of 61").assertExists()
+        }
+        shot("viewer-landscape")
     }
 
     @Test fun galleryAndTimelines() {

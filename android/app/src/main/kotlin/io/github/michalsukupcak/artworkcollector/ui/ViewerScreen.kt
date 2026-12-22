@@ -33,6 +33,7 @@ import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.pager.HorizontalPager
 import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.verticalScroll
 import androidx.compose.material3.MaterialTheme
@@ -88,9 +89,10 @@ fun ViewerScreen(
     val work = works[pager.currentPage.coerceIn(works.indices)]
 
     val stage = @Composable { modifier: Modifier ->
-        Box(modifier) {
+        BoxWithConstraints(modifier) {
             Glow(work.thumb, strength = .3f, background = Color.Black)
-            HorizontalPager(pager, Modifier.fillMaxSize(), key = { works[it].id }, userScrollEnabled = !zoomed, beyondViewportPageCount = 1) { page ->
+            // With no room at all, which can happen for a moment while the phone turns, a pager runs on to its last page.
+            if (constraints.maxWidth > 0 && constraints.maxHeight > 0) HorizontalPager(pager, Modifier.fillMaxSize(), key = { works[it].id }, userScrollEnabled = !zoomed, beyondViewportPageCount = 1) { page ->
                 ZoomablePicture(
                     works[page], active = page == pager.currentPage,
                     onZoomed = { if (page == pager.currentPage) zoomed = it }, onTap = { controls = !controls }, onDismiss = onBack,
@@ -130,7 +132,13 @@ private fun TopRow(work: Work, page: Int, count: Int, selected: Boolean, details
     Arrangement.spacedBy(8.dp), Alignment.CenterVertically,
 ) {
     RoundButton(Icons.Close, "Close", onBack)
-    Text("${page + 1} of $count", Modifier.weight(1f).padding(start = 4.dp), style = MaterialTheme.typography.labelLarge)
+    Box(Modifier.weight(1f)) {
+        Text(
+            "${page + 1} of $count",
+            Modifier.background(MaterialTheme.colorScheme.surfaceContainerHigh.copy(alpha = .8f), CircleShape).padding(horizontal = 12.dp, vertical = 6.dp),
+            style = MaterialTheme.typography.labelLarge,
+        )
+    }
     if (work.status == Status.Browsing) RoundButton(Icons.Check, if (selected) "Remove from selection" else "Select", onSelect, active = selected)
     RoundButton(Icons.Info, "Details", onDetails, active = details)
 }
