@@ -14,6 +14,9 @@ import androidx.compose.ui.test.onRoot
 import androidx.compose.ui.test.performClick
 import androidx.compose.ui.test.performScrollToNode
 import androidx.compose.ui.test.performTextInput
+import androidx.compose.ui.test.swipeLeft
+import androidx.compose.ui.test.doubleClick
+import androidx.compose.ui.test.performTouchInput
 import com.github.takahirom.roborazzi.captureRoboImage
 import org.junit.Assert.assertEquals
 import org.junit.Assert.assertTrue
@@ -87,6 +90,17 @@ class ScreensTest {
         tap("The Bard")
         waitFor("Open full-size original")
         shot("viewer")
+        val picture = rule.onAllNodes(hasContentDescription("The Bard, John Martin", substring = true)).onFirst()
+        picture.performTouchInput { doubleClick() }
+        shot("viewer-zoomed")
+        // While zoomed, a drag moves the picture instead of turning the page or closing it.
+        picture.performTouchInput { swipeLeft() }
+        rule.onNodeWithText("17 of 61").assertExists()
+        picture.performTouchInput { doubleClick() }
+        rule.waitForIdle()
+        picture.performTouchInput { swipeLeft() }
+        waitFor("18 of 61")
+        rule.onNodeWithContentDescription("Close").assertIsDisplayed()
         rule.onNodeWithContentDescription("Close").performClick()
         rule.onNodeWithContentDescription("Select The Bard").assertIsDisplayed()
     }
