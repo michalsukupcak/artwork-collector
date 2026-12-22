@@ -85,7 +85,7 @@ public class MainActivity extends Activity {
         text.setPadding(0, 0, 0, gap);
         Button retry = new Button(this);
         retry.setText(R.string.retry);
-        retry.setOnClickListener(v -> web.reload());
+        retry.setOnClickListener(v -> reload());
         LinearLayout.LayoutParams wrap = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.WRAP_CONTENT, LinearLayout.LayoutParams.WRAP_CONTENT);
         box.addView(text, new LinearLayout.LayoutParams(wrap));
@@ -101,6 +101,12 @@ public class MainActivity extends Activity {
     public void onBackPressed() {
         if (web.canGoBack()) web.goBack();
         else super.onBackPressed();
+    }
+
+    // Reset here and not in onPageStarted, which can come after the error it belongs to.
+    private void reload() {
+        failed = false;
+        web.reload();
     }
 
     @Override
@@ -119,7 +125,7 @@ public class MainActivity extends Activity {
     protected void onStart() {
         super.onStart();
         // The page reads the collection once, so pick up new works after a long break.
-        if (leftAt > 0 && SystemClock.elapsedRealtime() - leftAt > REFRESH_AFTER_MS) web.reload();
+        if (leftAt > 0 && SystemClock.elapsedRealtime() - leftAt > REFRESH_AFTER_MS) reload();
     }
 
     @Override
@@ -141,11 +147,6 @@ public class MainActivity extends Activity {
                 }
             }
             return true;
-        }
-
-        @Override
-        public void onPageStarted(WebView view, String url, android.graphics.Bitmap icon) {
-            failed = false;
         }
 
         @Override
