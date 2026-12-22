@@ -20,6 +20,7 @@ jobs:
         with:
           distribution: temurin
           java-version: 17
+          cache: gradle
       - run: ./gradlew --no-daemon lintRelease assembleRelease
         working-directory: android
       - uses: actions/upload-artifact@v7
