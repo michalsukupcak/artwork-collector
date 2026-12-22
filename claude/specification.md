@@ -4,6 +4,8 @@ The Artwork Collector app, agreed 2026-12-14. This doc says what the app does an
 
 **The app:** "Artwork Collector", https://michalsukupcak.github.io/artwork-collector/ (built 2026-12-14 as a Claude artifact, moved to this repository on 2026-12-22).
 
+**The Android app** (native since 2026-12-22): the same collection, pages and selection requests in a native app, with a Share button beside Copy and the whole collection available offline. How it is built is in `claude/architecture.md`.
+
 ## Principles
 - A personal app for browsing artworks by favorite artists. Painters for now; more artists and kinds of art may come later.
 - **The app is read-only.** Claude makes every change (adding artists, adding works, moving works to Gallery) when the owner asks in chat.

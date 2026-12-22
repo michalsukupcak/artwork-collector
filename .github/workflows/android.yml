@@ -19,9 +19,9 @@ jobs:
       - uses: actions/setup-java@v6
         with:
           distribution: temurin
-          java-version: 17
+          java-version: 21
           cache: gradle
-      - run: ./gradlew --no-daemon lintRelease assembleRelease
+      - run: ./gradlew --no-daemon testDebugUnitTest lintRelease assembleRelease
         working-directory: android
       - uses: actions/upload-artifact@v7
         with:

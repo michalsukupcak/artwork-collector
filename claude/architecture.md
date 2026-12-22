@@ -47,10 +47,14 @@ The site and this repository are public, so every published picture needs a `sou
 - **Not without the owner's decision:** anything else, such as non-commercial or no-derivatives licences, and museum or auction sites that state no licence. Keep the record with `licence: "unconfirmed"` and no picture, and look for the same painting on Wikimedia Commons. If the owner decides to publish it anyway, add `approved` (the date) to `source`. The owner did so on 2026-12-22 for the 79 pictures the app already had; that covers only those thumbnails, not new works or Gallery pictures.
 
 ## Android app
-`android/` is a small app with no libraries: one activity that shows the live site full screen. New works therefore appear without a new version of the app. It opens other sites in the browser, Back moves through the pages, and it reloads after six hours in the background. Offline it shows what the service worker kept.
-- `.github/workflows/android.yml` builds and lints it and keeps an unsigned APK. Raise `versionCode` and `versionName` in `android/app/build.gradle` for every new version.
+`android/` is a native app in Kotlin and Jetpack Compose. It shows no web page: it reads `data/collection.json` and the pictures from the live site and draws its own screens. New works therefore appear without a new version of the app.
+- The app has its own copy of the site's behaviour. When you change a record field, a sort order, the request text or a page on the site, change the app too: fields in `data/Models.kt`; search, sorting, timelines and request text in `data/ArtCollection.kt`; screens in `ui/`. Fields the app doesn't know are ignored.
+- It keeps the last collection file, and up to 512 MB of pictures, on the device for use offline. It checks for changes when it opens and after an hour in the background. On an unmetered network it downloads every thumbnail.
+- The site's address is `SITE` in `data/Models.kt`.
+- `./gradlew testDebugUnitTest` checks the logic and walks through every screen, using this repository's own records and thumbnails. `./gradlew recordRoborazziDebug` also saves pictures of the screens in `android/app/build/shots/`.
+- `.github/workflows/android.yml` tests, lints and builds it and keeps an unsigned APK. Raise `versionCode` and `versionName` in `android/app/build.gradle.kts` for every new version.
 - The signing key is not in this repository. The owner's project files hold it (`android-signing/`), and the signed APKs (`android/`). Sign with `zipalign -f -p 4` and then `apksigner sign`. An update only installs over the old version if it has the same key.
-- The app needs a new version only when `android/` changes. The app's address is fixed in `MainActivity.java`.
+- The typeface is Figtree, under the licence in `android/FIGTREE-OFL.txt`.
 
 ## Page addresses
 `#artists`, `#artist--john-martin`, `#artist--john-martin--gallery`, `#artist--john-martin--hidden`, `#work--john-martin--the-deluge`, `#gallery`, `#timeline`, `#timeline--john-martin`. The older `#/artist/john-martin` form is rewritten.
