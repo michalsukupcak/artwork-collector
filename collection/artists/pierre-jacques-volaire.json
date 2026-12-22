@@ -477,12 +477,18 @@
     "imageUrl": "https://uploads3.wikiart.org/00387/images/pierre-jacques-volaire/4bb7bd62-79d9-4660-8d67-41b3c7d3972a-1024.jpg",
     "pageUrl": "https://www.wikiart.org/en/pierre-jacques-volaire/view-of-gaiola",
     "site": "WikiArt",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "View of Gaiola",
-   "year": "c. 1770–90"
+   "year": "c. 1770–90",
+   "thumb": {
+    "path": "pierre-jacques-volaire/view-of-gaiola/thumb.webp",
+    "w": 500,
+    "h": 333
+   }
   },
   "view-of-the-eruption-of-mount-vesuvius": {
    "addedAt": "2026-12-21",
@@ -579,12 +585,18 @@
     "imageUrl": "https://uploads4.wikiart.org/00387/images/pierre-jacques-volaire/h0027-l41079072.jpg",
     "pageUrl": "https://www.wikiart.org/en/pierre-jacques-volaire/mount-vesuvius-erupting-by-night-seen-from-the-atrio-del-cavallo-with-spectators-in-the-foreground-a",
     "site": "WikiArt",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "volcano",
    "title": "Mount Vesuvius Erupting by Night, Seen from the Atrio del Cavallo",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "pierre-jacques-volaire/mount-vesuvius-erupting-seen-from-the-atrio-del-cavallo/thumb.webp",
+    "w": 500,
+    "h": 313
+   }
   },
   "castaways-on-the-sea": {
    "addedAt": "2026-12-21",
@@ -616,12 +628,18 @@
     "imageUrl": "https://galerieheim.com/medias/volaire-eruption-of-mount-vesuvius.jpg",
     "pageUrl": "https://galerieheim.com/en/stock/the-eruption-of-mount-vesuvius-from-he-atrio-del-cavallo/",
     "site": "Galerie Heim",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "volcano",
    "title": "The Eruption of Mount Vesuvius from the Atrio del Cavallo",
-   "year": "c. 1780"
+   "year": "c. 1780",
+   "thumb": {
+    "path": "pierre-jacques-volaire/the-eruption-of-mount-vesuvius-from-the-atrio-del-cavallo/thumb.webp",
+    "w": 500,
+    "h": 230
+   }
   },
   "shipwreck-stockholm": {
    "addedAt": "2026-12-21",
@@ -743,12 +761,18 @@
     "imageUrl": "https://uploads3.wikiart.org/00387/images/pierre-jacques-volaire/h1118-l64322503.jpg",
     "pageUrl": "https://www.wikiart.org/en/pierre-jacques-volaire/incendie-dans-un-port-aux-environs-de-naples",
     "site": "WikiArt",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "nocturne",
    "title": "Fire in a Port near Naples",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "pierre-jacques-volaire/fire-in-a-port-near-naples/thumb.webp",
+    "w": 500,
+    "h": 356
+   }
   },
   "the-hermit": {
    "addedAt": "2026-12-21",
@@ -802,12 +826,18 @@
     "imageUrl": "https://uploads3.wikiart.org/00387/images/pierre-jacques-volaire/h0267-l19243200.jpg",
     "pageUrl": "https://www.wikiart.org/en/pierre-jacques-volaire/harbour-scene-with-boats-and-figures",
     "site": "WikiArt",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "Harbour Scene with Boats and Figures",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "pierre-jacques-volaire/harbour-scene-with-boats-and-figures/thumb.webp",
+    "w": 500,
+    "h": 405
+   }
   },
   "bathing-men": {
    "addedAt": "2026-12-21",
@@ -841,12 +871,18 @@
     "imageUrl": "https://uploads4.wikiart.org/00387/images/pierre-jacques-volaire/h0046-l17353403.jpg",
     "pageUrl": "https://www.wikiart.org/en/pierre-jacques-volaire/view-of-a-mediterranean-shore-with-fishermen",
     "site": "WikiArt",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "View of a Mediterranean Shore with Fishermen",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "pierre-jacques-volaire/view-of-a-mediterranean-shore-with-fishermen/thumb.webp",
+    "w": 500,
+    "h": 323
+   }
   },
   "seacoast-with-ships": {
    "addedAt": "2026-12-21",
@@ -857,12 +893,18 @@
     "imageUrl": "https://sma-search-api.ku.edu/271eaba00a5896ad7d382f6b3cfa5eeedb2599d8ed4071cc8fc9bad7b36fd308/1974.0139.jpg",
     "pageUrl": "https://spencerart.ku.edu/art/collections-online/object/12417",
     "site": "Spencer Museum of Art",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "Seacoast with Ships",
-   "year": "c. 1750–99"
+   "year": "c. 1750–99",
+   "thumb": {
+    "path": "pierre-jacques-volaire/seacoast-with-ships/thumb.webp",
+    "w": 500,
+    "h": 344
+   }
   }
  }
 }

@@ -61,12 +61,18 @@
     "imageUrl": "https://art.nelson-atkins.org/internal/media/dispatcher/30334/full",
     "pageUrl": "https://art.nelson-atkins.org/objects/21199/the-eruption-of-vesuvius",
     "site": "Nelson-Atkins Museum of Art",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "volcano",
    "title": "The Eruption of Vesuvius",
-   "year": "1825"
+   "year": "1825",
+   "thumb": {
+    "path": "sebastian-pether/the-eruption-of-vesuvius/thumb.webp",
+    "w": 500,
+    "h": 359
+   }
   },
   "eruption-of-vesuvius-with-destruction-of-a-roman-city": {
    "addedAt": "2026-12-16",
@@ -161,12 +167,18 @@
     "imageUrl": "https://images1.bonhams.com/image?src=Images%2Flive%2F2022-05%2F11%2F25211802-1-1.jpg",
     "pageUrl": "https://www.bonhams.com/auction/27437/lot/48/sebastian-pether-british-1790-1844-vesuvius-erupting-by-moonlight/",
     "site": "Bonhams",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "volcano",
    "title": "Vesuvius Erupting by Moonlight",
-   "year": "1825"
+   "year": "1825",
+   "thumb": {
+    "path": "sebastian-pether/vesuvius-erupting-by-moonlight/thumb.webp",
+    "w": 500,
+    "h": 341
+   }
   },
   "a-river-landscape-with-a-castle-at-sunrise": {
    "addedAt": "2026-12-16",
@@ -303,12 +315,18 @@
     "imageUrl": "https://framemark.vam.ac.uk/collections/2007BM5223/full/full/0/default.jpg",
     "pageUrl": "https://collections.vam.ac.uk/item/O134321/",
     "site": "Victoria and Albert Museum",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "nocturne",
    "title": "Windsor Castle and Town by Moonlight",
-   "year": "after 1828"
+   "year": "after 1828",
+   "thumb": {
+    "path": "sebastian-pether/windsor-castle-and-town-by-moonlight/thumb.webp",
+    "w": 500,
+    "h": 357
+   }
   },
   "moonlit-lake-with-a-ruined-gothic-church-a-church-and-boatmen": {
    "addedAt": "2026-12-16",

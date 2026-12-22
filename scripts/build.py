@@ -67,8 +67,8 @@ def load():
                     continue
                 if w["status"] == "hidden":
                     errors.append(f"{wid}: hidden but still has {kind}")
-                if not licence or licence == "unconfirmed":
-                    errors.append(f"{wid}: has {kind} but its licence isn't confirmed")
+                if not licence or (licence == "unconfirmed" and not source.get("approved")):
+                    errors.append(f"{wid}: has {kind} but its licence isn't confirmed or approved by the owner")
                 if pic["path"] != f"{wid}/{kind}.webp":
                     errors.append(f"{wid}: {kind} path should be {wid}/{kind}.webp")
                     continue

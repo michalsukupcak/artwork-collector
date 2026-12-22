@@ -275,12 +275,18 @@
     "imageUrl": "https://collections.mfa.org/internal/media/dispatcher/1514142/resize%3Aformat%3Dfull",
     "pageUrl": "https://collections.mfa.org/objects/33665",
     "site": "Museum of Fine Arts, Boston",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "title": "The Seventh Plague of Egypt",
-   "year": "1823"
+   "year": "1823",
+   "thumb": {
+    "path": "john-martin/the-seventh-plague-of-egypt/thumb.webp",
+    "w": 500,
+    "h": 335
+   }
   },
   "macbeth": {
    "addedAt": "2026-12-15",
@@ -354,12 +360,18 @@
     "imageUrl": "https://famsf.emuseum.com/internal/media/dispatcher/163098/full",
     "pageUrl": "https://www.famsf.org/artworks/the-assuaging-of-the-waters",
     "site": "Fine Arts Museums of San Francisco",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "title": "The Assuaging of the Waters",
-   "year": "1840"
+   "year": "1840",
+   "thumb": {
+    "path": "john-martin/the-assuaging-of-the-waters/thumb.webp",
+    "w": 500,
+    "h": 327
+   }
   },
   "the-coronation-of-queen-victoria": {
    "addedAt": "2026-12-15",
@@ -370,12 +382,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N05/N05753_10.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/martin-the-coronation-of-queen-victoria-n05753",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "history",
    "title": "The Coronation of Queen Victoria",
-   "year": "1839"
+   "year": "1839",
+   "thumb": {
+    "path": "john-martin/the-coronation-of-queen-victoria/thumb.webp",
+    "w": 392,
+    "h": 500
+   }
   },
   "the-last-man": {
    "addedAt": "2026-12-15",
@@ -386,12 +404,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/NML/WARG/NML_WARG_WAG_2680-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/the-last-man-97626",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "The Last Man",
-   "year": "1849"
+   "year": "1849",
+   "thumb": {
+    "path": "john-martin/the-last-man/thumb.webp",
+    "w": 500,
+    "h": 309
+   }
   },
   "christ-stilleth-the-tempest": {
    "addedAt": "2026-12-15",
@@ -402,12 +426,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/NY/YAG/NY_YAG_YORAG_PIC013-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/christ-stilleth-the-tempest-8156",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "title": "Christ Stilleth the Tempest",
-   "year": "1852"
+   "year": "1852",
+   "thumb": {
+    "path": "john-martin/christ-stilleth-the-tempest/thumb.webp",
+    "w": 500,
+    "h": 330
+   }
   },
   "the-celestial-city-and-the-river-of-bliss": {
    "addedAt": "2026-12-15",
@@ -460,12 +490,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/TWMS/LAG/TWMS_LAG_TWCMS_C6977-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/arthur-and-aegle-in-the-happy-valley-36239",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "Arthur and Aegle in the Happy Valley",
-   "year": "1849"
+   "year": "1849",
+   "thumb": {
+    "path": "john-martin/arthur-and-aegle-in-the-happy-valley/thumb.webp",
+    "w": 500,
+    "h": 333
+   }
   },
   "adams-first-sight-of-eve": {
    "addedAt": "2026-12-15",
@@ -476,12 +512,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/GL/GM/GL_GM_2570-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/adams-first-sight-of-eve-85164",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "Adam's First Sight of Eve",
-   "year": "1812"
+   "year": "1812",
+   "thumb": {
+    "path": "john-martin/adams-first-sight-of-eve/thumb.webp",
+    "w": 500,
+    "h": 339
+   }
   },
   "clytie": {
    "addedAt": "2026-12-15",
@@ -492,12 +534,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/TWMS/LAG/TWMS_LAG_TWCMS_C6979-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/clytie-36313",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "Clytie",
-   "year": "1814"
+   "year": "1814",
+   "thumb": {
+    "path": "john-martin/clytie/thumb.webp",
+    "w": 500,
+    "h": 329
+   }
   },
   "ruins-of-an-ancient-city": {
    "addedAt": "2026-12-15",
@@ -508,12 +556,18 @@
     "imageUrl": "https://openaccess-cdn.clevelandart.org/1981.13/1981.13_print.jpg",
     "pageUrl": "https://clevelandart.org/art/1981.13",
     "site": "Cleveland Museum of Art",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "architecture",
    "title": "Ruins of an Ancient City",
-   "year": "c. 1810–20"
+   "year": "c. 1810–20",
+   "thumb": {
+    "path": "john-martin/ruins-of-an-ancient-city/thumb.webp",
+    "w": 500,
+    "h": 402
+   }
   },
   "the-expulsion-of-adam-and-eve-from-paradise": {
    "addedAt": "2026-12-15",
@@ -524,12 +578,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/TWMS/LAG/TWMS_LAG_TWCMS_C6978-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/the-expulsion-of-adam-and-eve-from-paradise-37061",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "title": "The Expulsion of Adam and Eve from Paradise",
-   "year": "1823–27"
+   "year": "1823–27",
+   "thumb": {
+    "path": "john-martin/the-expulsion-of-adam-and-eve-from-paradise/thumb.webp",
+    "w": 500,
+    "h": 344
+   }
   },
   "alpheus-and-arethusa": {
    "addedAt": "2026-12-15",
@@ -582,12 +642,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/CSF/FIFE/CSF_FIFE_KIRMG_17-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/adam-and-eve-entertaining-the-angel-raphael-124745",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "Adam and Eve Entertaining the Angel Raphael",
-   "year": "1823"
+   "year": "1823",
+   "thumb": {
+    "path": "john-martin/adam-and-eve-entertaining-the-angel-raphael/thumb.webp",
+    "w": 500,
+    "h": 330
+   }
   },
   "adam-listening-to-the-voice-of-god-the-almighty": {
    "addedAt": "2026-12-15",
@@ -598,12 +664,18 @@
     "imageUrl": "https://framemark.vam.ac.uk/collections/2006BH7722/full/max/0/default.jpg",
     "pageUrl": "https://collections.vam.ac.uk/item/O124036/",
     "site": "Victoria and Albert Museum",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "Adam Listening to the Voice of God the Almighty",
-   "year": "c. 1823–27"
+   "year": "c. 1823–27",
+   "thumb": {
+    "path": "john-martin/adam-listening-to-the-voice-of-god-the-almighty/thumb.webp",
+    "w": 500,
+    "h": 342
+   }
   },
   "fall-of-the-rebel-angels": {
    "addedAt": "2026-12-15",
@@ -635,12 +707,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/LW/RDHF/LW_RDHF_2011_5050_10116-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/marcus-curtius-230228",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "history",
    "title": "Marcus Curtius",
-   "year": "1827"
+   "year": "1827",
+   "thumb": {
+    "path": "john-martin/marcus-curtius/thumb.webp",
+    "w": 500,
+    "h": 318
+   }
   },
   "battle-scene-the-fire-worshippers": {
    "addedAt": "2026-12-15",
@@ -651,12 +729,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/PTB/TORRE/PTB_TORRE_A68-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/battle-scene-the-fire-worshippers-146203",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "Battle Scene: The Fire-Worshippers",
-   "year": "1837"
+   "year": "1837",
+   "thumb": {
+    "path": "john-martin/battle-scene-the-fire-worshippers/thumb.webp",
+    "w": 500,
+    "h": 393
+   }
   },
   "diogenes-throwing-away-his-cup": {
    "addedAt": "2026-12-15",
@@ -688,12 +772,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/NTV/HG/NTV_HG_017-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/alexander-and-diogenes-56807",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "history",
    "title": "Alexander and Diogenes",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "john-martin/alexander-and-diogenes/thumb.webp",
+    "w": 500,
+    "h": 322
+   }
   },
   "jonah-preaching-before-nineveh": {
    "addedAt": "2026-12-15",
@@ -704,12 +794,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/NTV/HG/NTV_HG_016-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/jonah-preaching-before-nineveh-56806",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "title": "Jonah Preaching before Nineveh",
-   "year": "c. 1840"
+   "year": "c. 1840",
+   "thumb": {
+    "path": "john-martin/jonah-preaching-before-nineveh/thumb.webp",
+    "w": 500,
+    "h": 366
+   }
   },
   "edwin-and-angelina": {
    "addedAt": "2026-12-15",
@@ -720,12 +816,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/TWMS/LAG/TWMS_LAG_TWCMS_C6981-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/edwin-and-angelina-36384",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "Edwin and Angelina",
-   "year": "1816"
+   "year": "1816",
+   "thumb": {
+    "path": "john-martin/edwin-and-angelina/thumb.webp",
+    "w": 500,
+    "h": 329
+   }
   },
   "an-arcadian-landscape": {
    "addedAt": "2026-12-15",
@@ -757,12 +859,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/NML/WARG/NML_WARG_WAG_3105-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/landscape-composition-97971",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "Landscape Composition",
-   "year": "1823"
+   "year": "1823",
+   "thumb": {
+    "path": "john-martin/landscape-composition/thumb.webp",
+    "w": 500,
+    "h": 313
+   }
   },
   "view-of-the-river-wye-looking-towards-chepstow-castle": {
    "addedAt": "2026-12-15",
@@ -773,12 +881,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/SW/MONMS/SW_MONMS_WT1_21-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/view-of-the-river-wye-looking-towards-chepstow-castle-1199630",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "View of the River Wye Looking Towards Chepstow Castle",
-   "year": "1844"
+   "year": "1844",
+   "thumb": {
+    "path": "john-martin/view-of-the-river-wye-looking-towards-chepstow-castle/thumb.webp",
+    "w": 500,
+    "h": 210
+   }
   },
   "the-isle-of-man": {
    "addedAt": "2026-12-15",
@@ -789,12 +903,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/ASH/ASHM/ASH_ASHM_WA1998_54-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/the-isle-of-man-142336",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "The Isle of Man",
-   "year": "1848–54"
+   "year": "1848–54",
+   "thumb": {
+    "path": "john-martin/the-isle-of-man/thumb.webp",
+    "w": 500,
+    "h": 323
+   }
   },
   "distant-view-of-london": {
    "addedAt": "2026-12-15",
@@ -805,12 +925,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/GL/GM/GL_GM_235-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/distant-view-of-london-85163",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "city view",
    "title": "Distant View of London",
-   "year": "1815"
+   "year": "1815",
+   "thumb": {
+    "path": "john-martin/distant-view-of-london/thumb.webp",
+    "w": 500,
+    "h": 296
+   }
   },
   "kensington-gardens-1815-b1993-30-21": {
    "addedAt": "2026-12-15",
@@ -863,12 +989,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/TWMS/LAG/TWMS_LAG_TWCMS_C6980-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/solitude-36943",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "Solitude",
-   "year": "1843"
+   "year": "1843",
+   "thumb": {
+    "path": "john-martin/solitude/thumb.webp",
+    "w": 500,
+    "h": 275
+   }
   },
   "view-of-the-entrance-of-carisbrooke-castle-isle-of-wight": {
    "addedAt": "2026-12-15",
@@ -879,12 +1011,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/TWMS/LAG/TWMS_LAG_TWCMS_C6982-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/view-of-the-entrance-of-carisbrooke-castle-isle-of-wight-37216",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "architecture",
    "title": "View of the Entrance of Carisbrooke Castle, Isle of Wight",
-   "year": "1815"
+   "year": "1815",
+   "thumb": {
+    "path": "john-martin/view-of-the-entrance-of-carisbrooke-castle-isle-of-wight/thumb.webp",
+    "w": 500,
+    "h": 327
+   }
   },
   "twilight-in-the-woodlands": {
    "addedAt": "2026-12-15",
@@ -895,12 +1033,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/CAM/CCF/CAM_CCF_1502-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/twilight-in-the-woodlands-5010",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "Twilight in the Woodlands",
-   "year": "1850"
+   "year": "1850",
+   "thumb": {
+    "path": "john-martin/twilight-in-the-woodlands/thumb.webp",
+    "w": 500,
+    "h": 246
+   }
   },
   "landscape-view-in-richmond-park": {
    "addedAt": "2026-12-15",
@@ -911,12 +1055,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/CAM/CCF/CAM_CCF_PD_26_1977-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/landscape-view-in-richmond-park-5011",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "Landscape: View in Richmond Park",
-   "year": "1850"
+   "year": "1850",
+   "thumb": {
+    "path": "john-martin/landscape-view-in-richmond-park/thumb.webp",
+    "w": 500,
+    "h": 276
+   }
   },
   "mountain-landscape-with-rocks": {
    "addedAt": "2026-12-15",
@@ -927,12 +1077,18 @@
     "imageUrl": "https://framemark.vam.ac.uk/collections/2006AK9612/full/max/0/default.jpg",
     "pageUrl": "https://collections.vam.ac.uk/item/O80533/",
     "site": "Victoria and Albert Museum",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "mountain",
    "title": "Mountain Landscape with Rocks",
-   "year": "c. 1851"
+   "year": "c. 1851",
+   "thumb": {
+    "path": "john-martin/mountain-landscape-with-rocks/thumb.webp",
+    "w": 500,
+    "h": 348
+   }
   },
   "shore-scene-evening": {
    "addedAt": "2026-12-15",
@@ -943,12 +1099,18 @@
     "imageUrl": "https://framemark.vam.ac.uk/collections/2007BN0020/full/max/0/default.jpg",
     "pageUrl": "https://collections.vam.ac.uk/item/O134751/",
     "site": "Victoria and Albert Museum",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "Shore Scene, Evening",
-   "year": "early 19th century"
+   "year": "early 19th century",
+   "thumb": {
+    "path": "john-martin/shore-scene-evening/thumb.webp",
+    "w": 500,
+    "h": 358
+   }
   },
   "italian-landscape": {
    "addedAt": "2026-12-15",
@@ -959,12 +1121,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/NML/WARG/NML_WARG_WAG_6127-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/italian-landscape-98899",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "Italian Landscape",
-   "year": "c. 1830–50"
+   "year": "c. 1830–50",
+   "thumb": {
+    "path": "john-martin/italian-landscape/thumb.webp",
+    "w": 500,
+    "h": 356
+   }
   },
   "landscape-possibly-the-isle-of-wight-or-richmond-hill": {
    "addedAt": "2026-12-15",
@@ -1059,12 +1227,18 @@
     "imageUrl": "https://collections.mfa.org/internal/media/dispatcher/689954/resize%3Aformat%3Dfull",
     "pageUrl": "https://collections.mfa.org/objects/33687",
     "site": "Museum of Fine Arts, Boston",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "Sadak in Search of the Waters of Oblivion",
-   "year": "1812"
+   "year": "1812",
+   "thumb": {
+    "path": "john-martin/sadak-in-search-of-the-waters-of-oblivion-boston/thumb.webp",
+    "w": 330,
+    "h": 403
+   }
   },
   "sadak-in-search-of-the-waters-of-oblivion-southampton": {
    "addedAt": "2026-12-15",
@@ -1075,12 +1249,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/HMPS/SCAG/HMPS_SCAG_1367-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/sadak-in-search-of-the-waters-of-oblivion-17850",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "Sadak in Search of the Waters of Oblivion",
-   "year": "1812"
+   "year": "1812",
+   "thumb": {
+    "path": "john-martin/sadak-in-search-of-the-waters-of-oblivion-southampton/thumb.webp",
+    "w": 412,
+    "h": 500
+   }
   },
   "joshua-commanding-the-sun-to-stand-still-upon-gibeon-1848": {
    "addedAt": "2026-12-15",
@@ -1091,12 +1271,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/WYR/KLMUS/WYR_KLMUS_1989_195-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/joshua-commanding-the-sun-to-stand-still-upon-gibeon-21810",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "title": "Joshua Commanding the Sun to Stand Still upon Gibeon",
-   "year": "1848"
+   "year": "1848",
+   "thumb": {
+    "path": "john-martin/joshua-commanding-the-sun-to-stand-still-upon-gibeon-1848/thumb.webp",
+    "w": 500,
+    "h": 311
+   }
   },
   "joshua-commanding-the-sun-to-stand-still-ashmolean": {
    "addedAt": "2026-12-15",
@@ -1107,12 +1293,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/ASH/ASHM/ASH_ASHM_WA1936_229-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/joshua-commanding-the-sun-to-stand-still-142337",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "title": "Joshua Commanding the Sun to Stand Still",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "john-martin/joshua-commanding-the-sun-to-stand-still-ashmolean/thumb.webp",
+    "w": 500,
+    "h": 415
+   }
   },
   "the-destruction-of-herculaneum-and-pompeii-tabley": {
    "addedAt": "2026-12-15",
@@ -1123,12 +1315,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/CHE/TAB/CHE_TAB_223_2-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/the-destruction-of-herculaneum-and-pompeii-103873",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "history",
    "title": "The Destruction of Herculaneum and Pompeii",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "john-martin/the-destruction-of-herculaneum-and-pompeii-tabley/thumb.webp",
+    "w": 500,
+    "h": 346
+   }
   },
   "the-bard-laing": {
    "addedAt": "2026-12-15",
@@ -1139,12 +1337,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/TWMS/LAG/TWMS_LAG_TWCMS_C6976-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/the-bard-37028",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "The Bard",
-   "year": "c. 1817"
+   "year": "c. 1817",
+   "thumb": {
+    "path": "john-martin/the-bard-laing/thumb.webp",
+    "w": 359,
+    "h": 500
+   }
   },
   "the-destruction-of-sodom-and-gomorrah-scarborough": {
    "addedAt": "2026-12-15",
@@ -1155,12 +1359,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/NY/SMG/NY_SMG_253-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/the-destruction-of-sodom-and-gomorrah-8950",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "title": "The Destruction of Sodom and Gomorrah",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "john-martin/the-destruction-of-sodom-and-gomorrah-scarborough/thumb.webp",
+    "w": 500,
+    "h": 326
+   }
   }
  }
 }

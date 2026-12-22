@@ -41,12 +41,18 @@
     "imageUrl": "https://www.lempertz.com/lempertz_api/images/1064-146-Eduard-Stiegel-View-of-Marburg.jpg",
     "pageUrl": "https://www.lempertz.com/en/catalogues/lot/1064-1/146-eduard-stiegel.html",
     "site": "Lempertz",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "city view",
    "title": "View of Marburg with the Old University, Lahn Bridge and Deutschherrenmühle",
-   "year": "1868"
+   "year": "1868",
+   "thumb": {
+    "path": "eduard-stiegel/view-of-marburg-1868/thumb.webp",
+    "w": 500,
+    "h": 357
+   }
   },
   "winter-view-of-fritzlar": {
    "addedAt": "2026-12-18",
@@ -58,12 +64,18 @@
     "imageUrl": "https://veryimportantlot.com/assets/image/picture_157126/049a6/6uh3vepwfnme-wo2brm58qpicog3hnjqg-wzkouha0qmurzr-srx1tmvwvokd6xs1524402264jpg__lot_view_hq_v1.jpeg",
     "pageUrl": "https://veryimportantlot.com/en/lot/view/eduard-stiegel-66183",
     "site": "Kunstauktionshaus Schloss Ahlden (photo via veryimportantlot)",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "city view",
    "title": "Winter View of Fritzlar with the Grey Tower",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "eduard-stiegel/winter-view-of-fritzlar/thumb.webp",
+    "w": 413,
+    "h": 500
+   }
   },
   "sunday-morning-in-a-hessian-village": {
    "addedAt": "2026-12-18",

@@ -221,12 +221,18 @@
     "imageUrl": "https://www.lempertz.com/lempertz_api/images/1245-1108-Joseph-Rebell-The-Bay-of-Napl.jpg",
     "pageUrl": "https://lempertz.com/en/catalogues/lot/1245-1/1108-joseph-rebell.html",
     "site": "Lempertz",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "The Bay of Naples with Palazzo Donna Anna",
-   "year": "1820"
+   "year": "1820",
+   "thumb": {
+    "path": "joseph-rebell/the-bay-of-naples-with-palazzo-donna-anna/thumb.webp",
+    "w": 500,
+    "h": 337
+   }
   },
   "at-the-mergellina-near-naples": {
    "addedAt": "2026-12-21",

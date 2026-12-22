@@ -317,12 +317,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00528_10.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/N00528",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "Peace – Burial at Sea",
-   "year": "1842"
+   "year": "1842",
+   "thumb": {
+    "path": "j-m-w-turner/peace-burial-at-sea/thumb.webp",
+    "w": 498,
+    "h": 500
+   }
   },
   "sunrise-with-sea-monsters": {
    "addedAt": "2026-12-15",
@@ -459,12 +465,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00531_10.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/N00531",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "title": "Shade and Darkness – the Evening of the Deluge",
-   "year": "1843"
+   "year": "1843",
+   "thumb": {
+    "path": "j-m-w-turner/shade-and-darkness-the-evening-of-the-deluge/thumb.webp",
+    "w": 499,
+    "h": 500
+   }
   },
   "the-burning-of-the-houses-of-lords-and-commons-16-october-1834-philadelphia": {
    "addedAt": "2026-12-15",
@@ -685,12 +697,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00499_9.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/N00499",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "history",
    "title": "The Decline of the Carthaginian Empire",
-   "year": "1817"
+   "year": "1817",
+   "thumb": {
+    "path": "j-m-w-turner/the-decline-of-the-carthaginian-empire/thumb.webp",
+    "w": 500,
+    "h": 355
+   }
   },
   "rome-from-the-vatican": {
    "addedAt": "2026-12-15",
@@ -1226,12 +1244,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00529_10.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/N00529",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "history",
    "title": "War. The Exile and the Rock Limpet",
-   "year": "1842"
+   "year": "1842",
+   "thumb": {
+    "path": "j-m-w-turner/war-the-exile-and-the-rock-limpet/thumb.webp",
+    "w": 500,
+    "h": 498
+   }
   },
   "the-wreck-of-a-transport-ship": {
    "addedAt": "2026-12-15",
@@ -1305,12 +1329,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00480_10.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/N00480",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "history",
    "title": "The Battle of Trafalgar, as Seen from the Mizen Starboard Shrouds of the Victory",
-   "year": "1806–08"
+   "year": "1806–08",
+   "thumb": {
+    "path": "j-m-w-turner/the-battle-of-trafalgar-as-seen-from-the-mizen-starboard-shrouds-of-the-victory/thumb.webp",
+    "w": 500,
+    "h": 359
+   }
   },
   "the-departure-of-the-fleet": {
    "addedAt": "2026-12-15",
@@ -1321,12 +1351,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00554_9.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/N00554",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "The Departure of the Fleet",
-   "year": "1850"
+   "year": "1850",
+   "thumb": {
+    "path": "j-m-w-turner/the-departure-of-the-fleet/thumb.webp",
+    "w": 500,
+    "h": 365
+   }
   },
   "the-tenth-plague-of-egypt": {
    "addedAt": "2026-12-15",
@@ -1337,12 +1373,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00470_9.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/N00470",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "title": "The Tenth Plague of Egypt",
-   "year": "1802"
+   "year": "1802",
+   "thumb": {
+    "path": "j-m-w-turner/the-tenth-plague-of-egypt/thumb.webp",
+    "w": 500,
+    "h": 305
+   }
   },
   "dunstanburgh-castle-north-east-coast-of-northumberland": {
    "addedAt": "2026-12-15",
@@ -1437,12 +1479,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00494_10.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/N00494",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "literary/mythological",
    "title": "Dido and Aeneas",
-   "year": "1814"
+   "year": "1814",
+   "thumb": {
+    "path": "j-m-w-turner/dido-and-aeneas/thumb.webp",
+    "w": 500,
+    "h": 309
+   }
   },
   "boats-carrying-out-anchors-and-cables-to-dutch-men-of-war-in-1665": {
    "addedAt": "2026-12-15",
@@ -1537,12 +1585,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00492_10.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/N00492",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "winter",
    "title": "Frosty Morning",
-   "year": "1813"
+   "year": "1813",
+   "thumb": {
+    "path": "j-m-w-turner/frosty-morning/thumb.webp",
+    "w": 500,
+    "h": 320
+   }
   },
   "the-wreck-buoy": {
    "addedAt": "2026-12-15",
@@ -1910,12 +1964,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/T/T03/T03883_10.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/T03883",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "The Lake, Petworth: Sunset, Fighting Bucks",
-   "year": "c. 1829"
+   "year": "c. 1829",
+   "thumb": {
+    "path": "j-m-w-turner/the-lake-petworth-sunset-fighting-bucks/thumb.webp",
+    "w": 500,
+    "h": 217
+   }
   },
   "petworth-park-tillington-church-in-the-distance": {
    "addedAt": "2026-12-15",
@@ -1926,12 +1986,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00559_10.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/N00559",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "Petworth Park: Tillington Church in the Distance",
-   "year": "c. 1828"
+   "year": "c. 1828",
+   "thumb": {
+    "path": "j-m-w-turner/petworth-park-tillington-church-in-the-distance/thumb.webp",
+    "w": 500,
+    "h": 219
+   }
   },
   "lake-avernus-aeneas-and-the-cumaean-sibyl": {
    "addedAt": "2026-12-15",
@@ -2070,12 +2136,18 @@
     "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00547_10.jpg",
     "pageUrl": "https://www.tate.org.uk/art/artworks/N00547",
     "site": "Tate",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "Whalers (Boiling Blubber) Entangled in Flaw Ice, Endeavouring to Extricate Themselves",
-   "year": "1846"
+   "year": "1846",
+   "thumb": {
+    "path": "j-m-w-turner/whalers-boiling-blubber-entangled-in-flaw-ice-endeavouring-to-extricate-themselves/thumb.webp",
+    "w": 500,
+    "h": 373
+   }
   }
  }
 }

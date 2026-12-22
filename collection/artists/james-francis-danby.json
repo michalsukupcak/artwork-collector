@@ -40,12 +40,18 @@
     "imageUrl": "https://framemark.vam.ac.uk/collections/2024NX3089/full/full/0/default.jpg",
     "pageUrl": "https://collections.vam.ac.uk/item/O16549/",
     "site": "Victoria and Albert Museum",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "city view",
    "title": "The Houses of Parliament from the River",
-   "year": "1864"
+   "year": "1864",
+   "thumb": {
+    "path": "james-francis-danby/the-houses-of-parliament-from-the-river/thumb.webp",
+    "w": 500,
+    "h": 295
+   }
   },
   "view-of-westminster-bridge-and-the-houses-of-parliament-with-a-hay-barge": {
    "addedAt": "2026-12-15",
@@ -119,12 +125,18 @@
     "imageUrl": "https://onlinecollection.nationalgallery.ie/internal/media/dispatcher/23542/full",
     "pageUrl": "https://onlinecollection.nationalgallery.ie/objects/6591",
     "site": "National Gallery of Ireland",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "The Last Gleam of Sunset",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "james-francis-danby/the-last-gleam-of-sunset/thumb.webp",
+    "w": 500,
+    "h": 373
+   }
   },
   "castle-of-chillon-lake-geneva": {
    "addedAt": "2026-12-15",
@@ -198,12 +210,18 @@
     "imageUrl": "https://sothebys-brightspot-migration.s3.amazonaws.com/61/14/8e/7ebfd3f7c218d580f99d85236fbfc585b196fbc8acb646ab098678cf50/w07703-195-lr-1.jpg",
     "pageUrl": "https://www.sothebys.com/en/auctions/ecatalogue/2007/british-continental-pictures-including-sporting-and-marine-paintings-w07703/lot.195.html",
     "site": "Sotheby's",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "Sunset at Greenwich",
-   "year": "1867"
+   "year": "1867",
+   "thumb": {
+    "path": "james-francis-danby/sunset-at-greenwich/thumb.webp",
+    "w": 500,
+    "h": 316
+   }
   },
   "sunset-behind-elizabeth-castle-jersey": {
    "addedAt": "2026-12-15",
@@ -214,12 +232,18 @@
     "imageUrl": "https://www.tooveys.com/lots/621636/0013-1.jpg",
     "pageUrl": "https://www.tooveys.com/lots/621636/james-francis-danby-british-1816-1875-sunset-behind-elizabeth-castle",
     "site": "Toovey's",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "Sunset behind Elizabeth Castle, Jersey",
-   "year": "1867"
+   "year": "1867",
+   "thumb": {
+    "path": "james-francis-danby/sunset-behind-elizabeth-castle-jersey/thumb.webp",
+    "w": 500,
+    "h": 281
+   }
   },
   "boatmen-along-the-aegean-coast-at-sunset": {
    "addedAt": "2026-12-15",
@@ -251,12 +275,18 @@
     "imageUrl": "https://onlinecollection.nationalgallery.ie/internal/media/dispatcher/34858/full",
     "pageUrl": "https://onlinecollection.nationalgallery.ie/objects/8148",
     "site": "National Gallery of Ireland",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "A Boat and Breakwater by the Seashore at Sunset",
-   "year": "1871"
+   "year": "1871",
+   "thumb": {
+    "path": "james-francis-danby/a-boat-and-breakwater-by-the-seashore-at-sunset/thumb.webp",
+    "w": 500,
+    "h": 303
+   }
   },
   "ship-on-fire": {
    "addedAt": "2026-12-15",
@@ -267,12 +297,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/GMI/TMG/GMI_TMG_ASTAC1935_1-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/ship-on-fire-89313",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "Ship on Fire",
-   "year": "1873"
+   "year": "1873",
+   "thumb": {
+    "path": "james-francis-danby/ship-on-fire/thumb.webp",
+    "w": 500,
+    "h": 299
+   }
   },
   "loch-fyne-with-inveraray-castle": {
    "addedAt": "2026-12-15",
@@ -325,12 +361,18 @@
     "imageUrl": "https://deveres.ie/images/auction/1917/63.jpg",
     "pageUrl": "https://deveres.ie/art/sunset-after-the-storm/181060/",
     "site": "de Veres",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "Sunset after the Storm",
-   "year": "1869"
+   "year": "1869",
+   "thumb": {
+    "path": "james-francis-danby/sunset-after-the-storm/thumb.webp",
+    "w": 500,
+    "h": 293
+   }
   },
   "southend-beach": {
    "addedAt": "2026-12-15",
@@ -425,12 +467,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/GMI/TMG/GMI_TMG_ASTAC1932_19-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/isle-of-arran-89314",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "marine",
    "title": "Isle of Arran",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "james-francis-danby/isle-of-arran/thumb.webp",
+    "w": 500,
+    "h": 351
+   }
   },
   "lake-scene": {
    "addedAt": "2026-12-15",
@@ -441,12 +489,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/GMI/TMG/GMI_TMG_ASTAC1932_24-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/lake-scene-89315",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "Lake Scene",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "james-francis-danby/lake-scene/thumb.webp",
+    "w": 500,
+    "h": 305
+   }
   },
   "dinas-braun-neath": {
    "addedAt": "2026-12-15",
@@ -457,12 +511,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/DBY/HOP/DBY_HOP_HH_00410-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/dinas-braun-neath-1182893",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "landscape",
    "title": "Dinas Braun, Neath",
-   "year": "c. 1840"
+   "year": "c. 1840",
+   "thumb": {
+    "path": "james-francis-danby/dinas-braun-neath/thumb.webp",
+    "w": 500,
+    "h": 406
+   }
   }
  }
 }

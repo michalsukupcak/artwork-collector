@@ -68,12 +68,18 @@
     "imageUrl": "https://id.smb.museum/digital-asset/4992633",
     "pageUrl": "https://smb.museum-digital.de/object/143204",
     "site": "Staatliche Museen zu Berlin",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "winter",
    "title": "Winter Landscape",
-   "year": "1873"
+   "year": "1873",
+   "thumb": {
+    "path": "ludwig-munthe/winter-landscape-1873/thumb.webp",
+    "w": 500,
+    "h": 268
+   }
   },
   "snow-scene": {
    "addedAt": "2026-12-17",
@@ -84,12 +90,18 @@
     "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/SRY/RHU/SRY_RHU_THC0052-001.jpg",
     "pageUrl": "https://artuk.org/discover/artworks/snow-scene-12855",
     "site": "Art UK",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "winter",
    "title": "Snow Scene",
-   "year": "1873"
+   "year": "1873",
+   "thumb": {
+    "path": "ludwig-munthe/snow-scene/thumb.webp",
+    "w": 500,
+    "h": 300
+   }
   },
   "digging-potatoes": {
    "addedAt": "2026-12-17",
@@ -340,12 +352,18 @@
     "imageUrl": "https://framemark.vam.ac.uk/collections/2006BE9846/full/full/0/default.jpg",
     "pageUrl": "https://collections.vam.ac.uk/item/O121223/",
     "site": "Victoria and Albert Museum",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "winter",
    "title": "Winter Landscape, Sunset",
-   "year": "c. 1870–85"
+   "year": "c. 1870–85",
+   "thumb": {
+    "path": "ludwig-munthe/winter-landscape-sunset/thumb.webp",
+    "w": 500,
+    "h": 296
+   }
   },
   "winter-scene-sunset": {
    "addedAt": "2026-12-17",
@@ -356,12 +374,18 @@
     "imageUrl": "https://framemark.vam.ac.uk/collections/2006BE9847/full/full/0/default.jpg",
     "pageUrl": "https://collections.vam.ac.uk/item/O125228/",
     "site": "Victoria and Albert Museum",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "winter",
    "title": "Winter Scene, Sunset",
-   "year": "c. 1870–85"
+   "year": "c. 1870–85",
+   "thumb": {
+    "path": "ludwig-munthe/winter-scene-sunset/thumb.webp",
+    "w": 500,
+    "h": 321
+   }
   },
   "winter-scene": {
    "addedAt": "2026-12-17",
@@ -394,12 +418,18 @@
     "imageUrl": "https://sachsen.museum-digital.de/data/sachsen/images/118/202203/46841/mondnacht-46841.jpg",
     "pageUrl": "https://sachsen.museum-digital.de/object/46841",
     "site": "Kunstsammlungen Chemnitz (museum-digital)",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "nocturne",
    "title": "Moonlit Night",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "ludwig-munthe/moonlit-night/thumb.webp",
+    "w": 373,
+    "h": 500
+   }
   },
   "hunters-returning-home-at-sunset": {
    "addedAt": "2026-12-17",
@@ -498,12 +528,18 @@
     "imageUrl": "https://collections.culture.tw/chimei_collectionsweb/Image?FileName=5RKGK8MQMSM8MA5FMUMEMIM7M6MRMLMY&Size=1024",
     "pageUrl": "https://collections.culture.tw/chimei_collectionsweb/en/collection.aspx?GID=M1MLMD",
     "site": "Chimei Museum",
-    "licence": "unconfirmed"
+    "licence": "unconfirmed",
+    "approved": "2026-12-22"
    },
    "status": "browsing",
    "subject": "winter",
    "title": "A Winter Landscape with Figures at Sunset",
-   "year": "unknown"
+   "year": "unknown",
+   "thumb": {
+    "path": "ludwig-munthe/winter-landscape-with-figures-at-sunset/thumb.webp",
+    "w": 384,
+    "h": 500
+   }
   },
   "autumnal-town-canal": {
    "addedAt": "2026-12-17",

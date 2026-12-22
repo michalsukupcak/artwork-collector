@@ -40,10 +40,10 @@ Slugs are lowercase ASCII with hyphens and never change, because bookmarks use t
 - GitHub Pages limits a site to 1 GB. Thumbnails are about 40 kB, display pictures 400–800 kB. The build fails above the limit. Git also keeps deleted pictures in its history, so don't commit pictures that may not stay.
 
 ## Reuse terms
-The site and this repository are public, so every published picture needs a confirmed `source.licence`; the build refuses one without it.
+The site and this repository are public, so every published picture needs a `source.licence`; the build refuses one without it.
 - **Fine:** `Public domain` and `CC0`, as stated on the photo's own page.
 - **Fine with credit:** `CC BY` and `CC BY-SA`. Record `credit` and `licenceUrl`.
-- **Not without the owner's decision:** anything else, such as non-commercial or no-derivatives licences, and museum or auction sites that state no licence. Keep the record with `licence: "unconfirmed"` and no picture, and look for the same painting on Wikimedia Commons.
+- **Not without the owner's decision:** anything else, such as non-commercial or no-derivatives licences, and museum or auction sites that state no licence. Keep the record with `licence: "unconfirmed"` and no picture, and look for the same painting on Wikimedia Commons. If the owner decides to publish it anyway, add `approved` (the date) to `source`. The owner did so on 2026-12-22 for the 79 pictures the app already had; that covers only those thumbnails, not new works or Gallery pictures.
 
 ## Page addresses
 `#artists`, `#artist--john-martin`, `#artist--john-martin--gallery`, `#artist--john-martin--hidden`, `#work--john-martin--the-deluge`, `#gallery`, `#timeline`, `#timeline--john-martin`. The older `#/artist/john-martin` form is rewritten.
