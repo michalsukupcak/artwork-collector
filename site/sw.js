@@ -1,4 +1,4 @@
-// Keeps what has been seen, so the site and the Android app also open offline.
+// Keeps what has been seen, so the site also opens offline.
 // The page and the collection come from the network first; pictures and fonts from the cache first.
 const PREFIX = 'artwork-collector-';
 const CACHE = PREFIX + 'v1';

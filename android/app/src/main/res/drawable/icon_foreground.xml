@@ -1,5 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<!-- Launchers show the middle 72 of 108 dp, so the art is inset to fill exactly that. -->
-<inset xmlns:android="http://schemas.android.com/apk/res/android"
-    android:drawable="@drawable/icon_art"
-    android:inset="16.67%" />
