@@ -6,6 +6,7 @@ It began on 2026-12-14 as a Claude artifact with a database and uploads, and mov
 
 ## Layout
 - `site/`: what is published as is. `index.html` is the whole app, with no framework and no dependencies except Google Fonts. Next to it are the icons, `cover.png` (link preview), `manifest.json` (home-screen app) and `images/`.
+- `site/sw.js`: a service worker that keeps what has been seen for offline use. The page and the collection come from the network first. Pictures come from its cache first, so if a picture is replaced under the same name, raise the version in `CACHE`.
 - `site/images/<artist>/<work>/thumb.webp` and `display.webp`: the pictures.
 - `collection/settings.json`: `noun` ("painters", used in the home title) and `subjects`.
 - `collection/artists/<artist>.json`: one file per artist, `{artist: {...}, works: {<work-slug>: {...}}}`.

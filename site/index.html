@@ -1980,6 +1980,7 @@ window.addEventListener('resize', () => {
 window.addEventListener('hashchange', onRoute);
 onRoute();
 connect();
+if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js').catch(() => {}); // offline use
 }
 </script>
 </body>
