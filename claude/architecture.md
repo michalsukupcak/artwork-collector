@@ -2,16 +2,22 @@
 
 How the app is built and run. What it does and how it looks is in `claude/specification.md`. Each fact lives in only one of the two docs.
 
-It began on 2026-12-14 as a Claude artifact with a database and uploads, and moved here on 2026-12-22. This repository is now the only source of truth. The old artifact is a frozen copy: never update or delete it.
+This repository is the only source of truth. The app began as a Claude artifact on 2026-12-14 and moved here on 2026-12-22; the artifact was deleted the same day. The design canvas (link in the specification) is a separate Claude artifact and stays.
 
 ## Layout
-- `site/`: what is published as is. `index.html` is the whole app, with no framework and no dependencies except Google Fonts. Next to it are the icons, `cover.png` (link preview), `manifest.json` (home-screen app) and `images/`.
+- `site/`: what is published as is. `index.html` is the whole app, with no framework and no dependencies except Google Fonts. Next to it are `images/`, `manifest.json` (home-screen app), `cover.png` (1200×630 link preview) and the icons, all drawn from "Icon 6" on the design canvas:
+  - `app-icon.png` (512 px, rounded, transparent corners): browser tab and manifest
+  - `app-icon-192.png`: the same at 192 px, for the manifest
+  - `app-icon-maskable.png` (512 px, full square, art in the central safe zone): Android crops it to its own shape
+  - `apple-touch-icon.png` (180 px, full square): iPhone and iPad home screens
 - `site/sw.js`: a service worker that keeps what has been seen for offline use. The page and the collection come from the network first. Pictures come from its cache first, so if a picture is replaced under the same name, raise the version in `CACHE`.
 - `site/images/<artist>/<work>/thumb.webp` and `display.webp`: the pictures.
 - `collection/settings.json`: `noun` ("painters", used in the home title) and `subjects`.
 - `collection/artists/<artist>.json`: one file per artist, `{artist: {...}, works: {<work-slug>: {...}}}`.
 - `collection/research/<artist>.json`: the ranked painting lists from the Artist Research procedure. Not published on the site.
 - `scripts/build.py`: checks every record and picture, then writes `_site/` with all records joined into `data/collection.json`. Standard library only. `--check` only checks.
+- `scripts/fetch_images.py` and `scripts/process_images.py`: download pictures one at a time, and resize them to WebP (needs Pillow). The Add Artwork To Gallery procedure uses them.
+- `claude/`: these docs, the history and the procedures.
 - `.github/workflows/pages.yml`: checks pull requests, and publishes every push to `main`.
 
 Preview: `python3 scripts/build.py && python3 -m http.server -d _site`.
@@ -38,7 +44,7 @@ Slugs are lowercase ASCII with hyphens and never change, because bookmarks use t
 
 ## Pictures
 - WebP, proportions kept, never cropped. Thumbnails fit 500×500 px, display pictures 2000×2000 px. Full-size originals aren't stored; the source link opens them.
-- GitHub Pages limits a site to 1 GB. Thumbnails are about 40 kB, display pictures 400–800 kB. The build fails above the limit. Git also keeps deleted pictures in its history, so don't commit pictures that may not stay.
+- GitHub Pages limits a site to 1 GB. Thumbnails are about 40 kB, display pictures 400–800 kB. The 732 thumbnails take 29 MB (2026-12-22). The build fails above the limit. Git also keeps deleted pictures in its history, so don't commit pictures that may not stay.
 
 ## Reuse terms
 The site and this repository are public, so every published picture needs a `source.licence`; the build refuses one without it.

@@ -13,7 +13,7 @@ Each work id is the part between `- ` and ` | `. The pasted request is the go-ah
 2. Set `status: "hidden"` and `hiddenAt` (today, ISO). Remove `thumb` and `display`. Keep every other field.
 3. Delete `site/images/<artist>/<work-slug>/`.
 4. If a hidden work was the artist's `cover`, set `cover` to the best-ranked work that isn't hidden and has a thumbnail.
-5. Run `python3 scripts/build.py --check`, commit, push to `main`, and check that the publishing run succeeded.
+5. Update the artist's row and the totals in `claude/specification.md`. The first hidden works fill screens that were empty: check that the design canvas still matches. Run `python3 scripts/build.py --check`, commit, push to `main`, and check that the publishing run succeeded.
 6. Report how many works were hidden, anything skipped and why, and any cover change.
 
 Never delete a work's record, and never hide works that weren't in the request.

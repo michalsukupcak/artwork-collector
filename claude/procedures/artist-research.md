@@ -7,8 +7,8 @@ Follow this when the owner asks to add or research an artist for the Artwork Col
 This procedure downloads no images. Downloading is `claude/procedures/add-artwork-to-gallery.md`.
 
 ## Before starting
-- Read the project docs `claude/specification.md` (rules, subjects, the Artists table) and `claude/architecture.md` (record fields, where records and backups live). If they disagree with this procedure, those two docs win.
-- **Profile-only vs. full research.** Any artist on the list may get a profile. The painting list is made only for artists the owner has explicitly started. The Specification's Principles section lists who has been started.
+- Read the project docs `claude/specification.md` (rules, subjects, the Artists table) and `claude/architecture.md` (record fields, reuse terms). If they disagree with this procedure, those two docs win.
+- **Profile-only vs. full research.** Any artist on the list may get a profile. The painting list is made only for artists the owner has explicitly started. The Artists table in the Specification shows who has been started. `claude/history.md` lists loose ends per artist.
 - **First run or re-run?** Look for `collection/artists/<slug>.json` and read every work in it, whatever its status.
   - **No works yet:** a first run. Do Part 1 and Part 2, then Output.
   - **The artist already has works:** a re-run. Leave the profile as it is, unless the owner asks for it to be redone, and do Part 3 instead.
@@ -20,7 +20,7 @@ This procedure downloads no images. Downloading is `claude/procedures/add-artwor
    - Life: birthplace, training, where they worked, key events.
    - Style: subjects, technique, influences, reputation.
 4. **Links.** Two to four "read more" links: Wikipedia, a museum biography, and the artist's Art UK or WikiArt page.
-5. **Slug.** Lowercase ASCII with hyphens, based on the common name: `john-martin`, `julius-sergius-von-klever`. The starting artists already have slugs in the app (e.g. `j-m-w-turner`): use those.
+5. **Slug.** Lowercase ASCII with hyphens, based on the common name: `john-martin`, `julius-sergius-von-klever`. Artists already in `collection/artists/` keep the slug they have (e.g. `j-m-w-turner`).
 
 ## Part 2: Painting list (at most 100)
 The goal is the good work, not everything: the artist's most popular, best-known paintings. When the artist's well-regarded work is smaller than 100 paintings, list fewer; never add weak works to reach 100.
@@ -48,7 +48,7 @@ The top 10–20 should be the works every biography mentions.
 
 **Where to look:**
 - Wikimedia Commons: the category "Paintings by <artist>", its subcategories, and the main "<artist>" category.
-- WikiArt's artist page.
+- WikiArt's artist page. It repeats auction titles without "attributed to", so check the lot page for the attribution.
 - Art UK, for works in UK collections.
 - Museum collection searches.
 - Wikipedia's list of works.
@@ -83,7 +83,7 @@ Use WebSearch and WebFetch for text pages. The workspace reaches only the hosts 
 ## Output
 1. Write `collection/research/<artist-slug>.json`, in the form `{artist: {...}, works: [...]}`.
 2. Write `collection/artists/<artist-slug>.json` with `artist` (fields under "Records" in `claude/architecture.md`, `factsChecked: true`, `status: "details"`, no `cover`) and empty `works`. For an existing details-only artist, update the file.
-3. Run `python3 scripts/build.py --check`, commit and push.
+3. Add a new artist to the Artists table in `claude/specification.md`. Run `python3 scripts/build.py --check`, commit and push.
 4. Report to the owner:
    - dates, nationality and movements
    - how many works were chosen, and the top 15 titles
