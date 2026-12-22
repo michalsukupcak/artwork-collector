@@ -1,0 +1,897 @@
+{
+ "artist": {
+  "born": 1787,
+  "cover": "sea-storm-near-the-arco-di-miseno",
+  "died": 1828,
+  "factsChecked": true,
+  "links": [
+   {
+    "label": "Belvedere, Vienna",
+    "url": "https://www.belvedere.at/en/joseph-rebell"
+   },
+   {
+    "label": "Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Josef_Rebell"
+   },
+   {
+    "label": "Deutsche Biographie (German)",
+    "url": "https://www.deutsche-biographie.de/sfz104620.html"
+   },
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Josef_Rebell"
+   }
+  ],
+  "movements": [
+   "Romanticism"
+  ],
+  "name": "Joseph Rebell",
+  "nationality": "Austrian",
+  "sortName": "Rebell",
+  "status": "browsing",
+  "summary": {
+   "life": "Joseph Rebell was born in Vienna on 11 January 1787. He entered the Vienna Academy as a boy, began by making building drawings for the architect Louis Montoyer, and turned to landscape under the guidance of Michael Wutky. Around 1810 he left by way of Switzerland for Italy, where he stayed for about fourteen years. In Milan he worked for the viceroy Eugène de Beauharnais, and in Naples for the court of Joachim and Caroline Murat, before settling in Rome. Emperor Franz I visited his studio there and ordered four large views of the Naples area. In 1824 the emperor called him home to direct the imperial picture gallery at the Belvedere, which he repaired, rearranged and opened to living artists. He died suddenly on a visit to Dresden on 18 December 1828, aged 41.",
+   "style": "Rebell painted the coast around Naples: harbours with Vesuvius smoking behind them, fishermen on the rocks, storms breaking through sea arches, and the sun setting over Capri and Ischia. His early pictures are arranged like the ideal landscapes of Claude Lorrain, but in the south he turned to real places, seen under a particular light and hour. Clear skies and the warmth of the sun are what his contemporaries bought from him, and he often repeated a successful view for another patron. Back in Austria he applied the same eye to castles and farmland along the Danube, and urged his students at the Vienna Academy to work from nature. He is counted among the founders of realistic landscape painting in Austria. The Belvedere, which owns many of his paintings, gave him a large solo exhibition in 2022."
+  }
+ },
+ "works": {
+  "sea-storm-near-the-arco-di-miseno": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Meeressturm beim Arco di Miseno bei Miliscola mit Blick gegen Nisida",
+   "rank": 1,
+   "sortYear": 1819,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/63/Josef_Rebell_-_Meeressturm_beim_Arco_di_Miseno_bei_Miliscola_mit_Blick_gegen_Nisida_-_2123_-_Kunsthistorisches_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Josef_Rebell_-_Meeressturm_beim_Arco_di_Miseno_bei_Miliscola_mit_Blick_gegen_Nisida_-_2123_-_Kunsthistorisches_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "joseph-rebell/sea-storm-near-the-arco-di-miseno/thumb.webp",
+    "w": 500,
+    "h": 357
+   },
+   "title": "Sea Storm near the Arco di Miseno near Miliscola, Looking toward Nisida",
+   "year": "1819"
+  },
+  "the-port-of-granatello-near-portici": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Der Hafen Granatello bei Portici mit dem Vesuv im Hintergrund",
+   "rank": 2,
+   "sortYear": 1819,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f5/Josef_Rebell_-_Der_Hafen_Granatello_bei_Portici_mit_dem_Vesuv_im_Hintergrund_-_2148_-_Kunsthistorisches_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Josef_Rebell_-_Der_Hafen_Granatello_bei_Portici_mit_dem_Vesuv_im_Hintergrund_-_2148_-_Kunsthistorisches_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "joseph-rebell/the-port-of-granatello-near-portici/thumb.webp",
+    "w": 500,
+    "h": 353
+   },
+   "title": "The Port of Granatello near Portici with Vesuvius in the Background",
+   "year": "1819"
+  },
+  "sunset-over-the-campi-flegrei": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Sonnenuntergang über den Campi Flegrei gegen die Inseln Procida und Ischia",
+   "rank": 3,
+   "sortYear": 1819,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Josef_Rebell_-_Sonnenuntergang_%C3%BCber_den_Campi_Flegrei_gegen_die_Inseln_Procida_und_Ischia_-_4429_-_Kunsthistorisches_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Josef_Rebell_-_Sonnenuntergang_%C3%BCber_den_Campi_Flegrei_gegen_die_Inseln_Procida_und_Ischia_-_4429_-_Kunsthistorisches_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/sunset-over-the-campi-flegrei/thumb.webp",
+    "w": 500,
+    "h": 358
+   },
+   "title": "Sunset over the Campi Flegrei Looking towards the Islands Prócida and Ischia",
+   "year": "1819"
+  },
+  "the-town-of-vietri": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Ansicht der Stadt Vietri mit Blick auf den Meerbusen von Salerno",
+   "rank": 4,
+   "sortYear": 1819,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/Josef_Rebell_-_Ansicht_der_Stadt_Vietri_mit_Blick_auf_den_Meerbusen_von_Salerno_-_2369_-_Kunsthistorisches_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Josef_Rebell_-_Ansicht_der_Stadt_Vietri_mit_Blick_auf_den_Meerbusen_von_Salerno_-_2369_-_Kunsthistorisches_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/the-town-of-vietri/thumb.webp",
+    "w": 500,
+    "h": 359
+   },
+   "title": "The Town of Vietri with a View of the Gulf of Salerno",
+   "year": "1819"
+  },
+  "coast-of-capri-at-sunset": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Küste von Capri bei Sonnenuntergang",
+   "rank": 5,
+   "sortYear": 1817,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Joseph_Rebell_-_K%C3%BCste_von_Capri_bei_Sonnenuntergang_-_11473_-_Bavarian_State_Painting_Collections.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_K%C3%BCste_von_Capri_bei_Sonnenuntergang_-_11473_-_Bavarian_State_Painting_Collections.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "joseph-rebell/coast-of-capri-at-sunset/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "Coast of Capri at Sunset",
+   "year": "1817"
+  },
+  "the-mole-at-portici": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Die Mole von Portici",
+   "rank": 6,
+   "sortYear": 1818,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/95/Joseph-rebell-die-mole-von-portici.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph-rebell-die-mole-von-portici.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "joseph-rebell/the-mole-at-portici/thumb.webp",
+    "w": 500,
+    "h": 339
+   },
+   "title": "The Mole at Portici",
+   "year": "1818"
+  },
+  "lighthouse-in-the-port-of-naples-by-moonlight": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Leuchtturm im Hafen von Neapel bei Mondschein",
+   "rank": 7,
+   "sortYear": 1827,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Joseph_Rebell_-_Leuchtturm_im_Hafen_von_Neapel_bei_Mondschein_-_6217_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Leuchtturm_im_Hafen_von_Neapel_bei_Mondschein_-_6217_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "joseph-rebell/lighthouse-in-the-port-of-naples-by-moonlight/thumb.webp",
+    "w": 500,
+    "h": 448
+   },
+   "title": "Lighthouse in the Port of Naples by Moonlight",
+   "year": "1827"
+  },
+  "view-of-atrani-near-amalfi": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Blick auf Atrani bei Amalfi",
+   "rank": 8,
+   "sortYear": 1817,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b6/Rebell_Joseph_View_of_Atrani%40Kunsthalle_Hamburg.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rebell_Joseph_View_of_Atrani@Kunsthalle_Hamburg.JPG",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "joseph-rebell/view-of-atrani-near-amalfi/thumb.webp",
+    "w": 500,
+    "h": 307
+   },
+   "title": "View of Atrani near Amalfi",
+   "year": "1817"
+  },
+  "the-bay-of-naples-with-palazzo-donna-anna": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Die Bucht von Neapel mit dem Palazzo Donna Anna",
+   "rank": 9,
+   "sortYear": 1820,
+   "source": {
+    "imageUrl": "https://www.lempertz.com/lempertz_api/images/1245-1108-Joseph-Rebell-The-Bay-of-Napl.jpg",
+    "pageUrl": "https://lempertz.com/en/catalogues/lot/1245-1/1108-joseph-rebell.html",
+    "site": "Lempertz",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "title": "The Bay of Naples with Palazzo Donna Anna",
+   "year": "1820"
+  },
+  "at-the-mergellina-near-naples": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "An der Mergellina bei Neapel",
+   "rank": 10,
+   "sortYear": 1815,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Joseph_Rebell_-_An_der_Mergellina_bei_Neapel_-_5598_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_An_der_Mergellina_bei_Neapel_-_5598_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "joseph-rebell/at-the-mergellina-near-naples/thumb.webp",
+    "w": 500,
+    "h": 324
+   },
+   "title": "At the Mergellina near Naples",
+   "year": "1815"
+  },
+  "gulf-of-naples-with-popular-scenes": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Der Golf von Neapel mit Szenen aus dem Volksleben",
+   "rank": 11,
+   "sortYear": 1815,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Josef_Rebell_-_Der_Golf_von_Neapel_mit_Szenen_aus_dem_Volksleben_-_4598_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Josef_Rebell_-_Der_Golf_von_Neapel_mit_Szenen_aus_dem_Volksleben_-_4598_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/gulf-of-naples-with-popular-scenes/thumb.webp",
+    "w": 500,
+    "h": 323
+   },
+   "title": "Gulf of Naples with Popular Scenes",
+   "year": "1815"
+  },
+  "shipwreck": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 12,
+   "sortYear": 1815,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Joseph_Rebell_-_Shipwreck.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Shipwreck.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Ablakok",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "joseph-rebell/shipwreck/thumb.webp",
+    "w": 500,
+    "h": 375
+   },
+   "title": "Shipwreck",
+   "year": "1815"
+  },
+  "the-arco-di-miseno": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Der Arco di Foggia",
+   "rank": 13,
+   "sortYear": 1822,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Joseph_Rebell%2C_Der_Arco_di_Foggia_1819-25%2C_MGS-20160312-001.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell,_Der_Arco_di_Foggia_1819-25,_MGS-20160312-001.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC BY-SA 3.0",
+    "credit": "Tilman2007",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "joseph-rebell/the-arco-di-miseno/thumb.webp",
+    "w": 500,
+    "h": 353
+   },
+   "title": "The Arco di Miseno",
+   "year": "1819–25"
+  },
+  "coast-near-naples-with-a-castle": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Küste bei Neapel mit Kastell und netzziehenden Fischern",
+   "rank": 14,
+   "sortYear": 1815,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Josef_Rebell_-_K%C3%BCste_bei_Neapel_mit_Kastell_und_netzziehenden_Fischern_-_4330_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Josef_Rebell_-_K%C3%BCste_bei_Neapel_mit_Kastell_und_netzziehenden_Fischern_-_4330_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "joseph-rebell/coast-near-naples-with-a-castle/thumb.webp",
+    "w": 500,
+    "h": 325
+   },
+   "title": "Coast near Naples with a Castle and Fishermen Hauling Nets",
+   "year": "1815"
+  },
+  "the-porta-san-giovanni-toward-frascati": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Die Porta San Giovanni gegen Frascati",
+   "rank": 15,
+   "sortYear": 1820,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Joseph_Rebell_-_Die_Porta_San_Giovanni_gegen_Frascati_-_5818_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Die_Porta_San_Giovanni_gegen_Frascati_-_5818_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/the-porta-san-giovanni-toward-frascati/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "The Porta San Giovanni toward Frascati",
+   "year": "1820"
+  },
+  "view-of-casamicciola-on-the-island-of-ischia": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Ansicht von Casamicciola auf der Insel Ischia",
+   "rank": 16,
+   "sortYear": 1813,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Joseph_Rebell_-_Ansicht_von_Casamicciola_auf_der_Insel_Ischia_-_11467_-_Bavarian_State_Painting_Collections.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Ansicht_von_Casamicciola_auf_der_Insel_Ischia_-_11467_-_Bavarian_State_Painting_Collections.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/view-of-casamicciola-on-the-island-of-ischia/thumb.webp",
+    "w": 500,
+    "h": 354
+   },
+   "title": "View of Casamicciola on the Island of Ischia",
+   "year": "1813"
+  },
+  "persenbeug-castle": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Schloss Persenbeug",
+   "rank": 17,
+   "sortYear": 1817,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Joseph_Rebell_-_Schloss_Persenbeug_-_5955_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Schloss_Persenbeug_-_5955_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "architecture",
+   "thumb": {
+    "path": "joseph-rebell/persenbeug-castle/thumb.webp",
+    "w": 500,
+    "h": 369
+   },
+   "title": "Persenbeug Castle",
+   "year": "1817"
+  },
+  "arch-of-a-bridge-in-italy": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Brückenbogen in Italien",
+   "rank": 18,
+   "sortYear": 1822,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Hamburg%2C_Kunsthalle%2C_Joseph_Rebell%2C_Br%C3%BCckenbogen_in_Italien.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hamburg,_Kunsthalle,_Joseph_Rebell,_Br%C3%BCckenbogen_in_Italien.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC BY 4.0",
+    "credit": "Dguendel",
+    "licenceUrl": "https://creativecommons.org/licenses/by/4.0/"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/arch-of-a-bridge-in-italy/thumb.webp",
+    "w": 500,
+    "h": 337
+   },
+   "title": "Arch of a Bridge in Italy",
+   "year": "1822"
+  },
+  "the-waterfalls-of-piedimonte": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "La Cascate di Piedemonte",
+   "rank": 19,
+   "sortYear": 1817,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Joseph_Rebell_-_La_Cascate_di_Piedemonte.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_La_Cascate_di_Piedemonte.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/the-waterfalls-of-piedimonte/thumb.webp",
+    "w": 500,
+    "h": 363
+   },
+   "title": "The Waterfalls of Piedimonte",
+   "year": "1810s"
+  },
+  "view-of-poggstall": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Ansicht von Pöggstall",
+   "rank": 20,
+   "sortYear": 1827,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Joseph_Rebell_-_Ansicht_von_P%C3%B6ggstall_-_7850_-_Kunsthistorisches_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Ansicht_von_P%C3%B6ggstall_-_7850_-_Kunsthistorisches_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/view-of-poggstall/thumb.webp",
+    "w": 500,
+    "h": 376
+   },
+   "title": "View of Pöggstall",
+   "year": "c. 1827"
+  },
+  "view-of-emmersdorf-and-rothenhof-with-melk-abbey": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Ansicht der Herrschaften Schloss Emmersdorf und Rothenhof mit Stift Melk im Hintergrund",
+   "rank": 21,
+   "sortYear": 1826,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Josef_Rebell_-_Ansicht_der_Herrschaften_Schloss_Emmersdorf_und_Rothenhof_mit_Stift_Melk_im_Hintergrund_-_5022_-_Kunsthistorisches_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Josef_Rebell_-_Ansicht_der_Herrschaften_Schloss_Emmersdorf_und_Rothenhof_mit_Stift_Melk_im_Hintergrund_-_5022_-_Kunsthistorisches_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/view-of-emmersdorf-and-rothenhof-with-melk-abbey/thumb.webp",
+    "w": 500,
+    "h": 380
+   },
+   "title": "View of Emmersdorf and Rothenhof with Melk Abbey in the Background",
+   "year": "1826"
+  },
+  "view-of-the-gulf-of-naples-with-vesuvius": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Blick auf den Golf von Neapel mit dem Vesuv",
+   "rank": 22,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Joseph_Rebell_001.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_001.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/view-of-the-gulf-of-naples-with-vesuvius/thumb.webp",
+    "w": 500,
+    "h": 370
+   },
+   "title": "View of the Gulf of Naples with Vesuvius",
+   "year": "1813–15"
+  },
+  "italian-landscape": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Italienische Landschaft",
+   "rank": 23,
+   "sortYear": 1827,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Josef_Rebell_-_Italienische_Landschaft_-_3351_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Josef_Rebell_-_Italienische_Landschaft_-_3351_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/italian-landscape/thumb.webp",
+    "w": 500,
+    "h": 369
+   },
+   "title": "Italian Landscape",
+   "year": "1827"
+  },
+  "self-portrait": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Selbstbildnis",
+   "rank": 24,
+   "sortYear": 1824,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Josef_Rebell_-_Selbstbildnis_-_3557_-_Kunsthistorisches_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Josef_Rebell_-_Selbstbildnis_-_3557_-_Kunsthistorisches_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "portrait",
+   "thumb": {
+    "path": "joseph-rebell/self-portrait/thumb.webp",
+    "w": 401,
+    "h": 500
+   },
+   "title": "Self-Portrait",
+   "year": "c. 1824–25"
+  },
+  "the-villa-favorita-at-portici": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Palais de la Favorite, à Portici",
+   "rank": 25,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0a/Real_Villa_della_Favorita_%28circa_1830%29_Joseph_Rebell.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Real_Villa_della_Favorita_(circa_1830)_Joseph_Rebell.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "architecture",
+   "thumb": {
+    "path": "joseph-rebell/the-villa-favorita-at-portici/thumb.webp",
+    "w": 500,
+    "h": 316
+   },
+   "title": "The Villa Favorita at Portici",
+   "year": "1814"
+  },
+  "the-royal-palace-of-naples-from-the-largo-reale": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Palais royal de Naples, vu de Largo Reale",
+   "rank": 26,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Palais_Royal_de_Naples%2C_vu_de_Largo_Reale_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Palais_Royal_de_Naples,_vu_de_Largo_Reale_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "joseph-rebell/the-royal-palace-of-naples-from-the-largo-reale/thumb.webp",
+    "w": 486,
+    "h": 309
+   },
+   "title": "The Royal Palace of Naples, Seen from the Largo Reale",
+   "year": "1814"
+  },
+  "the-royal-palace-of-naples-from-the-arsenal": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Palais Royal de Naples, côté de l'arsenal",
+   "rank": 27,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Palais_Royal_de_Naples%2C_c%C3%B4t%C3%A9_de_l%27arsenal_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Palais_Royal_de_Naples,_c%C3%B4t%C3%A9_de_l%27arsenal_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "joseph-rebell/the-royal-palace-of-naples-from-the-arsenal/thumb.webp",
+    "w": 487,
+    "h": 312
+   },
+   "title": "The Royal Palace of Naples, Arsenal Side",
+   "year": "1814"
+  },
+  "the-port-of-granatello-1814": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Le golfe de Naples, vu de Chiaja",
+   "rank": 28,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Le_golfe_de_Naples%2C_vu_de_Chiaja_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Le_golfe_de_Naples,_vu_de_Chiaja_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "joseph-rebell/the-port-of-granatello-1814/thumb.webp",
+    "w": 489,
+    "h": 311
+   },
+   "title": "The Port of Granatello near Portici",
+   "year": "1814"
+  },
+  "the-gulf-of-naples-from-posillipo": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Le golfe de Naples, vu du Pausilippe",
+   "rank": 29,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/Le_Golfe_de_Naples%2C_vu_du_Pausilippe_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Le_Golfe_de_Naples,_vu_du_Pausilippe_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/the-gulf-of-naples-from-posillipo/thumb.webp",
+    "w": 488,
+    "h": 308
+   },
+   "title": "The Gulf of Naples, Seen from Posillipo",
+   "year": "1814"
+  },
+  "at-the-mergellina-near-naples-chantilly": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Palais de Studi, à Naples",
+   "rank": 30,
+   "sortYear": 1815,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Palais_de_Studi%2C_Naples_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Palais_de_Studi,_Naples_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "joseph-rebell/at-the-mergellina-near-naples-chantilly/thumb.webp",
+    "w": 486,
+    "h": 304
+   },
+   "title": "At the Mergellina near Naples (Chantilly version)",
+   "year": "1815"
+  },
+  "portici-landscape": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Portici, paysage",
+   "rank": 31,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Portici_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Portici_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/portici-landscape/thumb.webp",
+    "w": 490,
+    "h": 305
+   },
+   "title": "Portici, Landscape",
+   "year": "1814"
+  },
+  "view-of-naples": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Vue de Naples",
+   "rank": 32,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Vue_de_Naples_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Vue_de_Naples_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "architecture",
+   "thumb": {
+    "path": "joseph-rebell/view-of-naples/thumb.webp",
+    "w": 489,
+    "h": 305
+   },
+   "title": "View of Naples",
+   "year": "1814"
+  },
+  "view-of-baia": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Vue de Baia",
+   "rank": 33,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9a/Vue_de_Baia_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Vue_de_Baia_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/view-of-baia/thumb.webp",
+    "w": 500,
+    "h": 384
+   },
+   "title": "View of Baia",
+   "year": "1814"
+  },
+  "view-of-vietri": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Vue de Vetri",
+   "rank": 34,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Vue_de_Vetri_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Vue_de_Vetri_-_Joseph_Rebell_-_Mus%C3%A9e_Cond%C3%A9.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/view-of-vietri/thumb.webp",
+    "w": 500,
+    "h": 405
+   },
+   "title": "View of Vietri",
+   "year": "1814"
+  },
+  "sunset-over-an-italian-landscape": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Italienische Landschaft mit Sonnenuntergang",
+   "rank": 35,
+   "sortYear": 1825,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Joseph_Rebell_-_Italienische_Landschaft_mit_Sonnenuntergang_-_7864_-_Kunsthistorisches_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Italienische_Landschaft_mit_Sonnenuntergang_-_7864_-_Kunsthistorisches_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/sunset-over-an-italian-landscape/thumb.webp",
+    "w": 500,
+    "h": 368
+   },
+   "title": "Sunset over an Italian Landscape",
+   "year": "1825"
+  },
+  "the-french-retreat-from-the-lobau": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Der französische Rückzug aus der Lobau und der verwundete Marschall Jean Lannes",
+   "rank": 36,
+   "sortYear": 1810,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Joseph_Rebell_-_Szene_aus_den_Napoleonischen_Kriegen%2C_Der_franz%C3%B6sische_R%C3%BCckzug_aus_der_Lobau_und_der_verwundete_Mars_-_7272_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Szene_aus_den_Napoleonischen_Kriegen,_Der_franz%C3%B6sische_R%C3%BCckzug_aus_der_Lobau_und_der_verwundete_Mars_-_7272_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "joseph-rebell/the-french-retreat-from-the-lobau/thumb.webp",
+    "w": 500,
+    "h": 345
+   },
+   "title": "The French Retreat from the Lobau and the Wounded Marshal Lannes",
+   "year": "1810"
+  },
+  "the-beginning-of-the-bridgehead-in-the-lobau": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Der Beginn des Brückenkopfes in der Lobau",
+   "rank": 37,
+   "sortYear": 1810,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Joseph_Rebell_-_Szene_aus_den_Napoleonischen_Kriegen%2C_Der_Beginn_des_Br%C3%BCckenkopfes_in_der_Lobau_-_7271_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Szene_aus_den_Napoleonischen_Kriegen,_Der_Beginn_des_Br%C3%BCckenkopfes_in_der_Lobau_-_7271_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "joseph-rebell/the-beginning-of-the-bridgehead-in-the-lobau/thumb.webp",
+    "w": 500,
+    "h": 346
+   },
+   "title": "The Beginning of the Bridgehead in the Lobau",
+   "year": "1810"
+  },
+  "view-of-kaiserebersdorf": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Ansicht von Kaiserebersdorf",
+   "rank": 38,
+   "sortYear": 1810,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3d/Joseph_Rebell_-_Szene_aus_den_Napoleonischen_Kriegen%2C_Ansicht_von_Kaiserebersdorf_-_7273_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Szene_aus_den_Napoleonischen_Kriegen,_Ansicht_von_Kaiserebersdorf_-_7273_-_%C3%96sterreichische_Galerie_Belvedere.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "joseph-rebell/view-of-kaiserebersdorf/thumb.webp",
+    "w": 500,
+    "h": 344
+   },
+   "title": "View of Kaiserebersdorf",
+   "year": "1810"
+  },
+  "ideal-landscape-with-temple-buildings": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Ideale Landschaft mit Tempelgebäuden",
+   "rank": 39,
+   "sortYear": 1808,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Joseph_Rebell_-_Ideale_Landschaft_mit_Tempelgeb%C3%A4uden_-_7867_-_Kunsthistorisches_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Rebell_-_Ideale_Landschaft_mit_Tempelgeb%C3%A4uden_-_7867_-_Kunsthistorisches_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "joseph-rebell/ideal-landscape-with-temple-buildings/thumb.webp",
+    "w": 500,
+    "h": 364
+   },
+   "title": "Ideal Landscape with Temple Buildings",
+   "year": "1808"
+  }
+ }
+}

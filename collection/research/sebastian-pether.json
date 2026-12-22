@@ -1,0 +1,714 @@
+{
+ "artist": {
+  "slug": "sebastian-pether",
+  "name": "Sebastian Pether",
+  "sortName": "Pether",
+  "born": 1793,
+  "died": 1844,
+  "birthPlace": "London (baptised at St Luke's, Chelsea, 31 August 1794)",
+  "deathPlace": "Battersea, London",
+  "nationality": "English",
+  "movements": [
+   "Romanticism"
+  ],
+  "summary": {
+   "life": "Sebastian Pether was the eldest son of the landscape painter Abraham 'Moonlight' Pether and was baptised in Chelsea in 1794. Reference books usually give 1790 as his birth year, but parish records point to November 1793. Taught by his father, he showed only occasionally at the Royal Academy, between 1812 and 1826; his one real commission, A Caravan Overtaken by a Whirlwind, came from Sir John Leicester. With a large family to feed, he painted mostly for dealers, who paid little and had his pictures copied. He had a mechanical bent and claimed to have suggested the stomach pump. In 1842 the Academy rejected all three of his entries, and he died poor at Battersea in March 1844.",
+   "style": "Like his father and his younger brother Henry, Pether made his name with night pieces: imaginary river and lake scenes under a full moon, with Gothic ruins, castles, bridges and boatmen set against silvery water, often in a cool greenish key. He also painted firelight, from blacksmiths' forges to burning buildings, and several eruptions of Vesuvius, imagining the lava pouring down on a Roman city. Occasional daylight views, such as Kersal Moor near Salford, show a plainer topographical side. Because he worked for the trade, copies and imitations are common and his pictures are often confused with Henry's; genuine works are rarer than the many sale-room 'Pethers' suggest."
+  },
+  "links": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Sebastian_Pether"
+   },
+   {
+    "label": "Art UK",
+    "url": "https://artuk.org/discover/artists/pether-sebastian-17901844"
+   },
+   {
+    "label": "Government Art Collection",
+    "url": "https://artcollection.dcms.gov.uk/person/pether-sebastian-william-thomas"
+   }
+  ],
+  "sources": [
+   "Dictionary of National Biography, vol. 45 (1896), 'Pether, Sebastian'",
+   "Government Art Collection biography (DCMS)",
+   "Wikipedia, citing the Chelsea baptism record and The Gentleman's Magazine obituary (1844)",
+   "Art UK artist record; Nelson-Atkins and MFA Boston object records",
+   "Baptism record (St Luke's, Chelsea, 31 Aug 1794, parents Abraham and Elizabeth Pether) and Battersea burial register (March 1844, 'John Thomas Sebastian Pether', Battersea Fields, aged 51), as screenshots on Wikimedia Commons"
+  ],
+  "factNotes": [
+   "Birth year: 1790 in the DNB, Art UK, Yale, MFA, Nelson-Atkins and the Government Art Collection; 24 November 1793 per a christening index cited by Wikipedia. The baptism (1794) and the burial age (51 in March 1844) both fit 1793, so the app uses 1793.",
+   "Cause of death: 'an inflammatory attack' (Wikipedia, from the obituary) or tuberculosis (Government Art Collection). The summary gives neither.",
+   "Movement: no source names one; 'Romanticism' follows his nocturnes, firelight scenes and Vesuvius eruptions, in his father's late-18th-century tradition."
+  ]
+ },
+ "works": [
+  {
+   "id": "sebastian-pether/river-scene",
+   "title": "River Scene",
+   "year": "1840",
+   "sortYear": 1840,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 1,
+   "location": "Yale Center for British Art, New Haven (Paul Mellon Collection)",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_-_River_Scene_-_Google_Art_Project.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Sebastian_Pether_-_River_Scene_-_Google_Art_Project.jpg",
+    "width": 5533,
+    "height": 4152
+   },
+   "details": "https://artuk.org/discover/artworks/river-scene-246335"
+  },
+  {
+   "id": "sebastian-pether/the-eruption-of-vesuvius",
+   "title": "The Eruption of Vesuvius",
+   "year": "1825",
+   "sortYear": 1825,
+   "subject": "history",
+   "attribution": "by",
+   "rank": 2,
+   "location": "Nelson-Atkins Museum of Art, Kansas City",
+   "image": {
+    "site": "Nelson-Atkins Museum of Art",
+    "pageUrl": "https://art.nelson-atkins.org/objects/21199/the-eruption-of-vesuvius",
+    "imageUrl": "https://art.nelson-atkins.org/internal/media/dispatcher/30334/full",
+    "width": 1000,
+    "height": 717
+   },
+   "note": "Signed and dated 1825; on panel. The museum presents it as an imagined destruction of Pompeii. Its site refuses the workspace, so the image needs the browser fallback. No copy of 1500 px or more found (1000×717 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/eruption-of-vesuvius-with-destruction-of-a-roman-city",
+   "title": "Eruption of Vesuvius with Destruction of a Roman City",
+   "year": "1824",
+   "sortYear": 1824,
+   "subject": "history",
+   "attribution": "by",
+   "rank": 3,
+   "location": "Museum of Fine Arts, Boston",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_-_Eruption_of_Vesuvius_with_Destruction_of_a_Roman_City_-_1978.157_-_Museum_of_Fine_Arts.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/Sebastian_Pether_-_Eruption_of_Vesuvius_with_Destruction_of_a_Roman_City_-_1978.157_-_Museum_of_Fine_Arts.jpg",
+    "width": 1024,
+    "height": 796
+   },
+   "note": "Signed and dated 1824. The museum page is https://collections.mfa.org/objects/34268 (its own download needs the browser fallback). The Commons photo may show a thin frame edge: check at download. No copy of 1500 px or more found (1024×796 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/a-ruined-gothic-church-beside-a-river-by-moonlight",
+   "title": "A Ruined Gothic Church beside a River by Moonlight",
+   "year": "1841",
+   "sortYear": 1841,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 4,
+   "location": "National Trust, The Vyne",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_A_Ruined_Gothic_Church_beside_a_River_by_Moonlight_-_719389_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Sebastian_Pether_%281790-1844%29_-_A_Ruined_Gothic_Church_beside_a_River_by_Moonlight_-_719389_-_National_Trust.jpg",
+    "width": 1024,
+    "height": 800
+   },
+   "details": "https://artuk.org/discover/artworks/a-ruined-gothic-church-beside-a-river-by-moonlight-220209",
+   "note": "Pair with 'A River Landscape with a Castle at Sunrise'. No copy of 1500 px or more found (1024×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/moonlit-landscape-with-a-gothic-ruin",
+   "title": "Moonlit Landscape with a Gothic Ruin",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 5,
+   "location": "National Trust, Fenton House, London",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlit_Landscape_with_a_Gothic_Ruin_-_1449048_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Sebastian_Pether_%281790-1844%29_-_Moonlit_Landscape_with_a_Gothic_Ruin_-_1449048_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 847
+   },
+   "details": "https://artuk.org/discover/artworks/moonlit-landscape-with-a-gothic-ruin-217618",
+   "note": "Oil on panel. No copy of 1500 px or more found (1200×847 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/the-bay-of-naples",
+   "title": "The Bay of Naples",
+   "year": "1823",
+   "sortYear": 1823,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 6,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Bay_of_Naples_.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/The_Bay_of_Naples_.jpg",
+    "width": 800,
+    "height": 647
+   },
+   "note": "Signed and dated 1823; Vesuvius erupting over the bay at night. Sold at Sotheby's, Master Paintings Part II, 2021: https://www.sothebys.com/en/buy/auction/2021/master-paintings-part-ii/the-bay-of-naples No copy of 1500 px or more found (800×647 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/vesuvius-erupting-by-moonlight",
+   "title": "Vesuvius Erupting by Moonlight",
+   "year": "1825",
+   "sortYear": 1825,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 7,
+   "location": "private collection",
+   "image": {
+    "site": "Bonhams",
+    "pageUrl": "https://www.bonhams.com/auction/27437/lot/48/sebastian-pether-british-1790-1844-vesuvius-erupting-by-moonlight/",
+    "imageUrl": "https://images1.bonhams.com/image?src=Images%2Flive%2F2022-05%2F11%2F25211802-1-1.jpg",
+    "width": 4224,
+    "height": 2880
+   },
+   "note": "Signed with initials and dated 1825; on panel. Sold at Bonhams' Grand Tour Sale, July 2022, for £20,400, his highest auction price on record. Bonhams' image server answers the workspace; its web pages do not."
+  },
+  {
+   "id": "sebastian-pether/a-river-landscape-with-a-castle-at-sunrise",
+   "title": "A River Landscape with a Castle at Sunrise",
+   "year": "1842",
+   "sortYear": 1842,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 8,
+   "location": "National Trust, The Vyne",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_A_River_Landscape_with_a_Castle_at_Sunrise_-_719393_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Sebastian_Pether_%281790-1844%29_-_A_River_Landscape_with_a_Castle_at_Sunrise_-_719393_-_National_Trust.jpg",
+    "width": 1013,
+    "height": 800
+   },
+   "details": "https://artuk.org/discover/artworks/a-river-landscape-with-a-castle-at-sunrise-220210",
+   "note": "Pair with 'A Ruined Gothic Church beside a River by Moonlight'. No copy of 1500 px or more found (1013×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/the-blacksmiths-forge-moonlight",
+   "title": "The Blacksmith's Forge, Moonlight",
+   "year": "c. 1823",
+   "sortYear": 1823,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 9,
+   "location": "Bruce Castle Museum, London",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_The_Blacksmith%27s_Forge,_Moonlight_-_ldbcm-inv.261_-_Bruce_Castle.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Sebastian_Pether_%281790-1844%29_-_The_Blacksmith%27s_Forge%2C_Moonlight_-_ldbcm-inv.261_-_Bruce_Castle.jpg",
+    "width": 1200,
+    "height": 777
+   },
+   "details": "https://artuk.org/discover/artworks/the-blacksmiths-forge-moonlight-134081",
+   "note": "No copy of 1500 px or more found (1200×777 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/walton-bridge-by-moonlight",
+   "title": "Walton Bridge by Moonlight",
+   "year": "1838",
+   "sortYear": 1838,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 10,
+   "location": "National Trust, Anglesey Abbey",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Walton_Bridge_by_Moonlight_-_515686_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Sebastian_Pether_%281790-1844%29_-_Walton_Bridge_by_Moonlight_-_515686_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 903
+   },
+   "details": "https://artuk.org/discover/artworks/walton-bridge-by-moonlight-170107",
+   "note": "No copy of 1500 px or more found (1200×903 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/chertsey-bridge-by-moonlight",
+   "title": "Chertsey Bridge by Moonlight",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 11,
+   "location": "National Trust, Anglesey Abbey",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Chertsey_Bridge_by_Moonlight_-_515537_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/62/Sebastian_Pether_%281790-1844%29_-_Chertsey_Bridge_by_Moonlight_-_515537_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 913
+   },
+   "details": "https://artuk.org/discover/artworks/chertsey-bridge-by-moonlight-169905",
+   "note": "No copy of 1500 px or more found (1200×913 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/moonlit-river-scene-with-a-capriccio-of-ruins",
+   "title": "Moonlit River Scene with a Capriccio of Ruins",
+   "year": "1842",
+   "sortYear": 1842,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 12,
+   "location": "National Trust, Anglesey Abbey",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlit_River_Scene_with_a_Capriccio_of_Ruins_-_515717_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sebastian_Pether_%281790-1844%29_-_Moonlit_River_Scene_with_a_Capriccio_of_Ruins_-_515717_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 923
+   },
+   "details": "https://artuk.org/discover/artworks/moonlit-river-scene-with-a-capriccio-of-ruins-170139",
+   "note": "No copy of 1500 px or more found (1200×923 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/view-from-kersal-moor-salford",
+   "title": "View from Kersal Moor, Salford",
+   "year": "1820",
+   "sortYear": 1820,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 13,
+   "location": "Salford Museum & Art Gallery",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_View_from_Kersal_Moor,_Salford_-_1944-9_-_Salford_Museum_and_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Sebastian_Pether_%281790-1844%29_-_View_from_Kersal_Moor%2C_Salford_-_1944-9_-_Salford_Museum_and_Art_Gallery.jpg",
+    "width": 1200,
+    "height": 827
+   },
+   "details": "https://artuk.org/discover/artworks/view-from-kersal-moor-salford-165477",
+   "note": "A daylight view; Commons also has a duplicate file of the same photo. No copy of 1500 px or more found (1200×827 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/windsor-castle-and-town-by-moonlight",
+   "title": "Windsor Castle and Town by Moonlight",
+   "year": "after 1828",
+   "sortYear": 1835,
+   "subject": "nocturne",
+   "attribution": "attributed",
+   "rank": 14,
+   "location": "Victoria and Albert Museum, London",
+   "image": {
+    "site": "Victoria and Albert Museum",
+    "pageUrl": "https://collections.vam.ac.uk/item/O134321/",
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2007BM5223/full/full/0/default.jpg",
+    "width": 2500,
+    "height": 1785
+   },
+   "altImage": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_(attributed_to)_-_Windsor_Castle_and_Town_by_Moonlight_-_415-1887_-_Victoria_and_Albert_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Sebastian_Pether_%281790-1844%29_%28attributed_to%29_-_Windsor_Castle_and_Town_by_Moonlight_-_415-1887_-_Victoria_and_Albert_Museum.jpg",
+    "width": 800,
+    "height": 568
+   },
+   "details": "https://artuk.org/discover/artworks/windsor-castle-and-town-by-moonlight-31821",
+   "note": "Catalogued by the V&A as 'attributed to' Pether. Use image 2007BM5223; the older V&A photo 2006BF6710 is mirrored and has a white border."
+  },
+  {
+   "id": "sebastian-pether/moonlit-lake-with-a-ruined-gothic-church-a-church-and-boatmen",
+   "title": "Moonlit Lake with a Ruined Gothic Church, a Church and Boatmen",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 15,
+   "location": "National Trust, Anglesey Abbey",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlit_Lake_with_a_Ruined_Gothic_Church,_a_Church_and_Boatmen_-_515484_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Sebastian_Pether_%281790-1844%29_-_Moonlit_Lake_with_a_Ruined_Gothic_Church%2C_a_Church_and_Boatmen_-_515484_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 993
+   },
+   "details": "https://artuk.org/discover/artworks/moonlit-lake-with-a-ruined-gothic-church-a-church-and-boatmen-169797",
+   "note": "No copy of 1500 px or more found (1200×993 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/moonlit-river-landscape-with-a-castle-a-windmill-and-boatmen",
+   "title": "Moonlit River Landscape with a Castle, a Windmill, and Boatmen",
+   "year": "1823",
+   "sortYear": 1823,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 16,
+   "location": "National Trust, Anglesey Abbey",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlit_River_Landscape_with_a_Castle,_a_Windmill,_and_Boatmen_-_515685_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Sebastian_Pether_%281790-1844%29_-_Moonlit_River_Landscape_with_a_Castle%2C_a_Windmill%2C_and_Boatmen_-_515685_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 993
+   },
+   "details": "https://artuk.org/discover/artworks/moonlit-river-landscape-with-a-castle-a-windmill-and-boatmen-170106",
+   "note": "No copy of 1500 px or more found (1200×993 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/moonlight-1840",
+   "title": "Moonlight",
+   "year": "1840",
+   "sortYear": 1840,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 17,
+   "location": "The Box, Plymouth",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlight_-_PLYMG.1937.81.444_-_The_Box.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Sebastian_Pether_%281790-1844%29_-_Moonlight_-_PLYMG.1937.81.444_-_The_Box.jpg",
+    "width": 1200,
+    "height": 983
+   },
+   "details": "https://artuk.org/discover/artworks/moonlight-147924",
+   "note": "No copy of 1500 px or more found (1200×983 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/moonlit-river-landscape-with-a-monumental-gateway",
+   "title": "Moonlit River Landscape with a Monumental Gateway",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 18,
+   "location": "National Trust, Anglesey Abbey",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlit_River_Landscape_with_a_Monumental_Gateway_-_515698_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Sebastian_Pether_%281790-1844%29_-_Moonlit_River_Landscape_with_a_Monumental_Gateway_-_515698_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 901
+   },
+   "details": "https://artuk.org/discover/artworks/moonlit-river-landscape-with-a-monumental-gateway-170119",
+   "note": "No copy of 1500 px or more found (1200×901 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/moonlight-scene",
+   "title": "Moonlight Scene",
+   "year": "1819",
+   "sortYear": 1819,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 19,
+   "location": "Victoria Art Gallery, Bath",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlight_Scene_-_BATVG_,_P_,_1914.5_-_Victoria_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Sebastian_Pether_%281790-1844%29_-_Moonlight_Scene_-_BATVG_%2C_P_%2C_1914.5_-_Victoria_Art_Gallery.jpg",
+    "width": 800,
+    "height": 554
+   },
+   "details": "https://artuk.org/discover/artworks/moonlight-scene-40214",
+   "note": "No copy of 1500 px or more found (800×554 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/the-thames-at-greenwich",
+   "title": "The Thames at Greenwich",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 20,
+   "location": "Sunderland Museum & Winter Gardens",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_The_Thames_at_Greenwich_-_TWCMS_,_B10566_-_Sunderland_Museum_and_Winter_Gardens.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Sebastian_Pether_%281790-1844%29_-_The_Thames_at_Greenwich_-_TWCMS_%2C_B10566_-_Sunderland_Museum_and_Winter_Gardens.jpg",
+    "width": 800,
+    "height": 449
+   },
+   "details": "https://artuk.org/discover/artworks/the-thames-at-greenwich-34965",
+   "note": "No copy of 1500 px or more found (800×449 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/a-river-scene-with-a-cottage",
+   "title": "A River Scene with a Cottage",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 21,
+   "location": "Government Art Collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_A_River_Scene_with_a_Cottage_-_1006_-_Government_Art_Collection.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Sebastian_Pether_%281790-1844%29_-_A_River_Scene_with_a_Cottage_-_1006_-_Government_Art_Collection.jpg",
+    "width": 1200,
+    "height": 904
+   },
+   "details": "https://artuk.org/discover/artworks/a-river-scene-with-a-cottage-29014",
+   "note": "No copy of 1500 px or more found (1200×904 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/ruined-church-by-moonlight",
+   "title": "Ruined Church by Moonlight",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 22,
+   "location": "The Bowes Museum, Barnard Castle",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Ruined_Church_by_Moonlight_-_O.70_-_Bowes_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Sebastian_Pether_%281790-1844%29_-_Ruined_Church_by_Moonlight_-_O.70_-_Bowes_Museum.jpg",
+    "width": 800,
+    "height": 596
+   },
+   "details": "https://artuk.org/discover/artworks/ruined-church-by-moonlight-45553",
+   "note": "No copy of 1500 px or more found (800×596 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/moonlight-scene-southampton",
+   "title": "Moonlight Scene, Southampton",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 23,
+   "location": "Southampton City Art Gallery",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlight_Scene,_Southampton_-_Temp1_-_Southampton_City_Museums.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Sebastian_Pether_%281790-1844%29_-_Moonlight_Scene%2C_Southampton_-_Temp1_-_Southampton_City_Museums.jpg",
+    "width": 800,
+    "height": 638
+   },
+   "details": "https://artuk.org/discover/artworks/moonlight-scene-southampton-17241",
+   "note": "No copy of 1500 px or more found (800×638 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/landscape-by-moonlight",
+   "title": "Landscape by Moonlight",
+   "year": "c. 1825–40",
+   "sortYear": 1832,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 24,
+   "location": "Shipley Art Gallery, Gateshead",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Landscape_by_Moonlight_-_TWCMS_,_B4946_-_Shipley_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Sebastian_Pether_%281790-1844%29_-_Landscape_by_Moonlight_-_TWCMS_%2C_B4946_-_Shipley_Art_Gallery.jpg",
+    "width": 800,
+    "height": 643
+   },
+   "details": "https://artuk.org/discover/artworks/landscape-by-moonlight-35645",
+   "note": "No copy of 1500 px or more found (800×643 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/lake-scene-moonlight",
+   "title": "Lake Scene, Moonlight",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 25,
+   "location": "Shipley Art Gallery, Gateshead",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Lake_Scene,_Moonlight_-_TWCMS_,_B3204_-_Shipley_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Sebastian_Pether_%281790-1844%29_-_Lake_Scene%2C_Moonlight_-_TWCMS_%2C_B3204_-_Shipley_Art_Gallery.jpg",
+    "width": 800,
+    "height": 554
+   },
+   "details": "https://artuk.org/discover/artworks/lake-scene-moonlight-35644",
+   "note": "No copy of 1500 px or more found (800×554 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/moonlit-river-landscape-ah130",
+   "title": "Moonlit River Landscape",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 26,
+   "location": "Russell-Cotes Art Gallery & Museum, Bournemouth",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlit_River_Landscape_-_AH130_-_Russell-Cotes_Art_Gallery_%5E_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/Sebastian_Pether_%281790-1844%29_-_Moonlit_River_Landscape_-_AH130_-_Russell-Cotes_Art_Gallery_%5E_Museum.jpg",
+    "width": 800,
+    "height": 666
+   },
+   "details": "https://artuk.org/discover/artworks/moonlit-river-landscape-58200",
+   "note": "One of two pictures with this title at the Russell-Cotes (AH130 and AH131). No copy of 1500 px or more found (800×666 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/moonlit-river-landscape-ah131",
+   "title": "Moonlit River Landscape",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 27,
+   "location": "Russell-Cotes Art Gallery & Museum, Bournemouth",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlit_River_Landscape_-_AH131_-_Russell-Cotes_Art_Gallery_%5E_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/Sebastian_Pether_%281790-1844%29_-_Moonlit_River_Landscape_-_AH131_-_Russell-Cotes_Art_Gallery_%5E_Museum.jpg",
+    "width": 800,
+    "height": 662
+   },
+   "details": "https://artuk.org/discover/artworks/moonlit-river-landscape-58201",
+   "note": "One of two pictures with this title at the Russell-Cotes (AH130 and AH131). No copy of 1500 px or more found (800×662 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/watermill-and-bridge",
+   "title": "Watermill and Bridge",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 28,
+   "location": "Wisbech & Fenland Museum",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Watermill_and_Bridge_-_1938.25.41_-_Wisbech_and_Fenland_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Sebastian_Pether_%281790-1844%29_-_Watermill_and_Bridge_-_1938.25.41_-_Wisbech_and_Fenland_Museum.jpg",
+    "width": 1000,
+    "height": 746
+   },
+   "details": "https://artuk.org/discover/artworks/watermill-and-bridge-49511",
+   "note": "A daylight scene. No copy of 1500 px or more found (1000×746 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/moonlight-1836",
+   "title": "Moonlight",
+   "year": "1836",
+   "sortYear": 1836,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 29,
+   "location": "Reading Museum",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_-_Moonlight_-_REDMG_,_1948.160.1_-_Reading_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Sebastian_Pether_%281790-1844%29_-_Moonlight_-_REDMG_%2C_1948.160.1_-_Reading_Museum.jpg",
+    "width": 800,
+    "height": 654
+   },
+   "details": "https://artuk.org/discover/artworks/moonlight-41618",
+   "note": "Very dark, worn surface in the museum photo. No copy of 1500 px or more found (800×654 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/ely-cathedral-in-an-imaginary-landscape-by-moonlight",
+   "title": "Ely Cathedral in an Imaginary Landscape by Moonlight",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "attributed",
+   "rank": 30,
+   "location": "National Trust, Anglesey Abbey",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_(attributed_to)_-_Ely_Cathedral_in_an_Imaginary_Landscape_by_Moonlight_-_515664_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sebastian_Pether_%281790-1844%29_%28attributed_to%29_-_Ely_Cathedral_in_an_Imaginary_Landscape_by_Moonlight_-_515664_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 956
+   },
+   "details": "https://artuk.org/discover/artworks/ely-cathedral-in-an-imaginary-landscape-by-moonlight-170087",
+   "note": "Catalogued as 'attributed to' Pether. No copy of 1500 px or more found (1200×956 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/a-moonlit-bay-with-boatmen-seen-through-a-wooded-glade",
+   "title": "A Moonlit Bay, with Boatmen, Seen through a Wooded Glade",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "attributed",
+   "rank": 31,
+   "location": "National Trust, Anglesey Abbey",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_(attributed_to)_-_A_Moonlit_Bay,_with_Boatmen,_Seen_through_a_Wooded_Glade_-_515525_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Sebastian_Pether_%281790-1844%29_%28attributed_to%29_-_A_Moonlit_Bay%2C_with_Boatmen%2C_Seen_through_a_Wooded_Glade_-_515525_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 840
+   },
+   "details": "https://artuk.org/discover/artworks/a-moonlit-bay-with-boatmen-seen-through-a-wooded-glade-169893",
+   "note": "Catalogued as 'attributed to' Pether. No copy of 1500 px or more found (1200×840 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/moonlit-river-scene-with-a-tower-and-a-cottage",
+   "title": "Moonlit River Scene with a Tower and a Cottage",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "nocturne",
+   "attribution": "attributed",
+   "rank": 32,
+   "location": "National Trust, Anglesey Abbey",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_(attributed_to)_-_Moonlit_River_Scene_with_a_Tower_and_a_Cottage_-_515683_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Sebastian_Pether_%281790-1844%29_%28attributed_to%29_-_Moonlit_River_Scene_with_a_Tower_and_a_Cottage_-_515683_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 988
+   },
+   "details": "https://artuk.org/discover/artworks/moonlit-river-scene-with-a-tower-and-a-cottage-170104",
+   "note": "Catalogued as 'attributed to' Pether. No copy of 1500 px or more found (1200×988 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "sebastian-pether/landscape-with-ruins",
+   "title": "Landscape with Ruins",
+   "year": "unknown",
+   "sortYear": 1830,
+   "subject": "landscape",
+   "attribution": "attributed",
+   "rank": 33,
+   "location": "Laing Art Gallery, Newcastle upon Tyne",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sebastian_Pether_(1790-1844)_(attributed_to)_-_Landscape_with_Ruins_-_TWCMS_,_F13640_-_Laing_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Sebastian_Pether_%281790-1844%29_%28attributed_to%29_-_Landscape_with_Ruins_-_TWCMS_%2C_F13640_-_Laing_Art_Gallery.jpg",
+    "width": 800,
+    "height": 667
+   },
+   "details": "https://artuk.org/discover/artworks/landscape-with-ruins-36602",
+   "note": "Catalogued as 'attributed to' Pether; an evening scene. No copy of 1500 px or more found (800×667 px); fine for Browsing, soft in Gallery."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Ships by Moonlight (Ashmolean Museum)",
+   "reason": "catalogued jointly to Abraham, Sebastian and Henry Pether (1771–1880), so not his alone"
+  },
+  {
+   "title": "Moonlit Landscape (Victoria Gallery & Museum, Liverpool)",
+   "reason": "'circle of' Pether"
+  },
+  {
+   "title": "Moonlit River Scene with a Ruined Castle and a Townscape beyond (National Trust, Anglesey Abbey)",
+   "reason": "'follower of' Pether"
+  },
+  {
+   "title": "Boats on a River by Moonlight (Keble College, Oxford)",
+   "reason": "was 'attributed to' Pether on Art UK, but the record has since been removed; attribution unclear"
+  },
+  {
+   "title": "Boys Bathing by Moonlight with Eton College beyond (signed and dated 1840); A Moonlit View of Windsor Castle with a Traveller and his Horses (signed); View of Mount Vesuvius Erupting, with Figures (all Christie's)",
+   "reason": "Christie's needs the owner's go-ahead before the browser opens its site; can be added later"
+  },
+  {
+   "title": "A Moonlit River Landscape with Figures in a Boat, a City beyond (Christie's South Kensington, 2000; on Commons)",
+   "reason": "only a 512 px sale photo of a minor picture"
+  },
+  {
+   "title": "View from Chelsea Bridge of the Destruction of Drury Lane Theatre (RA 1814); A Caravan Overtaken by a Whirlwind (RA 1826)",
+   "reason": "whereabouts and images unknown"
+  },
+  {
+   "title": "Smaller sale-room pictures (Proantic, Lyon & Turnbull, Leland Little, Roseberys and others)",
+   "reason": "mostly 'attributed', 'circle' or 'follower'; the DNB warns that sale-room Pethers are usually dealers' copies"
+  },
+  {
+   "title": "The Eruption of Vesuvius by Night (Bonhams 2009, Christie's 2016)",
+   "reason": "attributed to his brother Henry Pether"
+  }
+ ]
+}

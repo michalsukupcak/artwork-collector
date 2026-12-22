@@ -1,0 +1,1319 @@
+{
+ "artist": {
+  "born": 1850,
+  "cover": "winter-landscape-at-sunset",
+  "died": 1911,
+  "factsChecked": true,
+  "links": [
+   {
+    "label": "Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Heinrich_Gogarten"
+   },
+   {
+    "label": "Amperland: Borowski, “Heinrich Gogarten (1850–1911)” (2021, PDF)",
+    "url": "https://www.zeitschrift-amperland.de/wp-content/uploads/2025/08/2021-57_057_Borowski_Heinrich_Gogarten_1850-1911.pdf"
+   },
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Heinrich_Gogarten"
+   }
+  ],
+  "movements": [
+   "Düsseldorf School",
+   "Munich School"
+  ],
+  "name": "Heinrich Gogarten",
+  "nationality": "German",
+  "sortName": "Gogarten",
+  "status": "browsing",
+  "summary": {
+   "life": "Emil Heinrich Gogarten was born in Linz am Rhein in 1850 and grew up in Düsseldorf, where he began classes at the Kunstakademie at fifteen while still at school. From 1867 he studied landscape under Oswald Achenbach. He spent the mid-1870s in Paris, where he came to know the open-air painting of the Barbizon circle, and then settled in Hamburg, where he married, taught a few private pupils and sold well. In 1889 the family moved to Munich, and he showed regularly at the Glaspalast. In the 1890s he joined the painters around Dachau and later lived nearby at Karlsfeld. Sales dwindled in his last years, and he died in Munich in 1911.",
+   "style": "Gogarten was above all a painter of winter. His typical picture is a quiet stretch of snow at dusk: a frozen stream or lane, bare birches, a distant church tower and a low sun turning the sky orange, with a wood gatherer or a pair of walkers as small figures. He also painted the moors around Dachau, the Bavarian Alps near Garmisch and, late in life, the coasts of southern Italy. His brushwork is loose and fairly thick, closer to late Impressionist mood painting than to his teacher's polish. Most of his pictures are small, made for middle-class homes. Popular in his lifetime, he was soon largely forgotten, and his work now surfaces mainly at auction."
+  }
+ },
+ "works": {
+  "winter-landscape-at-sunset": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterlandschaft im Abendrot",
+   "rank": 1,
+   "sortYear": 1896,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Heinrich_Gogarten_-_Winterlandschaft_im_Abendrot_%281896%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterlandschaft_im_Abendrot_(1896).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-landscape-at-sunset/thumb.webp",
+    "w": 500,
+    "h": 367
+   },
+   "title": "Winter Landscape at Sunset",
+   "year": "1896"
+  },
+  "winter-evening-near-mitterndorf-dachau": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterabend bei Mitterndorf-Dachau",
+   "rank": 2,
+   "sortYear": 1905,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Heinrich_Gogarten_-_Winterabend_bei_Mitterndorf-Dachau_%281905%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterabend_bei_Mitterndorf-Dachau_(1905).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-evening-near-mitterndorf-dachau/thumb.webp",
+    "w": 500,
+    "h": 380
+   },
+   "title": "Winter Evening near Mitterndorf, Dachau",
+   "year": "1905"
+  },
+  "in-the-dachau-moor": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Im Dachauer Moos",
+   "rank": 3,
+   "sortYear": 1898,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Heinrich_Gogarten_-_Im_Dachauer_Moos_%281898%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Im_Dachauer_Moos_(1898).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/in-the-dachau-moor/thumb.webp",
+    "w": 379,
+    "h": 500
+   },
+   "title": "In the Dachau Moor",
+   "year": "1898"
+  },
+  "monk-on-the-amalfi-coast": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Mönch an der Küste von Amalfi",
+   "rank": 4,
+   "sortYear": 1910,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Heinrich_Gogarten_M%C3%B6nch_an_der_K%C3%BCste_von_Amalfi.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_M%C3%B6nch_an_der_K%C3%BCste_von_Amalfi.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/monk-on-the-amalfi-coast/thumb.webp",
+    "w": 336,
+    "h": 500
+   },
+   "title": "Monk on the Amalfi Coast",
+   "year": "c. 1909–11"
+  },
+  "view-of-the-bay-of-naples": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Blick in die Bucht von Neapel",
+   "rank": 5,
+   "sortYear": 1909,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Heinrich_Gogarten_-_Blick_in_die_Bucht_von_Neapel_%281909%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Blick_in_die_Bucht_von_Neapel_(1909).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "heinrich-gogarten/view-of-the-bay-of-naples/thumb.webp",
+    "w": 500,
+    "h": 332
+   },
+   "title": "View of the Bay of Naples",
+   "year": "1909"
+  },
+  "wood-gatherer-in-the-winter-forest": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 6,
+   "sortYear": 1892,
+   "source": {
+    "imageUrl": "https://www.proantic.com/galerie/alte-kunst/img/1269950-main-65b270b97beae.jpg",
+    "pageUrl": "https://www.proantic.com/en/1269950-wood-collector-in-the-winter-forest-by-heinrich-gogarten-german-1850-1911.html",
+    "site": "Proantic (Alte Kunst, Vienna)",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "title": "Wood Gatherer in the Winter Forest",
+   "year": "1892"
+  },
+  "snowy-path-with-figures-at-sunset": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Verschneiter Weg mit Figurenstaffage bei Sonnenuntergang",
+   "rank": 7,
+   "sortYear": 1881,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Heinrich_Gogarten_-_Verschneiter_Weg_mit_Figurenstaffage_bei_Sonnenuntergang_%281881%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Verschneiter_Weg_mit_Figurenstaffage_bei_Sonnenuntergang_(1881).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/snowy-path-with-figures-at-sunset/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Snowy Path with Figures at Sunset",
+   "year": "1881"
+  },
+  "dachau-summer-landscape": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Dachauer Sommerlandschaft",
+   "rank": 8,
+   "sortYear": 1896,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Henri_Gogarten_-_Dachauer_Sommerlandschaft%2C_1896.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Henri_Gogarten_-_Dachauer_Sommerlandschaft,_1896.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/dachau-summer-landscape/thumb.webp",
+    "w": 500,
+    "h": 285
+   },
+   "title": "Dachau Summer Landscape",
+   "year": "1896"
+  },
+  "the-woman-artist-in-the-countryside": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Die Künstlerin auf dem Lande",
+   "rank": 9,
+   "sortYear": 1902,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Heinrich_Gogarten_Die_K%C3%BCnstlerin_auf_dem_Lande_1902.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Die_K%C3%BCnstlerin_auf_dem_Lande_1902.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/the-woman-artist-in-the-countryside/thumb.webp",
+    "w": 500,
+    "h": 372
+   },
+   "title": "The Woman Artist in the Countryside",
+   "year": "1902"
+  },
+  "at-the-riessersee": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Partie beim Riessersee",
+   "rank": 10,
+   "sortYear": 1894,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Heinrich_Gogarten_-_Partie_beim_Riessersee_%281894%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Partie_beim_Riessersee_(1894).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "heinrich-gogarten/at-the-riessersee/thumb.webp",
+    "w": 500,
+    "h": 384
+   },
+   "title": "At the Riessersee",
+   "year": "1894"
+  },
+  "winter-evening-in-hamburg": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterabend in Hamburg",
+   "rank": 11,
+   "sortYear": 1892,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Heinrich_Gogarten_-_Winterabend_in_Hamburg_%281892%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterabend_in_Hamburg_(1892).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-evening-in-hamburg/thumb.webp",
+    "w": 364,
+    "h": 500
+   },
+   "title": "Winter Evening in Hamburg",
+   "year": "1892"
+  },
+  "poppy-field": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Mohnfeld",
+   "rank": 12,
+   "sortYear": 1903,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Heinrich_Gogarten_Mohnfeld_1903.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Mohnfeld_1903.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/poppy-field/thumb.webp",
+    "w": 500,
+    "h": 370
+   },
+   "title": "Poppy Field",
+   "year": "1903"
+  },
+  "winter-landscape-with-mother-and-child": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 13,
+   "sortYear": 1889,
+   "source": {
+    "imageUrl": "https://cdn.shopify.com/s/files/1/2508/9760/files/BRV2301_w.jpg",
+    "pageUrl": "https://bravefineart.com/products/heinrich-gogarten-winter-landscape-with-mother-child",
+    "site": "Brave Fine Art",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "title": "Winter Landscape with Mother and Child",
+   "year": "1889"
+  },
+  "the-hauser-castle-at-allach": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 14,
+   "sortYear": 1906,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Heinrich_Gogarten_Hauser-Schloss.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Hauser-Schloss.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "architecture",
+   "thumb": {
+    "path": "heinrich-gogarten/the-hauser-castle-at-allach/thumb.webp",
+    "w": 412,
+    "h": 500
+   },
+   "title": "The Hauser Castle at Allach",
+   "year": "c. 1902–11"
+  },
+  "winter-landscape-under-an-evening-glow": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Abendrot über einer Winterlandschaft",
+   "rank": 15,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Heinrich_Gogarten_-_Abendrot_%C3%BCber_einer_Winterlandschaft.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Abendrot_%C3%BCber_einer_Winterlandschaft.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-landscape-under-an-evening-glow/thumb.webp",
+    "w": 500,
+    "h": 278
+   },
+   "title": "Winter Landscape under an Evening Glow",
+   "year": "unknown"
+  },
+  "dusk-over-a-winter-landscape": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Abenddämmerung über einer Winterlandschaft",
+   "rank": 16,
+   "sortYear": 1889,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Heinrich_Gogarten_-_Abendd%C3%A4mmerung_%C3%BCber_einer_Winterlandschaft_%281889%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Abendd%C3%A4mmerung_%C3%BCber_einer_Winterlandschaft_(1889).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/dusk-over-a-winter-landscape/thumb.webp",
+    "w": 500,
+    "h": 380
+   },
+   "title": "Dusk over a Winter Landscape",
+   "year": "1889"
+  },
+  "winter-forest": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterwald",
+   "rank": 17,
+   "sortYear": 1911,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Heinrich_Gogarten_-_Winterwald_%281911%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterwald_(1911).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-forest/thumb.webp",
+    "w": 500,
+    "h": 353
+   },
+   "title": "Winter Forest",
+   "year": "1911"
+  },
+  "skaters-at-dusk-on-a-frozen-canal": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Schlittschuhläufer in der Abenddämmerung auf einem zugefrorenen Kanal",
+   "rank": 18,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Heinrich_Gogarten_-_Schlittschuhl%C3%A4ufer_in_der_Abendd%C3%A4mmerung_auf_einem_zugefrorenen_Kanal_%281880%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Schlittschuhl%C3%A4ufer_in_der_Abendd%C3%A4mmerung_auf_einem_zugefrorenen_Kanal_(1880).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/skaters-at-dusk-on-a-frozen-canal/thumb.webp",
+    "w": 500,
+    "h": 339
+   },
+   "title": "Skaters at Dusk on a Frozen Canal",
+   "year": "1880"
+  },
+  "evening-in-the-hollental": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Abend im Höllenthal",
+   "rank": 19,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Heinrich_Gogarten_Abend_im_H%C3%B6llenthal.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Abend_im_H%C3%B6llenthal.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "heinrich-gogarten/evening-in-the-hollental/thumb.webp",
+    "w": 296,
+    "h": 500
+   },
+   "title": "Evening in the Höllental",
+   "year": "c. 1890"
+  },
+  "the-eibsee-on-an-august-day": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Blick auf den Eibsee an einem Augusttag",
+   "rank": 20,
+   "sortYear": 1898,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Heinrich_Gogarten_-_Blick_auf_den_Eibsee_an_einem_Augusttag_%281898%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Blick_auf_den_Eibsee_an_einem_Augusttag_(1898).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "heinrich-gogarten/the-eibsee-on-an-august-day/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "The Eibsee on an August Day",
+   "year": "1898"
+  },
+  "southern-view": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Südliche Ansicht",
+   "rank": 21,
+   "sortYear": 1911,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Heinrich_Gogarten_S%C3%BCdliche_Ansicht.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_S%C3%BCdliche_Ansicht.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/southern-view/thumb.webp",
+    "w": 500,
+    "h": 362
+   },
+   "title": "Southern View",
+   "year": "1911"
+  },
+  "dachau": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 22,
+   "sortYear": 1903,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Heinrich_Gogarten_-_Dachau_%281903%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Dachau_(1903).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/dachau/thumb.webp",
+    "w": 500,
+    "h": 404
+   },
+   "title": "Dachau",
+   "year": "1903"
+  },
+  "wintry-sunset": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterlicher Sonnenuntergang",
+   "rank": 23,
+   "sortYear": 1891,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Winterlicher-sonnenuntergang.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Winterlicher-sonnenuntergang.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/wintry-sunset/thumb.webp",
+    "w": 500,
+    "h": 375
+   },
+   "title": "Wintry Sunset",
+   "year": "1891"
+  },
+  "winter-landscape-with-deer-and-ravens": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterlandschaft mit Rehen und Raben",
+   "rank": 24,
+   "sortYear": 1893,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Heinrich_Gogarten_Winterlandschaft.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Winterlandschaft.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-landscape-with-deer-and-ravens/thumb.webp",
+    "w": 392,
+    "h": 500
+   },
+   "title": "Winter Landscape with Deer and Ravens",
+   "year": "1893"
+  },
+  "young-woman-with-a-parasol-on-a-forest-bridge": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Junge Frau mit Sonnenschirm auf einer Waldbrücke",
+   "rank": 25,
+   "sortYear": 1893,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Henri_Gogarten_Junge_Frau_mit_Sonnenschirm_auf_einer_Waldbr%C3%BCcke.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Henri_Gogarten_Junge_Frau_mit_Sonnenschirm_auf_einer_Waldbr%C3%BCcke.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/young-woman-with-a-parasol-on-a-forest-bridge/thumb.webp",
+    "w": 395,
+    "h": 500
+   },
+   "title": "Young Woman with a Parasol on a Forest Bridge",
+   "year": "1893"
+  },
+  "wood-gatherers-on-a-snowy-forest-path": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Reisigsammlerinnen auf verschneitem Waldweg",
+   "rank": 26,
+   "sortYear": 1896,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Heinrich_Gogarten_-_Reisigsammlerinnen_auf_verschneitem_Waldweg_%281896%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Reisigsammlerinnen_auf_verschneitem_Waldweg_(1896).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/wood-gatherers-on-a-snowy-forest-path/thumb.webp",
+    "w": 500,
+    "h": 398
+   },
+   "title": "Wood Gatherers on a Snowy Forest Path",
+   "year": "1896"
+  },
+  "wood-gatherer-returning-home-in-a-winter-landscape": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Heimkehrende Reisigsammlerin in Winterlandschaft",
+   "rank": 27,
+   "sortYear": 1897,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Heinrich_Gogarten_-_Heimkehrende_Reisigsammlerin_in_Winterlandschaft_%281897%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Heimkehrende_Reisigsammlerin_in_Winterlandschaft_(1897).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/wood-gatherer-returning-home-in-a-winter-landscape/thumb.webp",
+    "w": 418,
+    "h": 500
+   },
+   "title": "Wood Gatherer Returning Home in a Winter Landscape",
+   "year": "1897"
+  },
+  "wood-gatherer-returning-home-by-a-frozen-stream": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Heimkehrende Reisigsammlerin in Winterlandschaft am gefrorenen Bachlauf",
+   "rank": 28,
+   "sortYear": 1897,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Heinrich_Gogarten_-_Heimkehrende_Reisigsammlerin_in_Winterlandschaft_am_gefrorenen_Bachlauf.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Heimkehrende_Reisigsammlerin_in_Winterlandschaft_am_gefrorenen_Bachlauf.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/wood-gatherer-returning-home-by-a-frozen-stream/thumb.webp",
+    "w": 500,
+    "h": 364
+   },
+   "title": "Wood Gatherer Returning Home by a Frozen Stream",
+   "year": "unknown"
+  },
+  "wanderer-in-a-winter-landscape": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Wanderer in Winterlandschaft",
+   "rank": 29,
+   "sortYear": 1900,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Heinrich_Gogarten_-_Wanderer_in_Winterlandschaft_%28ca._1900%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Wanderer_in_Winterlandschaft_(ca._1900).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/wanderer-in-a-winter-landscape/thumb.webp",
+    "w": 500,
+    "h": 381
+   },
+   "title": "Wanderer in a Winter Landscape",
+   "year": "c. 1900"
+  },
+  "sunset-in-winter": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Sonnenuntergang im Winter",
+   "rank": 30,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Heinrich_Gogarten_-_Sonnenuntergang_im_Winter_%281890%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Sonnenuntergang_im_Winter_(1890).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/sunset-in-winter/thumb.webp",
+    "w": 430,
+    "h": 500
+   },
+   "title": "Sunset in Winter",
+   "year": "1890"
+  },
+  "winter-landscape-with-crows": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 31,
+   "sortYear": 1887,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Winter_landscape_with_crows.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_landscape_with_crows.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-landscape-with-crows/thumb.webp",
+    "w": 397,
+    "h": 500
+   },
+   "title": "Winter Landscape with Crows",
+   "year": "1887"
+  },
+  "thaw": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Thauwetter",
+   "rank": 32,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Heinrich_Gogarten_-_Thauwetter.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Thauwetter.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/thaw/thumb.webp",
+    "w": 382,
+    "h": 500
+   },
+   "title": "Thaw",
+   "year": "c. 1895"
+  },
+  "lake-nemi-in-the-alban-hills": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Lago di Nemi in den Albaner Bergen",
+   "rank": 33,
+   "sortYear": 1886,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Heinrich_Gogarten_-_Lago_di_Nemi_in_den_Albaner_Bergen_%281886%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Lago_di_Nemi_in_den_Albaner_Bergen_(1886).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/lake-nemi-in-the-alban-hills/thumb.webp",
+    "w": 500,
+    "h": 302
+   },
+   "title": "Lake Nemi in the Alban Hills",
+   "year": "1886"
+  },
+  "snow-covered-alpine-rocks-in-evening-light": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Verschneite alpine Felsen im Abendlicht",
+   "rank": 34,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Heinrich_Gogarten_-_Verschneite_alpine_Felsen_im_Abendlicht_%281880%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Verschneite_alpine_Felsen_im_Abendlicht_(1880).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "heinrich-gogarten/snow-covered-alpine-rocks-in-evening-light/thumb.webp",
+    "w": 500,
+    "h": 390
+   },
+   "title": "Snow-Covered Alpine Rocks in Evening Light",
+   "year": "1880"
+  },
+  "the-hollental-and-the-zugspitze": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Höllental Zugspitze",
+   "rank": 35,
+   "sortYear": 1894,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Heinrich_Gogarten_-_H%C3%B6llental_Zugspitze.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_H%C3%B6llental_Zugspitze.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "heinrich-gogarten/the-hollental-and-the-zugspitze/thumb.webp",
+    "w": 373,
+    "h": 500
+   },
+   "title": "The Höllental and the Zugspitze",
+   "year": "unknown"
+  },
+  "winter-landscape-with-a-wood-gatherer": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterlandschaft mit Reisigsammlerin",
+   "rank": 36,
+   "sortYear": 1899,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Heinrich_Gogarten_-_Winterlandschaft_mit_Reisigsammlerin_%281899%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterlandschaft_mit_Reisigsammlerin_(1899).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-landscape-with-a-wood-gatherer/thumb.webp",
+    "w": 390,
+    "h": 500
+   },
+   "title": "Winter Landscape with a Wood Gatherer",
+   "year": "1899"
+  },
+  "woman-gathering-wood-in-a-snowy-forest": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Holz sammelnde Frau im verschneiten Wald",
+   "rank": 37,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Heinrich_Gogarten_-_Holz_sammelnde_Frau_im_verschneiten_Wald.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Holz_sammelnde_Frau_im_verschneiten_Wald.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/woman-gathering-wood-in-a-snowy-forest/thumb.webp",
+    "w": 500,
+    "h": 352
+   },
+   "title": "Woman Gathering Wood in a Snowy Forest",
+   "year": "unknown"
+  },
+  "winter-evening-in-the-forest": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterabend im Walde",
+   "rank": 38,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Heinrich_Gogarten_-_Winterabend_im_Walde.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterabend_im_Walde.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-evening-in-the-forest/thumb.webp",
+    "w": 500,
+    "h": 365
+   },
+   "title": "Winter Evening in the Forest",
+   "year": "unknown"
+  },
+  "harbour-view-at-sunset": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Hafenansicht bei Sonnenuntergang",
+   "rank": 39,
+   "sortYear": 1891,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Heinrich_Gogarten_-_Stimmungsvolle_n%C3%A4chtliche_Hafenansicht.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Stimmungsvolle_n%C3%A4chtliche_Hafenansicht.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "heinrich-gogarten/harbour-view-at-sunset/thumb.webp",
+    "w": 387,
+    "h": 500
+   },
+   "title": "Harbour View at Sunset",
+   "year": "1891"
+  },
+  "winter-evening-landscape-with-figures": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Abendliche Winterlandschaft mit Figuren",
+   "rank": 40,
+   "sortYear": 1894,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Heinrich_Gogarten_-_Abendliche_Winterlandschaft_mit_Figuren_%281894%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Abendliche_Winterlandschaft_mit_Figuren_(1894).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-evening-landscape-with-figures/thumb.webp",
+    "w": 365,
+    "h": 500
+   },
+   "title": "Winter Evening Landscape with Figures",
+   "year": "1894"
+  },
+  "crow-on-a-branch-in-a-winter-landscape": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Krähe auf Geäst in winterlicher Landschaft, im Hintergrund Dorfkirche",
+   "rank": 41,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Heinrich_Gogarten_-_Kr%C3%A4he_auf_Geaest_in_winterlicher_Landschaft%2C_im_Hintergrund_Dorfkirche.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Kr%C3%A4he_auf_Geaest_in_winterlicher_Landschaft,_im_Hintergrund_Dorfkirche.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/crow-on-a-branch-in-a-winter-landscape/thumb.webp",
+    "w": 392,
+    "h": 500
+   },
+   "title": "Crow on a Branch in a Winter Landscape",
+   "year": "unknown"
+  },
+  "spring-landscape": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Frühlingslandschaft",
+   "rank": 42,
+   "sortYear": 1896,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Heinrich_Gogarten_-_Fr%C3%BChlingslandschaft_%281896%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Fr%C3%BChlingslandschaft_(1896).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/spring-landscape/thumb.webp",
+    "w": 500,
+    "h": 411
+   },
+   "title": "Spring Landscape",
+   "year": "1896"
+  },
+  "idyllic-landscape-with-farmstead-and-grazing-cattle": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Idyllische Landschaft mit Bauernhof und grasendem Vieh",
+   "rank": 43,
+   "sortYear": 1884,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Heinrich_Gogarten_-_Idyllische_Landschaft_mit_Bauernhof_und_grasendem_Vieh_%281884%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Idyllische_Landschaft_mit_Bauernhof_und_grasendem_Vieh_(1884).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/idyllic-landscape-with-farmstead-and-grazing-cattle/thumb.webp",
+    "w": 500,
+    "h": 304
+   },
+   "title": "Idyllic Landscape with Farmstead and Grazing Cattle",
+   "year": "1884"
+  },
+  "winter-landscape-1894": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterlandschaft",
+   "rank": 44,
+   "sortYear": 1894,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Heinrich_Gogarten_-_Winterlandschaft_%281894%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterlandschaft_(1894).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-landscape-1894/thumb.webp",
+    "w": 500,
+    "h": 323
+   },
+   "title": "Winter Landscape",
+   "year": "1894"
+  },
+  "wood-gatherer-in-winter": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Reisigsammlerin im Winter",
+   "rank": 45,
+   "sortYear": 1896,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Heinrich_Gogarten_-_Reisigsammlerin_im_Winter_%281896%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Reisigsammlerin_im_Winter_(1896).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/wood-gatherer-in-winter/thumb.webp",
+    "w": 500,
+    "h": 394
+   },
+   "title": "Wood Gatherer in Winter",
+   "year": "1896"
+  },
+  "small-winter-landscape-with-a-windmill-by-a-stream": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Kleine Winterlandschaft mit Windmühle an einem Bach",
+   "rank": 46,
+   "sortYear": 1897,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Heinrich_Gogarten_-_Kleine_Winterlandschaft_mit_Windm%C3%BChle_an_einem_Bach_%281897%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Kleine_Winterlandschaft_mit_Windm%C3%BChle_an_einem_Bach_(1897).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/small-winter-landscape-with-a-windmill-by-a-stream/thumb.webp",
+    "w": 500,
+    "h": 383
+   },
+   "title": "Small Winter Landscape with a Windmill by a Stream",
+   "year": "1897"
+  },
+  "landscape-at-sunset": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Landschaft bei Sonnenuntergang",
+   "rank": 47,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Heinrich_Gogarten_-_Landschaft_bei_Sonnenuntergang_%281880%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Landschaft_bei_Sonnenuntergang_(1880).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/landscape-at-sunset/thumb.webp",
+    "w": 360,
+    "h": 500
+   },
+   "title": "Landscape at Sunset",
+   "year": "1880"
+  },
+  "village-in-winter": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Dorf im Winter",
+   "rank": 48,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Heinrich_Gogarten_-_Dorf_im_Winter.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Dorf_im_Winter.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/village-in-winter/thumb.webp",
+    "w": 500,
+    "h": 363
+   },
+   "title": "Village in Winter",
+   "year": "unknown"
+  },
+  "winter-fun-on-the-ice": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterliches Eisvergnügen",
+   "rank": 49,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Heinrich_Gogarten_-_Winterliches_Eisvergn%C3%BCgen.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterliches_Eisvergn%C3%BCgen.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-fun-on-the-ice/thumb.webp",
+    "w": 500,
+    "h": 389
+   },
+   "title": "Winter Fun on the Ice",
+   "year": "unknown"
+  },
+  "wild-boar-in-a-winter-forest": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Wildschwein im Winterwald",
+   "rank": 50,
+   "sortYear": 1881,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Heinrich_Gogarten_-_Wildschwein_im_Winterwald_%281881%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Wildschwein_im_Winterwald_(1881).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/wild-boar-in-a-winter-forest/thumb.webp",
+    "w": 407,
+    "h": 500
+   },
+   "title": "Wild Boar in a Winter Forest",
+   "year": "1881"
+  },
+  "mountain-waterfall": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Wasserfall im Gebirge",
+   "rank": 51,
+   "sortYear": 1886,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Heinrich_Gogarten_-_Wasserfall_im_Gebirge_%281886%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Wasserfall_im_Gebirge_(1886).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "heinrich-gogarten/mountain-waterfall/thumb.webp",
+    "w": 394,
+    "h": 500
+   },
+   "title": "Mountain Waterfall",
+   "year": "1886"
+  },
+  "the-bleaching-ground": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Wäschebleiche",
+   "rank": 52,
+   "sortYear": 1876,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Heinrich_Gogarten_-_W%C3%A4schebleiche_%281876%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_W%C3%A4schebleiche_(1876).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/the-bleaching-ground/thumb.webp",
+    "w": 500,
+    "h": 392
+   },
+   "title": "The Bleaching Ground",
+   "year": "1876"
+  },
+  "autumn-landscape-with-figures": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Herbstlandschaft mit Figurenstaffage",
+   "rank": 53,
+   "sortYear": 1893,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Heinrich_Gogarten_-_Herbstlandschaft_mit_Figurenstaffage_%281893%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Herbstlandschaft_mit_Figurenstaffage_(1893).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/autumn-landscape-with-figures/thumb.webp",
+    "w": 259,
+    "h": 500
+   },
+   "title": "Autumn Landscape with Figures",
+   "year": "1893"
+  },
+  "winter-forest-with-a-frozen-stream-and-crows": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterliche Waldlandschaft mit gefrorenem Bachlauf und Krähen im Abendlicht",
+   "rank": 54,
+   "sortYear": 1899,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Heinrich_Gogarten_-_Winterliche_Waldlandschaft_mit_gefrorenem_Bachlauf_und_Kr%C3%A4hen_im_Abendlicht.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterliche_Waldlandschaft_mit_gefrorenem_Bachlauf_und_Kr%C3%A4hen_im_Abendlicht.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-forest-with-a-frozen-stream-and-crows/thumb.webp",
+    "w": 423,
+    "h": 500
+   },
+   "title": "Winter Forest with a Frozen Stream and Crows",
+   "year": "1899"
+  },
+  "winter-scene-with-a-windmill": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterszene mit Windmühle",
+   "rank": 55,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Heinrich_Gogarten_-_Winterszene_mit_Windm%C3%BChle.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterszene_mit_Windm%C3%BChle.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-scene-with-a-windmill/thumb.webp",
+    "w": 379,
+    "h": 500
+   },
+   "title": "Winter Scene with a Windmill",
+   "year": "unknown"
+  },
+  "wood-gatherers-near-rome": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Reisigsammlerinnen bei Rom",
+   "rank": 56,
+   "sortYear": 1886,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Heinrich_Gogarten_Reisigsammlerinnen.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Reisigsammlerinnen.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/wood-gatherers-near-rome/thumb.webp",
+    "w": 402,
+    "h": 500
+   },
+   "title": "Wood Gatherers near Rome",
+   "year": "unknown"
+  },
+  "summer-landscape": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Sommerlandschaft",
+   "rank": 57,
+   "sortYear": 1888,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Heinrich_Gogarten_-_Sommerlandschaft_%281888%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Sommerlandschaft_(1888).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/summer-landscape/thumb.webp",
+    "w": 382,
+    "h": 500
+   },
+   "title": "Summer Landscape",
+   "year": "1888"
+  },
+  "winter-landscape-1888": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Winterlandschaft",
+   "rank": 58,
+   "sortYear": 1888,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Heinrich_Gogarten_-_Winterlandschaft_%281888%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterlandschaft_(1888).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "heinrich-gogarten/winter-landscape-1888/thumb.webp",
+    "w": 381,
+    "h": 500
+   },
+   "title": "Winter Landscape",
+   "year": "1888"
+  },
+  "dachau-landscape": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "originalTitle": "Dachauer Landschaft",
+   "rank": 59,
+   "sortYear": 1882,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Heinrich_Gogarten_-_Dachauer_Landschaft_%281882%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Dachauer_Landschaft_(1882).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "heinrich-gogarten/dachau-landscape/thumb.webp",
+    "w": 368,
+    "h": 500
+   },
+   "title": "Dachau Landscape",
+   "year": "1882"
+  }
+ }
+}

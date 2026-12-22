@@ -1,0 +1,595 @@
+{
+ "artist": {
+  "born": 1841,
+  "cover": "fishing-village-on-the-norwegian-coast",
+  "died": 1896,
+  "factsChecked": true,
+  "links": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ludvig_Munthe"
+   },
+   {
+    "label": "Norsk biografisk leksikon",
+    "url": "https://nbl.snl.no/Ludvig_Munthe"
+   },
+   {
+    "label": "Nasjonalmuseet",
+    "url": "https://www.nasjonalmuseet.no/en/collection/producer/54333/ludvig-munthe"
+   },
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Ludvig_Munthe"
+   }
+  ],
+  "movements": [
+   "Düsseldorf School",
+   "Realism"
+  ],
+  "name": "Ludwig Munthe",
+  "nationality": "Norwegian",
+  "sortName": "Munthe",
+  "status": "browsing",
+  "summary": {
+   "life": "Ludvig Munthe, called Ludwig in Germany, was born on 11 March 1841 at Årøy near Sogndal in western Norway, a landowner's son. At seventeen he went to Bergen for lessons with the German-born painter F. W. Schiertz. A Norwegian state grant took him to Düsseldorf in 1861; apart from a few months with Albert Flamm he taught himself, and he stayed there for good, travelling often to the Netherlands. In 1872 he married the Dutch-born Lena Vlierboom, and their son Gerhard became a marine painter in Holland. Munthe won a gold medal at the 1878 Paris World's Fair, was knighted in the Order of St Olav and the Légion d'honneur, and died in Düsseldorf on 30 March 1896.",
+   "style": "Munthe built his reputation on winter. A typical picture shows flat country at dusk or in a thaw: a slushy road scored by cart wheels, bare trees, a scatter of crows, and a strip of yellow or red light under low cloud, shining in the puddles. In 1893 the critic Richard Muther called him the painter of the thawing winter landscape. He also painted snowbound forests, Norwegian and Dutch shores with fishing boats, autumn woods and, late on, rainy Düsseldorf streets under gaslight. From the Düsseldorf manner he moved towards a quieter realism, close to the French Barbizon painters, in muted greys and ochres. Collectors across Europe bought his pictures, and Norwegian critics saw him as a bridge to naturalism."
+  }
+ },
+ "works": {
+  "fishing-village-on-the-norwegian-coast": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Norsk strandsted",
+   "rank": 1,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ludvig_Munthe_-_Fishing_Village_on_the_Norwegian_Coast_-_NG.M.00296_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Fishing_Village_on_the_Norwegian_Coast_-_NG.M.00296_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "ludwig-munthe/fishing-village-on-the-norwegian-coast/thumb.webp",
+    "w": 500,
+    "h": 307
+   },
+   "title": "Fishing Village on the Norwegian Coast",
+   "year": "1878"
+  },
+  "winter-landscape-1873": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Winterlandschaft",
+   "rank": 2,
+   "sortYear": 1873,
+   "source": {
+    "imageUrl": "https://id.smb.museum/digital-asset/4992633",
+    "pageUrl": "https://smb.museum-digital.de/object/143204",
+    "site": "Staatliche Museen zu Berlin",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "title": "Winter Landscape",
+   "year": "1873"
+  },
+  "snow-scene": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "rank": 3,
+   "sortYear": 1873,
+   "source": {
+    "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/SRY/RHU/SRY_RHU_THC0052-001.jpg",
+    "pageUrl": "https://artuk.org/discover/artworks/snow-scene-12855",
+    "site": "Art UK",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "title": "Snow Scene",
+   "year": "1873"
+  },
+  "digging-potatoes": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Potetopptagning",
+   "rank": 4,
+   "sortYear": 1873,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ludvig_Munthe_-_Digging_Potatoes_-_NG.M.00618_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Digging_Potatoes_-_NG.M.00618_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "ludwig-munthe/digging-potatoes/thumb.webp",
+    "w": 500,
+    "h": 305
+   },
+   "title": "Digging Potatoes",
+   "year": "1873"
+  },
+  "alleestrasse-in-dusseldorf": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "rank": 5,
+   "sortYear": 1891,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ludwig_Munthe_-_Stadttheater_und_Alleestra%C3%9Fe_%281891%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Stadttheater_und_Alleestra%C3%9Fe_(1891).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "ludwig-munthe/alleestrasse-in-dusseldorf/thumb.webp",
+    "w": 382,
+    "h": 500
+   },
+   "title": "Alleestraße in Düsseldorf",
+   "year": "1891"
+  },
+  "afternoon-in-autumn": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Sen høstettermiddag",
+   "rank": 6,
+   "sortYear": 1882,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ludvig_Munthe_-_Afternoon_in_Autumn_-_NG.M.00297_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Afternoon_in_Autumn_-_NG.M.00297_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "ludwig-munthe/afternoon-in-autumn/thumb.webp",
+    "w": 500,
+    "h": 320
+   },
+   "title": "Afternoon in Autumn",
+   "year": "1882"
+  },
+  "winter-in-germany": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Tysk vinter",
+   "rank": 7,
+   "sortYear": 1869,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ludvig_Munthe_-_Winter_in_Germany_-_NG.M.00242_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Winter_in_Germany_-_NG.M.00242_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "ludwig-munthe/winter-in-germany/thumb.webp",
+    "w": 452,
+    "h": 500
+   },
+   "title": "Winter in Germany",
+   "year": "1869"
+  },
+  "wooded-landscape-in-snow": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Skoginteriør",
+   "rank": 8,
+   "sortYear": 1870,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Ludvig_Munthe_-_Wooded_Landscape_in_Snow_-_NG.M.03180_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Wooded_Landscape_in_Snow_-_NG.M.03180_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "ludwig-munthe/wooded-landscape-in-snow/thumb.webp",
+    "w": 500,
+    "h": 343
+   },
+   "title": "Wooded Landscape in Snow",
+   "year": "1870"
+  },
+  "winter-landscape-at-sunset-1868": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Vinterlandskap ved solnedgang",
+   "rank": 9,
+   "sortYear": 1868,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ludwig_Munthe_-_Vinterlandskap_med_solnedgang.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Vinterlandskap_med_solnedgang.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "ludwig-munthe/winter-landscape-at-sunset-1868/thumb.webp",
+    "w": 500,
+    "h": 357
+   },
+   "title": "Winter Landscape at Sunset",
+   "year": "1868"
+  },
+  "winter-landscape-1868": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Vinterlandskap",
+   "rank": 10,
+   "sortYear": 1868,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Ludwig_Munthe_-_Vinterlandskap.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Vinterlandskap.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "ludwig-munthe/winter-landscape-1868/thumb.webp",
+    "w": 500,
+    "h": 344
+   },
+   "title": "Winter Landscape",
+   "year": "1868"
+  },
+  "winter-landscape-in-evening-light": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Winterlandschaft im Abendlicht",
+   "rank": 11,
+   "sortYear": 1885,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Ludwig_Munthe_Winterlandschaft_im_Abendlicht.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_Winterlandschaft_im_Abendlicht.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "ludwig-munthe/winter-landscape-in-evening-light/thumb.webp",
+    "w": 500,
+    "h": 321
+   },
+   "title": "Winter Landscape in Evening Light",
+   "year": "before 1896"
+  },
+  "dutch-fisherfolk": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Holländisches Fischervolk",
+   "rank": 12,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ludwig_Munthe_Holl%C3%A4ndisches_Fischervolk.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_Holl%C3%A4ndisches_Fischervolk.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "ludwig-munthe/dutch-fisherfolk/thumb.webp",
+    "w": 500,
+    "h": 415
+   },
+   "title": "Dutch Fisherfolk",
+   "year": "before 1896"
+  },
+  "winter-landscape-antwerp": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "rank": 13,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ludwig_Munthe_-_Winterlandschap_-_1110_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Winterlandschap_-_1110_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "ludwig-munthe/winter-landscape-antwerp/thumb.webp",
+    "w": 500,
+    "h": 279
+   },
+   "title": "Winter Landscape",
+   "year": "unknown"
+  },
+  "village-street-in-holland": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Hollandsk landsbygate",
+   "rank": 14,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ludvig_Munthe_-_Village_Street_in_Holland_-_NG.M.00572_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Village_Street_in_Holland_-_NG.M.00572_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "ludwig-munthe/village-street-in-holland/thumb.webp",
+    "w": 500,
+    "h": 367
+   },
+   "title": "Village Street in Holland",
+   "year": "1895"
+  },
+  "winter-landscape-sunset": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "rank": 15,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2006BE9846/full/full/0/default.jpg",
+    "pageUrl": "https://collections.vam.ac.uk/item/O121223/",
+    "site": "Victoria and Albert Museum",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "title": "Winter Landscape, Sunset",
+   "year": "c. 1870–85"
+  },
+  "winter-scene-sunset": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "rank": 16,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2006BE9847/full/full/0/default.jpg",
+    "pageUrl": "https://collections.vam.ac.uk/item/O125228/",
+    "site": "Victoria and Albert Museum",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "title": "Winter Scene, Sunset",
+   "year": "c. 1870–85"
+  },
+  "winter-scene": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "rank": 17,
+   "sortYear": 1875,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Ludwig_Munthe_-_Vinter_scene.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Vinter_scene.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "ludwig-munthe/winter-scene/thumb.webp",
+    "w": 500,
+    "h": 306
+   },
+   "title": "Winter Scene",
+   "year": "unknown"
+  },
+  "moonlit-night": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Mondnacht",
+   "rank": 18,
+   "sortYear": 1885,
+   "source": {
+    "imageUrl": "https://sachsen.museum-digital.de/data/sachsen/images/118/202203/46841/mondnacht-46841.jpg",
+    "pageUrl": "https://sachsen.museum-digital.de/object/46841",
+    "site": "Kunstsammlungen Chemnitz (museum-digital)",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "title": "Moonlit Night",
+   "year": "unknown"
+  },
+  "hunters-returning-home-at-sunset": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Jäger am Heimweg im Abendrot",
+   "rank": 19,
+   "sortYear": 1876,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Ludvig_Munthe_J%C3%A4ger_am_Heimweg_im_Abendrot_1876.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_J%C3%A4ger_am_Heimweg_im_Abendrot_1876.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "ludwig-munthe/hunters-returning-home-at-sunset/thumb.webp",
+    "w": 500,
+    "h": 244
+   },
+   "title": "Hunters Returning Home at Sunset",
+   "year": "1876"
+  },
+  "washerwomen-by-the-river": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Wäscherinnen am Fluß",
+   "rank": 20,
+   "sortYear": 1894,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ludvig_Munthe_W%C3%A4scherinnen_am_Flu%C3%9F_1894.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_W%C3%A4scherinnen_am_Flu%C3%9F_1894.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "ludwig-munthe/washerwomen-by-the-river/thumb.webp",
+    "w": 500,
+    "h": 299
+   },
+   "title": "Washerwomen by the River",
+   "year": "1894"
+  },
+  "landscape": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Landskap",
+   "rank": 21,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ludvig_Munthe_-_Landscape_-_NG.M.00571_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Landscape_-_NG.M.00571_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "ludwig-munthe/landscape/thumb.webp",
+    "w": 500,
+    "h": 412
+   },
+   "title": "Landscape",
+   "year": "unknown"
+  },
+  "waterfall": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Fossestryk",
+   "rank": 22,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ludvig_Munthe_-_Waterfall_-_NG.M.00573_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Waterfall_-_NG.M.00573_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "ludwig-munthe/waterfall/thumb.webp",
+    "w": 377,
+    "h": 500
+   },
+   "title": "Waterfall",
+   "year": "unknown"
+  },
+  "winter-landscape-with-figures-at-sunset": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "rank": 23,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://collections.culture.tw/chimei_collectionsweb/Image?FileName=5RKGK8MQMSM8MA5FMUMEMIM7M6MRMLMY&Size=1024",
+    "pageUrl": "https://collections.culture.tw/chimei_collectionsweb/en/collection.aspx?GID=M1MLMD",
+    "site": "Chimei Museum",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "title": "A Winter Landscape with Figures at Sunset",
+   "year": "unknown"
+  },
+  "autumnal-town-canal": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Herbstlicher Stadtkanal",
+   "rank": 24,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Ludvig_Munthe_Herbstlicher_Stadtkanal_1890.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_Herbstlicher_Stadtkanal_1890.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "ludwig-munthe/autumnal-town-canal/thumb.webp",
+    "w": 367,
+    "h": 500
+   },
+   "title": "Autumnal Town Canal",
+   "year": "1890"
+  },
+  "winter-landscape-in-the-evening": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "originalTitle": "Abendliche Winterlandschaft",
+   "rank": 25,
+   "sortYear": 1885,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ludwig_Munthe_Abendliche_Winterlandschaft_1885.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_Abendliche_Winterlandschaft_1885.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "ludwig-munthe/winter-landscape-in-the-evening/thumb.webp",
+    "w": 393,
+    "h": 500
+   },
+   "title": "Winter Landscape in the Evening",
+   "year": "1885"
+  },
+  "snow-covered-landscape-at-sunset": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "rank": 26,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sn%C3%B6t%C3%A4ckt_landskap_i_solnedg%C3%A5ng.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sn%C3%B6t%C3%A4ckt_landskap_i_solnedg%C3%A5ng.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "ludwig-munthe/snow-covered-landscape-at-sunset/thumb.webp",
+    "w": 500,
+    "h": 269
+   },
+   "title": "Snow-covered Landscape at Sunset",
+   "year": "unknown"
+  },
+  "sunset-over-a-lake": {
+   "addedAt": "2026-12-17",
+   "attribution": "by",
+   "rank": 27,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ludwig_Munthe_-_Sunset_over_a_lake.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Sunset_over_a_lake.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "ludwig-munthe/sunset-over-a-lake/thumb.webp",
+    "w": 372,
+    "h": 500
+   },
+   "title": "Sunset over a Lake",
+   "year": "unknown"
+  }
+ }
+}

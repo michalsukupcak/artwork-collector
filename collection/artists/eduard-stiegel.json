@@ -1,0 +1,156 @@
+{
+ "artist": {
+  "born": 1818,
+  "cover": "view-of-marburg-1868",
+  "died": 1879,
+  "factsChecked": true,
+  "links": [
+   {
+    "label": "Hessische Biografie",
+    "url": "https://lagis.hessen.de/de/personen/hessische-biografie/alle-eintraege/17046"
+   },
+   {
+    "label": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/pnd104874941X.html"
+   },
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Eduard_Stiegel"
+   }
+  ],
+  "movements": [
+   "Romanticism"
+  ],
+  "name": "Eduard Stiegel",
+  "nationality": "German",
+  "sortName": "Stiegel",
+  "status": "browsing",
+  "summary": {
+   "life": "Elias Eduard Stiegel was born in Kassel on 20 March 1818, the son of Hartmann Stiegel and Elisabeth Kroll, and spent his whole career there. He trained at the Kassel academy of art under the landscape painter Friedrich Wilhelm Müller. He showed at the Berlin Academy exhibitions of 1852, 1869 and 1870, and regularly with the Kassel Kunstverein between 1863 and 1875. He gave drawing lessons to the young prince who later became Kaiser Wilhelm II. From 1867 he taught freehand drawing at the Kassel academy, where he was made professor and put in charge of the new watercolour class. He died in Kassel on 18 December 1879.",
+   "style": "Stiegel was a painter of his own region. Most of his pictures show Hessian towns and countryside: Kassel and its Karlsaue park, Marburg above the Lahn, Fritzlar with its towers, along with Rhine views such as Bacharach and motifs from Thuringia. He worked in a late Romantic manner, setting carefully drawn old buildings in strong atmospheric light, from mild summer evenings to frosty moonlit winter nights, and peopling them with small figures of townsfolk and villagers in local dress. He also painted the occasional still life. Little known outside Hesse, he is best represented in the Kassel state museums, which hold several of his landscapes, and his town views still appear at German auctions."
+  }
+ },
+ "works": {
+  "view-of-marburg-1868": {
+   "addedAt": "2026-12-18",
+   "attribution": "by",
+   "originalTitle": "Ansicht von Marburg mit alter Universität, Lahnbrücke und Deutschherrenmühle",
+   "rank": 1,
+   "sortYear": 1868,
+   "source": {
+    "imageUrl": "https://www.lempertz.com/lempertz_api/images/1064-146-Eduard-Stiegel-View-of-Marburg.jpg",
+    "pageUrl": "https://www.lempertz.com/en/catalogues/lot/1064-1/146-eduard-stiegel.html",
+    "site": "Lempertz",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "title": "View of Marburg with the Old University, Lahn Bridge and Deutschherrenmühle",
+   "year": "1868"
+  },
+  "winter-view-of-fritzlar": {
+   "addedAt": "2026-12-18",
+   "attribution": "by",
+   "originalTitle": "Winterliche Ansicht von Fritzlar mit dem Grauen Turm",
+   "rank": 2,
+   "sortYear": 1865,
+   "source": {
+    "imageUrl": "https://veryimportantlot.com/assets/image/picture_157126/049a6/6uh3vepwfnme-wo2brm58qpicog3hnjqg-wzkouha0qmurzr-srx1tmvwvokd6xs1524402264jpg__lot_view_hq_v1.jpeg",
+    "pageUrl": "https://veryimportantlot.com/en/lot/view/eduard-stiegel-66183",
+    "site": "Kunstauktionshaus Schloss Ahlden (photo via veryimportantlot)",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "title": "Winter View of Fritzlar with the Grey Tower",
+   "year": "unknown"
+  },
+  "sunday-morning-in-a-hessian-village": {
+   "addedAt": "2026-12-18",
+   "attribution": "by",
+   "originalTitle": "Sonntagsmorgen in einem hessischen Dorf",
+   "rank": 3,
+   "sortYear": 1860,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Eduard_Stiegel_-_%2C_a_Hessian_landscape_painter%2C_studied_landscape_painting_with_Friedrich_Wilhelm_M%C3%BCller_at_the_Kassel_Academy%2C_where_he_later_taught_as_a_professor.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Eduard_Stiegel_-_,_a_Hessian_landscape_painter,_studied_landscape_painting_with_Friedrich_Wilhelm_M%C3%BCller_at_the_Kassel_Academy,_where_he_later_taught_as_a_professor.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "eduard-stiegel/sunday-morning-in-a-hessian-village/thumb.webp",
+    "w": 500,
+    "h": 355
+   },
+   "title": "Sunday Morning in a Hessian Village",
+   "year": "unknown"
+  },
+  "view-of-bacharach": {
+   "addedAt": "2026-12-18",
+   "attribution": "by",
+   "originalTitle": "Ansicht von Bacharach am Rhein",
+   "rank": 4,
+   "sortYear": 1869,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Eduard_Stiegel_-_Ansicht_von_Baccharach_am_Rhein_Blick_auf_das_s%C3%BCdliche_Stadttor_mit_Figurenstaffage%2C_im_Mittel-_und_Hintergrund_die_Peterkirche%2C_die_Wernerkapelle_und_Burgruine.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Eduard_Stiegel_-_Ansicht_von_Baccharach_am_Rhein_Blick_auf_das_s%C3%BCdliche_Stadttor_mit_Figurenstaffage,_im_Mittel-_und_Hintergrund_die_Peterkirche,_die_Wernerkapelle_und_Burgruine.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "eduard-stiegel/view-of-bacharach/thumb.webp",
+    "w": 295,
+    "h": 353
+   },
+   "title": "View of Bacharach on the Rhine",
+   "year": "1869 (?)"
+  },
+  "german-landscape": {
+   "addedAt": "2026-12-18",
+   "attribution": "by",
+   "rank": 5,
+   "sortYear": 1860,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Eduard_Stiegel_-_%2C_German_landscape%2C_oil_on_canvas%2C_signed_bottom_right%2C_framed.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Eduard_Stiegel_-_,_German_landscape,_oil_on_canvas,_signed_bottom_right,_framed.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "eduard-stiegel/german-landscape/thumb.webp",
+    "w": 500,
+    "h": 363
+   },
+   "title": "German Landscape",
+   "year": "unknown"
+  },
+  "still-life-with-a-dead-duck-and-a-cat": {
+   "addedAt": "2026-12-18",
+   "attribution": "by",
+   "originalTitle": "Stillleben mit toter Ente, Blumenkohl, Flaschen und Eiern",
+   "rank": 6,
+   "sortYear": 1850,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Eduard_Stiegel_-_b6c4ab4812_%282%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Eduard_Stiegel_-_b6c4ab4812_(2).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "still life",
+   "thumb": {
+    "path": "eduard-stiegel/still-life-with-a-dead-duck-and-a-cat/thumb.webp",
+    "w": 500,
+    "h": 442
+   },
+   "title": "Still Life with a Dead Duck and a Cat",
+   "year": "unknown"
+  }
+ }
+}

@@ -1,0 +1,634 @@
+{
+ "artist": {
+  "slug": "ludwig-munthe",
+  "name": "Ludwig Munthe",
+  "sortName": "Munthe",
+  "born": 1841,
+  "died": 1896,
+  "birthPlace": "Årøy, near Sogndal, Norway",
+  "deathPlace": "Düsseldorf",
+  "nameVariants": [
+   "Ludvig Munthe (Norwegian spelling, used by Norwegian and most English sources)"
+  ],
+  "nationality": "Norwegian",
+  "movements": [
+   "Düsseldorf School",
+   "Realism"
+  ],
+  "summary": {
+   "life": "Ludvig Munthe, called Ludwig in Germany, was born on 11 March 1841 at Årøy near Sogndal in western Norway, a landowner's son. At seventeen he went to Bergen for lessons with the German-born painter F. W. Schiertz. A Norwegian state grant took him to Düsseldorf in 1861; apart from a few months with Albert Flamm he taught himself, and he stayed there for good, travelling often to the Netherlands. In 1872 he married the Dutch-born Lena Vlierboom, and their son Gerhard became a marine painter in Holland. Munthe won a gold medal at the 1878 Paris World's Fair, was knighted in the Order of St Olav and the Légion d'honneur, and died in Düsseldorf on 30 March 1896.",
+   "style": "Munthe built his reputation on winter. A typical picture shows flat country at dusk or in a thaw: a slushy road scored by cart wheels, bare trees, a scatter of crows, and a strip of yellow or red light under low cloud, shining in the puddles. In 1893 the critic Richard Muther called him the painter of the thawing winter landscape. He also painted snowbound forests, Norwegian and Dutch shores with fishing boats, autumn woods and, late on, rainy Düsseldorf streets under gaslight. From the Düsseldorf manner he moved towards a quieter realism, close to the French Barbizon painters, in muted greys and ochres. Collectors across Europe bought his pictures, and Norwegian critics saw him as a bridge to naturalism."
+  },
+  "links": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ludvig_Munthe"
+   },
+   {
+    "label": "Norsk biografisk leksikon",
+    "url": "https://nbl.snl.no/Ludvig_Munthe"
+   },
+   {
+    "label": "Nasjonalmuseet",
+    "url": "https://www.nasjonalmuseet.no/en/collection/producer/54333/ludvig-munthe"
+   },
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Ludvig_Munthe"
+   }
+  ],
+  "sources": [
+   "Norsk biografisk leksikon, 'Ludvig Munthe'",
+   "Store norske leksikon, 'Ludvig Munthe – maler'",
+   "English Wikipedia, 'Ludvig Munthe'",
+   "Nasjonalmuseet, Oslo, artist record 54333 and object records",
+   "Alte Nationalgalerie, Berlin, A I 952 (museum-digital)",
+   "Kunstpalast, Düsseldorf, M 4808",
+   "Victoria and Albert Museum, 1080-1886 and 1063-1886",
+   "Wikidata Q327843"
+  ],
+  "factNotes": [
+   "Dates and places agree in Norsk biografisk leksikon, Store norske leksikon, Nasjonalmuseet, Wikidata and English Wikipedia: born Årøy near Sogndal 11 March 1841, died Düsseldorf 30 March 1896.",
+   "Training: sources differ on emphasis. English Wikipedia calls him a pupil of Albert Flamm at the Düsseldorf Academy; Norsk biografisk leksikon says he had only about six months with Flamm and was largely self-taught; Store norske leksikon names Sophus Jacobsen as a teacher, while NBL says Jacobsen's winter pictures were his early model.",
+   "Nationality: Norwegian (NBL, SNL, Nasjonalmuseet). English Wikipedia calls him 'Norwegian-born, German' because he lived in Düsseldorf from 1861.",
+   "Movements: Düsseldorf School (all sources). 'Realism' follows the V&A and NBL's account of his later naturalistic manner; SNL notes Barbizon influence.",
+   "Name: the app uses 'Ludwig' (German spelling); Norwegian museums, NBL and English Wikipedia use 'Ludvig'."
+  ]
+ },
+ "works": [
+  {
+   "id": "ludwig-munthe/fishing-village-on-the-norwegian-coast",
+   "title": "Fishing Village on the Norwegian Coast",
+   "originalTitle": "Norsk strandsted",
+   "year": "1878",
+   "sortYear": 1878,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 1,
+   "location": "Nasjonalmuseet, Oslo",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Fishing_Village_on_the_Norwegian_Coast_-_NG.M.00296_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/Ludvig_Munthe_-_Fishing_Village_on_the_Norwegian_Coast_-_NG.M.00296_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "width": 4000,
+    "height": 2455
+   },
+   "note": "NG.M.00296; oil on canvas, 125.5 × 202.5 cm. Gold medal at the 1878 Paris World's Fair; given to the National Gallery in 1881."
+  },
+  {
+   "id": "ludwig-munthe/winter-landscape-1873",
+   "title": "Winter Landscape",
+   "originalTitle": "Winterlandschaft",
+   "year": "1873",
+   "sortYear": 1873,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 2,
+   "location": "Alte Nationalgalerie, Berlin",
+   "image": {
+    "site": "Staatliche Museen zu Berlin",
+    "pageUrl": "https://smb.museum-digital.de/object/143204",
+    "imageUrl": "https://id.smb.museum/digital-asset/4992633",
+    "width": 3425,
+    "height": 1839
+   },
+   "note": "A I 952; oil on canvas, 66 × 123 cm. The museum's text quotes Richard Muther (1893) calling Munthe the painter of the winter landscape in thaw. Photo: Andres Kilger, CC BY-NC-SA."
+  },
+  {
+   "id": "ludwig-munthe/snow-scene",
+   "title": "Snow Scene",
+   "year": "1873",
+   "sortYear": 1873,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 3,
+   "location": "Royal Holloway, University of London",
+   "image": {
+    "site": "Art UK",
+    "pageUrl": "https://artuk.org/discover/artworks/snow-scene-12855",
+    "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/SRY/RHU/SRY_RHU_THC0052-001.jpg",
+    "width": 1200,
+    "height": 718
+   },
+   "altImage": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_(1841-1896)_-_Snow_Scene_-_THC0052_-_Royal_Holloway,_University_of_London.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Ludwig_Munthe_%281841-1896%29_-_Snow_Scene_-_THC0052_-_Royal_Holloway%2C_University_of_London.jpg",
+    "width": 800,
+    "height": 479
+   },
+   "note": "THC0052; oil on canvas, 126.9 × 205.6 cm, one of his largest. Bought for Thomas Holloway in 1883. Commons copy is only 800 px. No copy of 1500 px or more found (1200×718 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "ludwig-munthe/digging-potatoes",
+   "title": "Digging Potatoes",
+   "originalTitle": "Potetopptagning",
+   "year": "1873",
+   "sortYear": 1873,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 4,
+   "location": "Nasjonalmuseet, Oslo",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Digging_Potatoes_-_NG.M.00618_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ludvig_Munthe_-_Digging_Potatoes_-_NG.M.00618_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "width": 1012,
+    "height": 617
+   },
+   "note": "NG.M.00618; oil on canvas, 128 × 208 cm. Named in Norsk biografisk leksikon and Store norske leksikon. Bought 1903. The museum's own image is also 1012 px. No copy of 1500 px or more found (1012×617 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "ludwig-munthe/alleestrasse-in-dusseldorf",
+   "title": "Alleestraße in Düsseldorf",
+   "year": "1891",
+   "sortYear": 1891,
+   "subject": "city view",
+   "attribution": "by",
+   "rank": 5,
+   "location": "Kunstpalast, Düsseldorf",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Stadttheater_und_Alleestra%C3%9Fe_(1891).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ludwig_Munthe_-_Stadttheater_und_Alleestra%C3%9Fe_%281891%29.jpg",
+    "width": 1400,
+    "height": 1833
+   },
+   "note": "M 4808; oil on canvas, 103.3 × 80.2 cm; on display. Sleet and gaslight on today's Heinrich-Heine-Allee, with the city theatre. Commons copy has no stated source; the Kunstpalast photo is not openly licensed."
+  },
+  {
+   "id": "ludwig-munthe/afternoon-in-autumn",
+   "title": "Afternoon in Autumn",
+   "originalTitle": "Sen høstettermiddag",
+   "year": "1882",
+   "sortYear": 1882,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 6,
+   "location": "Nasjonalmuseet, Oslo",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Afternoon_in_Autumn_-_NG.M.00297_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ludvig_Munthe_-_Afternoon_in_Autumn_-_NG.M.00297_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "width": 1012,
+    "height": 647
+   },
+   "note": "NG.M.00297; oil on canvas, 85 × 131 cm; bought the year it was painted. Probably the 'Høst i skogen' (1882) named in Norsk biografisk leksikon. No copy of 1500 px or more found (1012×647 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "ludwig-munthe/winter-in-germany",
+   "title": "Winter in Germany",
+   "originalTitle": "Tysk vinter",
+   "year": "1869",
+   "sortYear": 1869,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 7,
+   "location": "Nasjonalmuseet, Oslo",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Winter_in_Germany_-_NG.M.00242_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ludvig_Munthe_-_Winter_in_Germany_-_NG.M.00242_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "width": 2710,
+    "height": 3000
+   },
+   "note": "NG.M.00242; oil on canvas, 113 × 103 cm; bought 1870."
+  },
+  {
+   "id": "ludwig-munthe/wooded-landscape-in-snow",
+   "title": "Wooded Landscape in Snow",
+   "originalTitle": "Skoginteriør",
+   "year": "1870",
+   "sortYear": 1870,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 8,
+   "location": "Nasjonalmuseet, Oslo",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Wooded_Landscape_in_Snow_-_NG.M.03180_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Ludvig_Munthe_-_Wooded_Landscape_in_Snow_-_NG.M.03180_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "width": 4000,
+    "height": 2746
+   },
+   "note": "NG.M.03180; oil on canvas, 55 × 81 cm. Lent to the exhibition 'Mellom to verdener' at Blaafarveværket, 2022."
+  },
+  {
+   "id": "ludwig-munthe/winter-landscape-at-sunset-1868",
+   "title": "Winter Landscape at Sunset",
+   "originalTitle": "Vinterlandskap ved solnedgang",
+   "year": "1868",
+   "sortYear": 1868,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 9,
+   "location": "KODE, Bergen",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Vinterlandskap_med_solnedgang.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ludwig_Munthe_-_Vinterlandskap_med_solnedgang.jpg",
+    "width": 2000,
+    "height": 1429
+   },
+   "note": "BB.M.00215; oil, 43.5 × 60 cm. Commons copy via Bridgeman Images; shown in the Wikipedia article's gallery."
+  },
+  {
+   "id": "ludwig-munthe/winter-landscape-1868",
+   "title": "Winter Landscape",
+   "originalTitle": "Vinterlandskap",
+   "year": "1868",
+   "sortYear": 1868,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 10,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Vinterlandskap.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Ludwig_Munthe_-_Vinterlandskap.jpg",
+    "width": 2000,
+    "height": 1377
+   },
+   "note": "A deer in a snowbound forest. Commons copy via Bridgeman Images (no. 366216); shown in the Wikipedia article's gallery. Collection not stated."
+  },
+  {
+   "id": "ludwig-munthe/winter-landscape-in-evening-light",
+   "title": "Winter Landscape in Evening Light",
+   "originalTitle": "Winterlandschaft im Abendlicht",
+   "year": "before 1896",
+   "sortYear": 1885,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 11,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_Winterlandschaft_im_Abendlicht.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/Ludwig_Munthe_Winterlandschaft_im_Abendlicht.jpg",
+    "width": 4721,
+    "height": 3028
+   },
+   "note": "Sold at Dorotheum, Vienna; shown in the Wikipedia article's gallery. Undated."
+  },
+  {
+   "id": "ludwig-munthe/dutch-fisherfolk",
+   "title": "Dutch Fisherfolk",
+   "originalTitle": "Holländisches Fischervolk",
+   "year": "before 1896",
+   "sortYear": 1890,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 12,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_Holl%C3%A4ndisches_Fischervolk.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Ludwig_Munthe_Holl%C3%A4ndisches_Fischervolk.jpg",
+    "width": 1200,
+    "height": 996
+   },
+   "note": "Sold at Düsseldorfer Auktionshaus; shown in the Wikipedia article's gallery as 'Dutch Fishermen'. Undated. No copy of 1500 px or more found (1200×996 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "ludwig-munthe/winter-landscape-antwerp",
+   "title": "Winter Landscape",
+   "year": "unknown",
+   "sortYear": 1880,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 13,
+   "location": "Royal Museum of Fine Arts Antwerp (KMSKA)",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Winterlandschap_-_1110_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Ludwig_Munthe_-_Winterlandschap_-_1110_-_Royal_Museum_of_Fine_Arts_Antwerp.tiff",
+    "width": 6919,
+    "height": 3860
+   },
+   "note": "Inv. 1110; oil on canvas, 60.5 × 109 cm. Undated. Commons original is a TIFF: fetch a resized JPEG."
+  },
+  {
+   "id": "ludwig-munthe/village-street-in-holland",
+   "title": "Village Street in Holland",
+   "originalTitle": "Hollandsk landsbygate",
+   "year": "1895",
+   "sortYear": 1895,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 14,
+   "location": "Nasjonalmuseet, Oslo",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Village_Street_in_Holland_-_NG.M.00572_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ludvig_Munthe_-_Village_Street_in_Holland_-_NG.M.00572_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "width": 974,
+    "height": 714
+   },
+   "note": "NG.M.00572; oil on canvas, 41 × 54.5 cm; bought 1901. One of his last pictures. No copy of 1500 px or more found (974×714 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "ludwig-munthe/winter-landscape-sunset",
+   "title": "Winter Landscape, Sunset",
+   "year": "c. 1870–85",
+   "sortYear": 1878,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 15,
+   "location": "Victoria and Albert Museum, London",
+   "image": {
+    "site": "Victoria and Albert Museum",
+    "pageUrl": "https://collections.vam.ac.uk/item/O121223/",
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2006BE9846/full/full/0/default.jpg",
+    "width": 2500,
+    "height": 1481
+   },
+   "altImage": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_(1841-1896)_-_Winter_Landscape,_Sunset_-_1080-1886_-_Victoria_and_Albert_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Ludwig_Munthe_%281841-1896%29_-_Winter_Landscape%2C_Sunset_-_1080-1886_-_Victoria_and_Albert_Museum.jpg",
+    "width": 800,
+    "height": 463
+   },
+   "note": "1080-1886; oil on canvas, about 70 × 87 cm. Bequeathed by Joshua Dixon. Frozen lake with rowing boats at sunset."
+  },
+  {
+   "id": "ludwig-munthe/winter-scene-sunset",
+   "title": "Winter Scene, Sunset",
+   "year": "c. 1870–85",
+   "sortYear": 1878,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 16,
+   "location": "Victoria and Albert Museum, London",
+   "image": {
+    "site": "Victoria and Albert Museum",
+    "pageUrl": "https://collections.vam.ac.uk/item/O125228/",
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2006BE9847/full/full/0/default.jpg",
+    "width": 2500,
+    "height": 1787
+   },
+   "altImage": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_(1841-1896)_-_Winter_Scene,_Sunset_-_1063-1886_-_Victoria_and_Albert_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Ludwig_Munthe_%281841-1896%29_-_Winter_Scene%2C_Sunset_-_1063-1886_-_Victoria_and_Albert_Museum.jpg",
+    "width": 800,
+    "height": 510
+   },
+   "note": "1063-1886; oil on canvas, about 35 × 53 cm."
+  },
+  {
+   "id": "ludwig-munthe/winter-scene",
+   "title": "Winter Scene",
+   "year": "unknown",
+   "sortYear": 1875,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 17,
+   "location": "Museums Sheffield",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Vinter_scene.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Ludwig_Munthe_-_Vinter_scene.jpg",
+    "width": 2000,
+    "height": 1225
+   },
+   "altImage": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_(1841-1896)_-_Winter_Scene_-_VIS.1580_-_Sheffield_Galleries_and_Museums_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ludwig_Munthe_%281841-1896%29_-_Winter_Scene_-_VIS.1580_-_Sheffield_Galleries_and_Museums_Trust.jpg",
+    "width": 800,
+    "height": 491
+   },
+   "note": "VIS.1580 (Art UK: winter-scene-71636). Commons copy via Bridgeman Images, larger than Art UK's. Undated."
+  },
+  {
+   "id": "ludwig-munthe/moonlit-night",
+   "title": "Moonlit Night",
+   "originalTitle": "Mondnacht",
+   "year": "unknown",
+   "sortYear": 1885,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 18,
+   "location": "Kunstsammlungen Chemnitz",
+   "image": {
+    "site": "Kunstsammlungen Chemnitz (museum-digital)",
+    "pageUrl": "https://sachsen.museum-digital.de/object/46841",
+    "imageUrl": "https://sachsen.museum-digital.de/data/sachsen/images/118/202203/46841/mondnacht-46841.jpg",
+    "width": 11312,
+    "height": 15172
+   },
+   "note": "Inv. 35; oil on panel, 59.9 × 44.8 cm. A pond in a birch wood under a full moon. Photo: Jürgen Seidel, CC BY-NC-ND."
+  },
+  {
+   "id": "ludwig-munthe/hunters-returning-home-at-sunset",
+   "title": "Hunters Returning Home at Sunset",
+   "originalTitle": "Jäger am Heimweg im Abendrot",
+   "year": "1876",
+   "sortYear": 1876,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 19,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_J%C3%A4ger_am_Heimweg_im_Abendrot_1876.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Ludvig_Munthe_J%C3%A4ger_am_Heimweg_im_Abendrot_1876.jpg",
+    "width": 5000,
+    "height": 2440
+   },
+   "note": "Signed and dated 1876; oil on canvas, 44.5 × 89.5 cm. Sold at Dorotheum, Vienna."
+  },
+  {
+   "id": "ludwig-munthe/washerwomen-by-the-river",
+   "title": "Washerwomen by the River",
+   "originalTitle": "Wäscherinnen am Fluß",
+   "year": "1894",
+   "sortYear": 1894,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 20,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_W%C3%A4scherinnen_am_Flu%C3%9F_1894.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Ludvig_Munthe_W%C3%A4scherinnen_am_Flu%C3%9F_1894.jpg",
+    "width": 5000,
+    "height": 2996
+   },
+   "note": "Signed and dated 1894; oil on canvas, 65 × 107 cm. Sold at Dorotheum, Vienna."
+  },
+  {
+   "id": "ludwig-munthe/landscape",
+   "title": "Landscape",
+   "originalTitle": "Landskap",
+   "year": "unknown",
+   "sortYear": 1880,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 21,
+   "location": "Nasjonalmuseet, Oslo",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Landscape_-_NG.M.00571_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Ludvig_Munthe_-_Landscape_-_NG.M.00571_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "width": 867,
+    "height": 714
+   },
+   "note": "NG.M.00571; oil on canvas, 31 × 36.5 cm; bought 1901. Undated (the museum gives no year). No copy of 1500 px or more found (867×714 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "ludwig-munthe/waterfall",
+   "title": "Waterfall",
+   "originalTitle": "Fossestryk",
+   "year": "unknown",
+   "sortYear": 1880,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 22,
+   "location": "Nasjonalmuseet, Oslo",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_-_Waterfall_-_NG.M.00573_-_National_Museum_of_Art,_Architecture_and_Design.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ludvig_Munthe_-_Waterfall_-_NG.M.00573_-_National_Museum_of_Art%2C_Architecture_and_Design.jpg",
+    "width": 538,
+    "height": 714
+   },
+   "note": "NG.M.00573; oil on canvas, 52.5 × 41.5 cm; bought 1901. Undated. No copy of 1500 px or more found (538×714 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "ludwig-munthe/winter-landscape-with-figures-at-sunset",
+   "title": "A Winter Landscape with Figures at Sunset",
+   "year": "unknown",
+   "sortYear": 1880,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 23,
+   "location": "Chimei Museum, Tainan",
+   "image": {
+    "site": "Chimei Museum",
+    "pageUrl": "https://collections.culture.tw/chimei_collectionsweb/en/collection.aspx?GID=M1MLMD",
+    "imageUrl": "https://collections.culture.tw/chimei_collectionsweb/Image?FileName=5RKGK8MQMSM8MA5FMUMEMIM7M6MRMLMY&Size=1024",
+    "width": 787,
+    "height": 1024
+   },
+   "note": "Acc. 0001445; oil, 60.3 × 44.6 cm. Undated. No copy of 1500 px or more found (787×1024 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "ludwig-munthe/autumnal-town-canal",
+   "title": "Autumnal Town Canal",
+   "originalTitle": "Herbstlicher Stadtkanal",
+   "year": "1890",
+   "sortYear": 1890,
+   "subject": "city view",
+   "attribution": "by",
+   "rank": 24,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludvig_Munthe_Herbstlicher_Stadtkanal_1890.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Ludvig_Munthe_Herbstlicher_Stadtkanal_1890.jpg",
+    "width": 733,
+    "height": 1000
+   },
+   "note": "Signed and dated (18)90; oil on panel, 68 × 50 cm. Sold at Düsseldorfer Auktionshaus. No copy of 1500 px or more found (733×1000 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "ludwig-munthe/winter-landscape-in-the-evening",
+   "title": "Winter Landscape in the Evening",
+   "originalTitle": "Abendliche Winterlandschaft",
+   "year": "1885",
+   "sortYear": 1885,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 25,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_Abendliche_Winterlandschaft_1885.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Ludwig_Munthe_Abendliche_Winterlandschaft_1885.jpg",
+    "width": 1023,
+    "height": 1300
+   },
+   "note": "Signed and dated (18)85; oil on canvas, 54.5 × 42 cm. Sold at Lempertz, Cologne. No copy of 1500 px or more found (1023×1300 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "ludwig-munthe/snow-covered-landscape-at-sunset",
+   "title": "Snow-covered Landscape at Sunset",
+   "year": "unknown",
+   "sortYear": 1880,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 26,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sn%C3%B6t%C3%A4ckt_landskap_i_solnedg%C3%A5ng.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/Sn%C3%B6t%C3%A4ckt_landskap_i_solnedg%C3%A5ng.jpg",
+    "width": 4547,
+    "height": 2734
+   },
+   "note": "Oil on canvas, 46 × 81.5 cm. Sold at Bukowskis, Stockholm. The photo includes the gilt frame: crop at download."
+  },
+  {
+   "id": "ludwig-munthe/sunset-over-a-lake",
+   "title": "Sunset over a Lake",
+   "year": "unknown",
+   "sortYear": 1880,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 27,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ludwig_Munthe_-_Sunset_over_a_lake.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Ludwig_Munthe_-_Sunset_over_a_lake.jpg",
+    "width": 1958,
+    "height": 2631
+   },
+   "note": "Sold at Bonhams, London, 20 April 2010, lot 9. Undated."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Pine Forest in Winter (1870), Hamburger Kunsthalle",
+   "reason": "the Kunsthalle's online collection sits behind a bot check, and no other photo was found"
+  },
+  {
+   "title": "Winter Landscape (1868), Nationalmuseum Stockholm NM 1273",
+   "reason": "no photo published online"
+  },
+  {
+   "title": "Birch Wood in Autumn (1886) and Autumn in Holland (1895), Nationalgalerie Berlin",
+   "reason": "not in the museum's online collection (possibly war losses); no photos found"
+  },
+  {
+   "title": "A Winter Scene (Bridgeman Images 52941, on Commons)",
+   "reason": "village houses in snow, unlike his documented work; no collection or sale record and only 800 px"
+  },
+  {
+   "title": "Winterstimmung im Wald (1897) and Kartoffelernte im Herbst (1896)",
+   "reason": "only black-and-white reproductions from the Munich Glaspalast catalogues"
+  },
+  {
+   "title": "Small auction panels (Auktionshaus Stahl and others)",
+   "reason": "minor works; left out rather than padding the list"
+  },
+  {
+   "title": "Images from the O. Væring picture agency",
+   "reason": "a commercial licensing archive, not a public source"
+  },
+  {
+   "title": "Works by his son Gerhard Arij Ludwig Morgenstjerne Munthe (the 'Munthe Bomschuit…' beach scenes on Commons)",
+   "reason": "a different painter"
+  },
+  {
+   "title": "Winter Scenery (Statens Museum for Kunst, Copenhagen, KMS1229; dated 1856–83 by the museum)",
+   "reason": "the museum's only photo, and every copy online, is black and white (checked 2026-12-17)"
+  },
+  {
+   "title": "Winter (Museum of Fine Arts, Budapest, 323.B)",
+   "reason": "the museum's only photo, and every copy online, is black and white (checked 2026-12-17)"
+  }
+ ]
+}

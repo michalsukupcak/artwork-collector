@@ -1,0 +1,2150 @@
+{
+ "artist": {
+  "born": 1836,
+  "cover": "liverpool-quay-by-moonlight",
+  "died": 1893,
+  "factsChecked": true,
+  "links": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/John_Atkinson_Grimshaw"
+   },
+   {
+    "label": "Tate",
+    "url": "https://www.tate.org.uk/art/artists/atkinson-grimshaw-227"
+   },
+   {
+    "label": "Art UK",
+    "url": "https://artuk.org/discover/artists/grimshaw-john-atkinson-18361893"
+   },
+   {
+    "label": "Museo Thyssen-Bornemisza",
+    "url": "https://museothyssen.org/en/node/14585"
+   }
+  ],
+  "movements": [
+   "Pre-Raphaelitism",
+   "Aesthetic movement"
+  ],
+  "name": "John Atkinson Grimshaw",
+  "nationality": "English",
+  "sortName": "Grimshaw",
+  "status": "browsing",
+  "summary": {
+   "life": "John Atkinson Grimshaw was born in a back-to-back house in Leeds in 1836, the son of a former policeman. He worked as a clerk for the Great Northern Railway and taught himself to paint, leaving the job in 1861 against his parents' wishes and showing his first pictures in Leeds the following year. He married his cousin Frances Hubbard, and several of their children became painters too. From 1870 the family lived at Knostrop Old Hall outside Leeds; he also rented a house at Scarborough until money troubles in 1879 forced him to give it up. In the 1880s he kept a studio in Chelsea, where he came to know Whistler. He died at Knostrop in 1893.",
+   "style": "Grimshaw began with minutely detailed landscapes and still lifes in the Pre-Raphaelite manner, encouraged by Ruskin's writing and the Leeds painter John William Inchbold. In the 1870s he found his own subject: the town at dusk and by moonlight. Wet, gaslit streets in Leeds, Liverpool, Glasgow and London, quays crowded with masts, suburban lanes behind high walls and the harbours of Whitby and Scarborough are set down in cool greens against the amber of shop windows. He also painted Aesthetic interiors, fairy pictures and scenes from Tennyson, and may have used a camera obscura or lenses to lay out his compositions. Whistler admired his moonlights, and his reputation has risen steadily since the later 20th century."
+  }
+ },
+ "works": {
+  "liverpool-quay-by-moonlight": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 1,
+   "sortYear": 1887,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bf/John_Atkinson_Grimshaw_-_Liverpool_Quay_by_Moonlight_%281887%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Liverpool_Quay_by_Moonlight_(1887).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Tate, via Wikimedia Commons",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/liverpool-quay-by-moonlight/thumb.webp",
+    "w": 500,
+    "h": 334
+   },
+   "title": "Liverpool Quay by Moonlight",
+   "year": "1887"
+  },
+  "reflections-on-the-thames-westminster": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 2,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/Reflections_on_the_Thames%2C_Westminster_-_Grimshaw%2C_John_Atkinson.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Reflections_on_the_Thames,_Westminster_-_Grimshaw,_John_Atkinson.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/reflections-on-the-thames-westminster/thumb.webp",
+    "w": 500,
+    "h": 297
+   },
+   "title": "Reflections on the Thames, Westminster",
+   "year": "1880"
+  },
+  "shipping-on-the-clyde": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 3,
+   "sortYear": 1881,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/John_Atkinson_Grimshaw_-_Shipping_on_the_Clyde_%281881%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Shipping_on_the_Clyde_(1881).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/shipping-on-the-clyde/thumb.webp",
+    "w": 500,
+    "h": 297
+   },
+   "title": "Shipping on the Clyde",
+   "year": "1881"
+  },
+  "boar-lane-leeds": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 4,
+   "sortYear": 1881,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/John_Atkinson_Grimshaw_%281836-1893%29_-_Boar_Lane%2C_Leeds_-_LEEAG.PA.2000.0017_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Boar_Lane,_Leeds_-_LEEAG.PA.2000.0017_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/boar-lane-leeds/thumb.webp",
+    "w": 500,
+    "h": 334
+   },
+   "title": "Boar Lane, Leeds",
+   "year": "1881"
+  },
+  "spirit-of-the-night": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 5,
+   "sortYear": 1879,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/John_Atkinson_Grimshaw_-_Spirit_of_the_Night.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Spirit_of_the_Night.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/spirit-of-the-night/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "Spirit of the Night",
+   "year": "1879"
+  },
+  "the-lady-of-shalott": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 6,
+   "sortYear": 1875,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/John_Atkinson_Grimshaw_-_%22The_Lady_of_Shalott%22_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_%22The_Lady_of_Shalott%22_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/the-lady-of-shalott/thumb.webp",
+    "w": 500,
+    "h": 332
+   },
+   "title": "The Lady of Shalott",
+   "year": "c. 1875"
+  },
+  "park-row-leeds": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 7,
+   "sortYear": 1882,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/John_Atkinson_Grimshaw_%281836-1893%29_-_Park_Row%2C_Leeds_-_LEEAG.PA.1987.0019_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Park_Row,_Leeds_-_LEEAG.PA.1987.0019_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/park-row-leeds/thumb.webp",
+    "w": 417,
+    "h": 500
+   },
+   "title": "Park Row, Leeds",
+   "year": "1882"
+  },
+  "view-of-heath-street-by-night": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 8,
+   "sortYear": 1882,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/T00626_10.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:T00626_10.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Tate, via Wikimedia Commons",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/view-of-heath-street-by-night/thumb.webp",
+    "w": 500,
+    "h": 344
+   },
+   "title": "View of Heath Street by Night",
+   "year": "1882"
+  },
+  "canny-glasgow": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 9,
+   "sortYear": 1887,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4d/John_Atkinson_Grimshaw_-_Canny_Glasgow.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Canny_Glasgow.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/canny-glasgow/thumb.webp",
+    "w": 500,
+    "h": 339
+   },
+   "title": "'Canny Glasgow'",
+   "year": "1887"
+  },
+  "whitby-harbor": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 10,
+   "sortYear": 1874,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/John_Atkinson_Grimshaw_-_Whitby_Harbor_-_B2015.13_-_Yale_Center_for_British_Art.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Whitby_Harbor_-_B2015.13_-_Yale_Center_for_British_Art.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/whitby-harbor/thumb.webp",
+    "w": 500,
+    "h": 307
+   },
+   "title": "Whitby Harbor",
+   "year": "1874"
+  },
+  "blackman-street-london": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 11,
+   "sortYear": 1885,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Grimshaw_John_Atkinson_Blackman_Street_London_1885_Oil_On_Canvas.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Grimshaw_John_Atkinson_Blackman_Street_London_1885_Oil_On_Canvas.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/blackman-street-london/thumb.webp",
+    "w": 400,
+    "h": 500
+   },
+   "title": "Blackman Street, London",
+   "year": "1885"
+  },
+  "autumn-glory-the-old-mill": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 12,
+   "sortYear": 1869,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/John_Atkinson_Grimshaw_%281836-1893%29_-_Autumn_Glory%2C_The_Old_Mill_-_LEEAG.PA.1947.0021.0002_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Autumn_Glory,_The_Old_Mill_-_LEEAG.PA.1947.0021.0002_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/autumn-glory-the-old-mill/thumb.webp",
+    "w": 500,
+    "h": 335
+   },
+   "title": "Autumn Glory: The Old Mill",
+   "year": "1869"
+  },
+  "iris": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 13,
+   "sortYear": 1886,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/John_Atkinson_Grimshaw_%281836-1893%29_-_Iris_-_LEEAG.PA.1897.0057_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Iris_-_LEEAG.PA.1897.0057_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/iris/thumb.webp",
+    "w": 500,
+    "h": 334
+   },
+   "title": "Iris",
+   "year": "1886"
+  },
+  "the-thames-by-moonlight-with-southwark-bridge": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 14,
+   "sortYear": 1884,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/John_Atkinson_Grimshaw_%281836-1893%29_-_The_Thames_by_Moonlight_with_Southwark_Bridge%2C_London_-_1781_-_Guildhall_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_The_Thames_by_Moonlight_with_Southwark_Bridge,_London_-_1781_-_Guildhall_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/the-thames-by-moonlight-with-southwark-bridge/thumb.webp",
+    "w": 500,
+    "h": 293
+   },
+   "title": "The Thames by Moonlight with Southwark Bridge, London",
+   "year": "1884"
+  },
+  "liverpool-docks-by-night": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 15,
+   "sortYear": 1892,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/John_Atkinson_Grimshaw_%281836-1893%29_-_Liverpool_Docks_by_Night_-_WAG_10328_-_Walker_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Liverpool_Docks_by_Night_-_WAG_10328_-_Walker_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/liverpool-docks-by-night/thumb.webp",
+    "w": 500,
+    "h": 318
+   },
+   "title": "Liverpool Docks by Night",
+   "year": "1892"
+  },
+  "in-peril-the-harbour-flare": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 16,
+   "sortYear": 1879,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/John_Atkinson_Grimshaw_%281836-1893%29_-_In_Peril_%28The_Harbour_Flare%29_-_LEEAG.PA.1926.0702_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_In_Peril_(The_Harbour_Flare)_-_LEEAG.PA.1926.0702_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/in-peril-the-harbour-flare/thumb.webp",
+    "w": 500,
+    "h": 335
+   },
+   "title": "In Peril (The Harbour Flare)",
+   "year": "1879"
+  },
+  "glasgow-saturday-night": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 17,
+   "sortYear": 1884,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/John_Atkinson_Grimshaw_-_Glasgow%2C_Saturday_Night.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Glasgow,_Saturday_Night.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/glasgow-saturday-night/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Glasgow, Saturday Night",
+   "year": "unknown"
+  },
+  "liverpool-from-wapping": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 18,
+   "sortYear": 1875,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Liverpool_from_Wapping_1875_John_A_Grimshaw.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Liverpool_from_Wapping_1875_John_A_Grimshaw.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/liverpool-from-wapping/thumb.webp",
+    "w": 500,
+    "h": 327
+   },
+   "title": "Liverpool from Wapping",
+   "year": "c. 1875"
+  },
+  "a-moonlit-lane": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 19,
+   "sortYear": 1874,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4f/John_Atkinson_Grimshaw_-_A_moonlit_lane.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_A_moonlit_lane.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/a-moonlit-lane/thumb.webp",
+    "w": 394,
+    "h": 500
+   },
+   "title": "A Moonlit Lane",
+   "year": "1874"
+  },
+  "at-the-park-gate": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 20,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/John_Atkinson_Grimshaw%2C_At_The_Park_Gate%2C_1878.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw,_At_The_Park_Gate,_1878.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/at-the-park-gate/thumb.webp",
+    "w": 500,
+    "h": 414
+   },
+   "title": "At the Park Gate",
+   "year": "1878"
+  },
+  "a-moonlit-evening": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 21,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Atkinson_Grimshaw_-_A_Moonlit_Evening_%281880%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Atkinson_Grimshaw_-_A_Moonlit_Evening_(1880).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/a-moonlit-evening/thumb.webp",
+    "w": 500,
+    "h": 290
+   },
+   "title": "A Moonlit Evening",
+   "year": "1880"
+  },
+  "il-penseroso": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 22,
+   "sortYear": 1875,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/John_Atkinson_Grimshaw_-_Il_Penseroso.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Il_Penseroso.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "interior",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/il-penseroso/thumb.webp",
+    "w": 407,
+    "h": 500
+   },
+   "title": "Il Penseroso",
+   "year": "1875"
+  },
+  "lights-in-the-harbour-scarborough": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 23,
+   "sortYear": 1879,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/John_Atkinson_Grimshaw_%281836-1893%29_-_Lights_in_the_Harbour%2C_Scarborough_-_SMG.209_-_Scarborough_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Lights_in_the_Harbour,_Scarborough_-_SMG.209_-_Scarborough_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/lights-in-the-harbour-scarborough/thumb.webp",
+    "w": 500,
+    "h": 329
+   },
+   "title": "Lights in the Harbour, Scarborough",
+   "year": "1879"
+  },
+  "nightfall-down-the-thames": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 24,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/John_Atkinson_Grimshaw_%281836-1893%29_-_Nightfall_down_the_Thames_-_LEEAG.PA.1897.0059_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Nightfall_down_the_Thames_-_LEEAG.PA.1897.0059_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/nightfall-down-the-thames/thumb.webp",
+    "w": 500,
+    "h": 320
+   },
+   "title": "Nightfall down the Thames",
+   "year": "1880"
+  },
+  "the-harbour-at-whitby-by-moonlight": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 25,
+   "sortYear": 1879,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/John_Atkinson_Grimshaw_%281836-1893%29_-_The_Harbour_at_Whitby_by_Moonlight_-_WAG_10501_-_Walker_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_The_Harbour_at_Whitby_by_Moonlight_-_WAG_10501_-_Walker_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/the-harbour-at-whitby-by-moonlight/thumb.webp",
+    "w": 500,
+    "h": 316
+   },
+   "title": "The Harbour at Whitby by Moonlight",
+   "year": "1879"
+  },
+  "whitby-from-scotch-head": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 26,
+   "sortYear": 1879,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Grimshaw_-_Whitby.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Grimshaw_-_Whitby.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/whitby-from-scotch-head/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Whitby from Scotch Head, Moonlight on the Esk",
+   "year": "1879"
+  },
+  "whitby": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 27,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/John_Atkinson_Grimshaw_-_Whitby_-_B2012.28_-_Yale_Center_for_British_Art.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Whitby_-_B2012.28_-_Yale_Center_for_British_Art.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/whitby/thumb.webp",
+    "w": 500,
+    "h": 370
+   },
+   "title": "Whitby",
+   "year": "1878"
+  },
+  "evening-glow": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 28,
+   "sortYear": 1884,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/John_Atkinson_Grimshaw_-_Evening_Glow_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Evening_Glow_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/evening-glow/thumb.webp",
+    "w": 500,
+    "h": 325
+   },
+   "title": "Evening Glow",
+   "year": "c. 1884"
+  },
+  "elaine": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 29,
+   "sortYear": 1877,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/John_Atkinson_Grimshaw_-_Elaine.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Elaine.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Wikimedia Commons",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/elaine/thumb.webp",
+    "w": 500,
+    "h": 328
+   },
+   "title": "Elaine",
+   "year": "1877"
+  },
+  "silver-moonlight-1880": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 30,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Silver_Moonlight_by_John_Atkinson_Grimshaw.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Silver_Moonlight_by_John_Atkinson_Grimshaw.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/silver-moonlight-1880/thumb.webp",
+    "w": 500,
+    "h": 342
+   },
+   "title": "Silver Moonlight",
+   "year": "1880"
+  },
+  "snow-and-mist": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 31,
+   "sortYear": 1892,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/John_Atkinson_Grimshaw_%281836-1893%29_-_Snow_and_Mist_%28Caprice_in_Yellow_Minor%29_-_LEEAG.PA.2000.0063_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Snow_and_Mist_(Caprice_in_Yellow_Minor)_-_LEEAG.PA.2000.0063_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/snow-and-mist/thumb.webp",
+    "w": 500,
+    "h": 318
+   },
+   "title": "Snow and Mist (Caprice in Yellow Minor)",
+   "year": "1892–93"
+  },
+  "sunday-night-knostrop-cut-leeds": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 32,
+   "sortYear": 1893,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/KnostropCutLeeds1893.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:KnostropCutLeeds1893.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/sunday-night-knostrop-cut-leeds/thumb.webp",
+    "w": 500,
+    "h": 236
+   },
+   "title": "Sunday Night, Knostrop Cut, Leeds",
+   "year": "1893"
+  },
+  "november-morning-knostrop-hall-leeds": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 33,
+   "sortYear": 1883,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/John_Atkinson_Grimshaw_%281836-1893%29_-_November_Morning%2C_Knostrop_Hall%2C_Leeds_-_TWCMS_%2C_B3783_-_Shipley_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_November_Morning,_Knostrop_Hall,_Leeds_-_TWCMS_,_B3783_-_Shipley_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/november-morning-knostrop-hall-leeds/thumb.webp",
+    "w": 500,
+    "h": 332
+   },
+   "title": "November Morning, Knostrop Hall, Leeds",
+   "year": "1883"
+  },
+  "autumn-regrets": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 34,
+   "sortYear": 1882,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/John_Atkinson_Grimshaw_%281836-1893%29_-_Autumn_Regrets_-_TWCMS_%2C_B4945_-_Shipley_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Autumn_Regrets_-_TWCMS_,_B4945_-_Shipley_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/autumn-regrets/thumb.webp",
+    "w": 500,
+    "h": 339
+   },
+   "title": "Autumn Regrets",
+   "year": "1882"
+  },
+  "under-the-moonbeams": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 35,
+   "sortYear": 1887,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/John_Atkinson_Grimshaw_-_Under_the_Moonbeams.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Under_the_Moonbeams.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/under-the-moonbeams/thumb.webp",
+    "w": 387,
+    "h": 500
+   },
+   "title": "Under the Moonbeams",
+   "year": "1887"
+  },
+  "a-wet-road-knostrop-yorkshire": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 36,
+   "sortYear": 1886,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/37/A_Wet_Road%2C_Knostrop%2C_Yorkshire_by_John_Atkinson_Grimshaw%2C_1886.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Wet_Road,_Knostrop,_Yorkshire_by_John_Atkinson_Grimshaw,_1886.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/a-wet-road-knostrop-yorkshire/thumb.webp",
+    "w": 419,
+    "h": 500
+   },
+   "title": "A Wet Road, Knostrop, Yorkshire",
+   "year": "1886"
+  },
+  "a-wet-moon-putney-road": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 37,
+   "sortYear": 1886,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/John_Atkinson_Grimshaw_-_A_Wet_Moon%2C_Putney_Road_%281886%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_A_Wet_Moon,_Putney_Road_(1886).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/a-wet-moon-putney-road/thumb.webp",
+    "w": 500,
+    "h": 285
+   },
+   "title": "A Wet Moon, Putney Road",
+   "year": "1886"
+  },
+  "a-november-morning": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 38,
+   "sortYear": 1883,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cf/A_November_Morning.webp",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_November_Morning.webp",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/a-november-morning/thumb.webp",
+    "w": 500,
+    "h": 332
+   },
+   "title": "A November Morning",
+   "year": "1883"
+  },
+  "autumn-gold": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 39,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Grimshaw_-_Autumn_Gold.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Grimshaw_-_Autumn_Gold.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/autumn-gold/thumb.webp",
+    "w": 406,
+    "h": 500
+   },
+   "title": "Autumn Gold",
+   "year": "1880"
+  },
+  "late-october": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 40,
+   "sortYear": 1882,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Grimshaw_-_Late_October.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Grimshaw_-_Late_October.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/late-october/thumb.webp",
+    "w": 386,
+    "h": 500
+   },
+   "title": "Late October",
+   "year": "1882"
+  },
+  "old-english-house-by-moonlight": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 41,
+   "sortYear": 1883,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/John_Atkinson_Grimshaw_-_Old_English_House_by_Moonlight_-_2013.907_-_Museum_of_Fine_Arts.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Old_English_House_by_Moonlight_-_2013.907_-_Museum_of_Fine_Arts.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/old-english-house-by-moonlight/thumb.webp",
+    "w": 500,
+    "h": 330
+   },
+   "title": "Old English House by Moonlight",
+   "year": "unknown"
+  },
+  "a-house-in-a-clearing": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 42,
+   "sortYear": 1870,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/John_Atkinson_Grimshaw_-_A_House_in_a_Clearing_-_69.71_-_Minneapolis_Institute_of_Art.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_A_House_in_a_Clearing_-_69.71_-_Minneapolis_Institute_of_Art.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/a-house-in-a-clearing/thumb.webp",
+    "w": 500,
+    "h": 321
+   },
+   "title": "A House in a Clearing",
+   "year": "1870"
+  },
+  "the-broomielaw-glasgow": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 43,
+   "sortYear": 1889,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/John_Atkinson_Grimshaw_The_Broomielaw_Glasgow.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_The_Broomielaw_Glasgow.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/the-broomielaw-glasgow/thumb.webp",
+    "w": 500,
+    "h": 322
+   },
+   "title": "The Broomielaw, Glasgow",
+   "year": "c. 1889"
+  },
+  "glasgow-docks-1881": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 44,
+   "sortYear": 1881,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/John_Atkinson_Grimshaw_Glasgow_Docks_1881.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_Glasgow_Docks_1881.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/glasgow-docks-1881/thumb.webp",
+    "w": 500,
+    "h": 296
+   },
+   "title": "Glasgow Docks",
+   "year": "1881"
+  },
+  "greenock": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 45,
+   "sortYear": 1882,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Greenock_by_John_Atkinson_Grimshaw%2C_1882.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Greenock_by_John_Atkinson_Grimshaw,_1882.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/greenock/thumb.webp",
+    "w": 500,
+    "h": 323
+   },
+   "title": "Greenock",
+   "year": "1882"
+  },
+  "old-chelsea": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 46,
+   "sortYear": 1885,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b5/John_atkinson_grimshaw_old_chelsea_d6462314095016%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_atkinson_grimshaw_old_chelsea_d6462314095016).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/old-chelsea/thumb.webp",
+    "w": 500,
+    "h": 231
+   },
+   "title": "Old Chelsea",
+   "year": "unknown"
+  },
+  "london-bridge": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 47,
+   "sortYear": 1884,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/John_atkinson_grimshaw_london_bridge_d6462312112406%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_atkinson_grimshaw_london_bridge_d6462312112406).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/london-bridge/thumb.webp",
+    "w": 500,
+    "h": 332
+   },
+   "title": "London Bridge",
+   "year": "unknown"
+  },
+  "view-of-southwark-bridge-at-night": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 48,
+   "sortYear": 1882,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/John_Atkinson_Grimshaw_%281836-1893%29_-_View_of_Southwark_Bridge_at_Night_-_WA2005.191_-_Ashmolean_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_View_of_Southwark_Bridge_at_Night_-_WA2005.191_-_Ashmolean_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/view-of-southwark-bridge-at-night/thumb.webp",
+    "w": 500,
+    "h": 297
+   },
+   "title": "View of Southwark Bridge at Night",
+   "year": "1882"
+  },
+  "nightfall-in-scarborough-harbour": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 49,
+   "sortYear": 1884,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/John_Atkinson_Grimshaw_%281836-1893%29_-_Nightfall_in_Scarborough_Harbour%2C_North_Yorkshire_-_LEEAG.PA.1926.0703_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Nightfall_in_Scarborough_Harbour,_North_Yorkshire_-_LEEAG.PA.1926.0703_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/nightfall-in-scarborough-harbour/thumb.webp",
+    "w": 500,
+    "h": 318
+   },
+   "title": "Nightfall in Scarborough Harbour",
+   "year": "1884"
+  },
+  "leeds-bridge": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 50,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/John_Atkinson_Grimshaw_%281836-1893%29_-_Leeds_Bridge_-_LEEAG.PA.1927.0756_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Leeds_Bridge_-_LEEAG.PA.1927.0756_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/leeds-bridge/thumb.webp",
+    "w": 500,
+    "h": 308
+   },
+   "title": "Leeds Bridge",
+   "year": "1880"
+  },
+  "briggate-leeds": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 51,
+   "sortYear": 1891,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/John_Atkinson_Grimshaw_%281836-1893%29_-_Briggate%2C_Leeds_-_1960.84_-_Calderdale_Metropolitan_Borough_Council.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Briggate,_Leeds_-_1960.84_-_Calderdale_Metropolitan_Borough_Council.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/briggate-leeds/thumb.webp",
+    "w": 500,
+    "h": 323
+   },
+   "title": "Briggate, Leeds",
+   "year": "1891"
+  },
+  "night-scene-rouen": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 52,
+   "sortYear": 1893,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/John_Atkinson_Grimshaw_%281836-1893%29_-_Night_Scene%2C_Rouen_-_1985.208_-_Kirklees_Museums_and_Galleries.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Night_Scene,_Rouen_-_1985.208_-_Kirklees_Museums_and_Galleries.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/night-scene-rouen/thumb.webp",
+    "w": 500,
+    "h": 227
+   },
+   "title": "Night Scene, Rouen",
+   "year": "1893"
+  },
+  "quai-de-paris-rouen": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 53,
+   "sortYear": 1893,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/John_Atkinson_Grimshaw_Quai_de_Paris_Rouen.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_Quai_de_Paris_Rouen.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/quai-de-paris-rouen/thumb.webp",
+    "w": 500,
+    "h": 218
+   },
+   "title": "Quai de Paris, Rouen",
+   "year": "1893"
+  },
+  "day-dreams": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 54,
+   "sortYear": 1877,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/2023_NYR_22297_0076_000%28john_atkinson_grimshaw_day_dreams095711%29%281%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:2023_NYR_22297_0076_000(john_atkinson_grimshaw_day_dreams095711)(1).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "interior",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/day-dreams/thumb.webp",
+    "w": 500,
+    "h": 245
+   },
+   "title": "Day Dreams",
+   "year": "unknown"
+  },
+  "the-cradle-song": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 55,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/The_Cradle_Song_by_John_Atkinson_Grimshaw%2C_1878.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Cradle_Song_by_John_Atkinson_Grimshaw,_1878.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "interior",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/the-cradle-song/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "The Cradle Song",
+   "year": "1878"
+  },
+  "mistress-dorothy": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 56,
+   "sortYear": 1885,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/John_Atkinson_Grimshaw_-_Mistress_Dorothy.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Mistress_Dorothy.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "interior",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/mistress-dorothy/thumb.webp",
+    "w": 500,
+    "h": 317
+   },
+   "title": "Mistress Dorothy",
+   "year": "1885"
+  },
+  "lovers-in-a-wood-1871": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 57,
+   "sortYear": 1871,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/John_Atkinson_Grimshaw_-_Lovers_in_a_Wood_%281871%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Lovers_in_a_Wood_(1871).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/lovers-in-a-wood-1871/thumb.webp",
+    "w": 376,
+    "h": 500
+   },
+   "title": "Lovers in a Wood",
+   "year": "1871"
+  },
+  "lovers-in-a-wood-1873": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 58,
+   "sortYear": 1873,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/John_Atkinson_Grimshaw_-_Lovers_in_a_Wood.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Lovers_in_a_Wood.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/lovers-in-a-wood-1873/thumb.webp",
+    "w": 316,
+    "h": 500
+   },
+   "title": "Lovers in a Wood",
+   "year": "1873"
+  },
+  "october-gold": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 59,
+   "sortYear": 1889,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/John_Atkinson_Grimshaw_-_October_Gold.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_October_Gold.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/october-gold/thumb.webp",
+    "w": 368,
+    "h": 500
+   },
+   "title": "October Gold",
+   "year": "1889"
+  },
+  "october-afterglow": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 60,
+   "sortYear": 1885,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/OCTOBER_AFTERGLOW.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:OCTOBER_AFTERGLOW.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/october-afterglow/thumb.webp",
+    "w": 414,
+    "h": 500
+   },
+   "title": "October Afterglow",
+   "year": "1885"
+  },
+  "november": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 61,
+   "sortYear": 1879,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Grimshaw_-_November%2C_1879.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Grimshaw_-_November,_1879.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/november/thumb.webp",
+    "w": 411,
+    "h": 500
+   },
+   "title": "November",
+   "year": "1879"
+  },
+  "sic-transit-gloria-mundi": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 62,
+   "sortYear": 1876,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/John_Atkinson_Grimshaw_%281836-1893%29_-_Sic_transit_gloria_mundi_%28The_Burning_of_the_Spa_Saloon%29_-_SMG.1982.3_-_Scarborough_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Sic_transit_gloria_mundi_(The_Burning_of_the_Spa_Saloon)_-_SMG.1982.3_-_Scarborough_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/sic-transit-gloria-mundi/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "Sic transit gloria mundi (The Burning of the Spa Saloon)",
+   "year": "1876"
+  },
+  "scarborough-lights": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 63,
+   "sortYear": 1877,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/John_Atkinson_Grimshaw_%281836-1893%29_-_Scarborough_Lights_-_SMG.130_-_Scarborough_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Scarborough_Lights_-_SMG.130_-_Scarborough_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/scarborough-lights/thumb.webp",
+    "w": 500,
+    "h": 330
+   },
+   "title": "Scarborough Lights",
+   "year": "1877"
+  },
+  "burning-off-a-fishing-boat-at-scarborough": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 64,
+   "sortYear": 1877,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/John_Atkinson_Grimshaw_%281836-1893%29_-_%27Burning_Off%27%2C_a_Fishing_Boat_at_Scarborough_-_SMG.247_-_Scarborough_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_%27Burning_Off%27,_a_Fishing_Boat_at_Scarborough_-_SMG.247_-_Scarborough_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/burning-off-a-fishing-boat-at-scarborough/thumb.webp",
+    "w": 500,
+    "h": 330
+   },
+   "title": "'Burning Off', a Fishing Boat at Scarborough",
+   "year": "1877"
+  },
+  "baiting-the-lines-whitby": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 65,
+   "sortYear": 1884,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/John_Atkinson_Grimshaw_%281836-1893%29_-_Baiting_the_Lines%2C_Whitby_-_A1.32_-_Hepworth_Wakefield.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Baiting_the_Lines,_Whitby_-_A1.32_-_Hepworth_Wakefield.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/baiting-the-lines-whitby/thumb.webp",
+    "w": 500,
+    "h": 332
+   },
+   "title": "Baiting the Lines, Whitby",
+   "year": "1884"
+  },
+  "greenwich-half-tide": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 66,
+   "sortYear": 1884,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/John_Atkinson_Grimshaw_%281836-1893%29_-_Greenwich%2C_Half_Tide_-_TWCMS_%2C_B3761_-_Shipley_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Greenwich,_Half_Tide_-_TWCMS_,_B3761_-_Shipley_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/greenwich-half-tide/thumb.webp",
+    "w": 500,
+    "h": 301
+   },
+   "title": "Greenwich, Half Tide",
+   "year": "1884"
+  },
+  "thames-moonlight": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 67,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/John_Atkinson_Grimshaw_%281836-1893%29_-_Thames_Moonlight_-_LEEUA_2009.025_-_Stanley_%5E_Audrey_Burton_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Thames_Moonlight_-_LEEUA_2009.025_-_Stanley_%5E_Audrey_Burton_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/thames-moonlight/thumb.webp",
+    "w": 500,
+    "h": 322
+   },
+   "title": "Thames Moonlight",
+   "year": "1880"
+  },
+  "princes-dock-hull": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 68,
+   "sortYear": 1882,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/John_Atkinson_Grimshaw_%281836-1893%29_-_Princes_Dock%2C_Hull_-_KINCM-2005.4991_-_Ferens_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Princes_Dock,_Hull_-_KINCM-2005.4991_-_Ferens_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/princes-dock-hull/thumb.webp",
+    "w": 500,
+    "h": 301
+   },
+   "title": "Princes Dock, Hull",
+   "year": "unknown"
+  },
+  "humber-docks-hull": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 69,
+   "sortYear": 1884,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Grimshaw_John_Atkinson_Humber_Docks_Hull.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Grimshaw_John_Atkinson_Humber_Docks_Hull.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/humber-docks-hull/thumb.webp",
+    "w": 500,
+    "h": 295
+   },
+   "title": "Humber Docks, Hull",
+   "year": "1884"
+  },
+  "whitby-docks": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 70,
+   "sortYear": 1876,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Grimshaw_John_Atkinson_Whitby_Docks.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Grimshaw_John_Atkinson_Whitby_Docks.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/whitby-docks/thumb.webp",
+    "w": 500,
+    "h": 234
+   },
+   "title": "Whitby Docks",
+   "year": "1876"
+  },
+  "moonlight-scene-near-leeds": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 71,
+   "sortYear": 1881,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d6/John_Atkinson_Grimshaw_%281836-1893%29_-_Moonlight_Scene_near_Leeds_-_1983.396_-_Kirklees_Museums_and_Galleries.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Moonlight_Scene_near_Leeds_-_1983.396_-_Kirklees_Museums_and_Galleries.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/moonlight-scene-near-leeds/thumb.webp",
+    "w": 500,
+    "h": 384
+   },
+   "title": "Moonlight Scene near Leeds",
+   "year": "1881"
+  },
+  "silver-moonlight-1886": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 72,
+   "sortYear": 1886,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/John_Atkinson_Grimshaw_%281836-1893%29_-_Silver_Moonlight_-_1983.444_-_Kirklees_Museums_and_Galleries.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Silver_Moonlight_-_1983.444_-_Kirklees_Museums_and_Galleries.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/silver-moonlight-1886/thumb.webp",
+    "w": 425,
+    "h": 500
+   },
+   "title": "Silver Moonlight",
+   "year": "1886"
+  },
+  "a-yorkshire-home": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 73,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/36/A_Yorkshire_Home_by_John_Atkinson_Grimshaw.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Yorkshire_Home_by_John_Atkinson_Grimshaw.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/a-yorkshire-home/thumb.webp",
+    "w": 500,
+    "h": 339
+   },
+   "title": "A Yorkshire Home",
+   "year": "1878"
+  },
+  "knostrop-hall-early-morning": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 74,
+   "sortYear": 1870,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/85/Knostrop-hall-early-morning.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Knostrop-hall-early-morning.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/knostrop-hall-early-morning/thumb.webp",
+    "w": 500,
+    "h": 326
+   },
+   "title": "Knostrop Hall, Early Morning",
+   "year": "unknown"
+  },
+  "knostrop-old-hall-at-dusk": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 75,
+   "sortYear": 1870,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/KNOSTROP_OLD_HALL_AT_DUSK.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:KNOSTROP_OLD_HALL_AT_DUSK.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/knostrop-old-hall-at-dusk/thumb.webp",
+    "w": 453,
+    "h": 300
+   },
+   "title": "Knostrop Old Hall at Dusk",
+   "year": "1870"
+  },
+  "tree-shadows-on-the-park-wall-roundhay": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 76,
+   "sortYear": 1872,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/John_Atkinson_Grimshaw_%281836-1893%29_-_Tree_Shadows_on_the_Park_Wall%2C_Roundhay%2C_Leeds_-_LEEAG.PA.1972.0019_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Tree_Shadows_on_the_Park_Wall,_Roundhay,_Leeds_-_LEEAG.PA.1972.0019_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/tree-shadows-on-the-park-wall-roundhay/thumb.webp",
+    "w": 394,
+    "h": 500
+   },
+   "title": "Tree Shadows on the Park Wall, Roundhay, Leeds",
+   "year": "1872"
+  },
+  "moonlight-on-the-lake-roundhay-park": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 77,
+   "sortYear": 1872,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/John_Atkinson_Grimshaw_-_Moonlight_on_the_Lake%2C_Roundhay_Park%2C_Leeds.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Moonlight_on_the_Lake,_Roundhay_Park,_Leeds.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/moonlight-on-the-lake-roundhay-park/thumb.webp",
+    "w": 408,
+    "h": 500
+   },
+   "title": "Moonlight on the Lake, Roundhay Park, Leeds",
+   "year": "c. 1872"
+  },
+  "putney-park-lane": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 78,
+   "sortYear": 1885,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Carlisle%2C_The_Tullie_House_Museum_and_Art_Gallery%2C_%27Putney_Park_Lane%27_by_John_Atkinson_Grimshaw_%281836-1893%29_-_geograph.org.uk_-_7623472.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Carlisle,_The_Tullie_House_Museum_and_Art_Gallery,_%27Putney_Park_Lane%27_by_John_Atkinson_Grimshaw_(1836-1893)_-_geograph.org.uk_-_7623472.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC BY-SA 2.0",
+    "credit": "Michael Garlick",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/putney-park-lane/thumb.webp",
+    "w": 412,
+    "h": 500
+   },
+   "title": "Putney Park Lane",
+   "year": "unknown"
+  },
+  "the-seal-of-the-covenant": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 79,
+   "sortYear": 1868,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/John_Atkinson_Grimshaw_%281836-1893%29_-_The_Seal_of_the_Covenant_-_LEEAG.PA.1947.0021.0001_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_The_Seal_of_the_Covenant_-_LEEAG.PA.1947.0021.0001_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/the-seal-of-the-covenant/thumb.webp",
+    "w": 500,
+    "h": 380
+   },
+   "title": "The Seal of the Covenant",
+   "year": "1868"
+  },
+  "bowder-stone-borrowdale": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 80,
+   "sortYear": 1865,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/John_Atkinson_Grimshaw_%281836-1893%29_-_Bowder_Stone%2C_Borrowdale_-_T03683_-_Tate.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Bowder_Stone,_Borrowdale_-_T03683_-_Tate.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/bowder-stone-borrowdale/thumb.webp",
+    "w": 500,
+    "h": 377
+   },
+   "title": "Bowder Stone, Borrowdale",
+   "year": "c. 1863–68"
+  },
+  "ingleborough-from-under-white-scar": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 81,
+   "sortYear": 1868,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/John_Atkinson_Grimshaw_%281836-1893%29_-_Ingleborough_from_under_White_Scar%2C_Yorkshire_Limestone_Strata_-_1974-004_-_Bradford_Museums_and_Galleries.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Ingleborough_from_under_White_Scar,_Yorkshire_Limestone_Strata_-_1974-004_-_Bradford_Museums_and_Galleries.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/ingleborough-from-under-white-scar/thumb.webp",
+    "w": 500,
+    "h": 389
+   },
+   "title": "Ingleborough from under White Scar, Yorkshire Limestone Strata",
+   "year": "1868"
+  },
+  "the-ironbound-shore": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 82,
+   "sortYear": 1869,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/John_Atkinson_Grimshaw_%281836-1893%29_-_%27The_Ironbound_Shore%27_-_622747_-_National_Trust.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_%27The_Ironbound_Shore%27_-_622747_-_National_Trust.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/the-ironbound-shore/thumb.webp",
+    "w": 500,
+    "h": 277
+   },
+   "title": "'The Ironbound Shore'",
+   "year": "1869"
+  },
+  "windermere": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 83,
+   "sortYear": 1863,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/John_Atkinson_Grimshaw_-_Windermere_-_1986.130.1_-_Yale_University_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Windermere_-_1986.130.1_-_Yale_University_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/windermere/thumb.webp",
+    "w": 500,
+    "h": 238
+   },
+   "title": "Windermere",
+   "year": "1863"
+  },
+  "a-dead-linnet": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 84,
+   "sortYear": 1862,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/John_Atkinson_Grimshaw_%281836-1893%29_-_A_Dead_Linnet_-_LEEAG.PA.1997.0040_-_Leeds_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_A_Dead_Linnet_-_LEEAG.PA.1997.0040_-_Leeds_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "still life",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/a-dead-linnet/thumb.webp",
+    "w": 500,
+    "h": 335
+   },
+   "title": "A Dead Linnet",
+   "year": "c. 1862–63"
+  },
+  "the-rectors-garden-queen-of-the-lilies": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 85,
+   "sortYear": 1877,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/John_Atkinson_Grimshaw_%281836-1893%29_-_The_Rector%27s_Garden%2C_Queen_of_the_Lilies_-_PRSMG_%2C_P267_-_Harris_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_The_Rector%27s_Garden,_Queen_of_the_Lilies_-_PRSMG_,_P267_-_Harris_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/the-rectors-garden-queen-of-the-lilies/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "The Rector's Garden, Queen of the Lilies",
+   "year": "1877"
+  },
+  "fiamella": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 86,
+   "sortYear": 1883,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/John_Atkinson_Grimshaw_%281836-1893%29_-_Fiamella_-_1978-001_-_Cartwright_Hall_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Fiamella_-_1978-001_-_Cartwright_Hall_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "portrait",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/fiamella/thumb.webp",
+    "w": 374,
+    "h": 500
+   },
+   "title": "Fiamella",
+   "year": "1883"
+  },
+  "golden-visions": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 87,
+   "sortYear": 1870,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/John_Atkinson_Grimshaw_%281836-1893%29_-_Golden_Visions_-_PRSMG_%2C_P269_-_Harris_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Golden_Visions_-_PRSMG_,_P269_-_Harris_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "portrait",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/golden-visions/thumb.webp",
+    "w": 405,
+    "h": 500
+   },
+   "title": "Golden Visions",
+   "year": "1870"
+  },
+  "in-the-golden-olden-times": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 88,
+   "sortYear": 1870,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d1/John_Atkinson_Grimshaw_%281836-1893%29_-_In_the_Golden_Olden_Times_-_PRSMG_%2C_P268_-_Harris_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_In_the_Golden_Olden_Times_-_PRSMG_,_P268_-_Harris_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "portrait",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/in-the-golden-olden-times/thumb.webp",
+    "w": 415,
+    "h": 500
+   },
+   "title": "In the Golden Olden Times",
+   "year": "1870"
+  },
+  "in-the-golden-mists-of-autumn": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 89,
+   "sortYear": 1884,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/John_Atkinson_Grimshaw_%281836-1893%29_-_In_the_Golden_Mists_of_Autumn_-_LAT-2020.89_-_Abbot_Hall_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_In_the_Golden_Mists_of_Autumn_-_LAT-2020.89_-_Abbot_Hall_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/in-the-golden-mists-of-autumn/thumb.webp",
+    "w": 500,
+    "h": 332
+   },
+   "title": "In the Golden Mists of Autumn",
+   "year": "1884"
+  },
+  "under-the-beeches": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 90,
+   "sortYear": 1892,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/John_Atkinson_Grimshaw_%281836-1893%29_-_Under_the_Beeches_-_TWCMS_%2C_C10650_-_Laing_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Under_the_Beeches_-_TWCMS_,_C10650_-_Laing_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/under-the-beeches/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "Under the Beeches",
+   "year": "1892"
+  },
+  "an-autumn-idyll": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 91,
+   "sortYear": 1885,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/John_Atkinson_Grimshaw_%281836-1893%29_-_An_Autumn_Idyll_-_BORGM_00934_-_Russell-Cotes_Art_Gallery_%5E_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_An_Autumn_Idyll_-_BORGM_00934_-_Russell-Cotes_Art_Gallery_%5E_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/an-autumn-idyll/thumb.webp",
+    "w": 413,
+    "h": 500
+   },
+   "title": "An Autumn Idyll",
+   "year": "1885"
+  },
+  "two-thousand-years-ago": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 92,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Grimshaw%2C_John_Atkinson_-_Two_Thousand_Years_Ago.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Grimshaw,_John_Atkinson_-_Two_Thousand_Years_Ago.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/two-thousand-years-ago/thumb.webp",
+    "w": 500,
+    "h": 295
+   },
+   "title": "Two Thousand Years Ago",
+   "year": "1878"
+  },
+  "a-scene-from-jane-shore": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 93,
+   "sortYear": 1876,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/76/A_scene_from_Act_II%2C_Jane_Shore_by_John_Atkinson_Grimshaw.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_scene_from_Act_II,_Jane_Shore_by_John_Atkinson_Grimshaw.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/a-scene-from-jane-shore/thumb.webp",
+    "w": 500,
+    "h": 333
+   },
+   "title": "A Scene from Act II, Jane Shore",
+   "year": "1876"
+  },
+  "the-lady-of-shalott-1878": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 94,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/The_Lady_of_Shalott_%E2%80%93_Version_II_by_John_Atkinson_Grimshaw.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Lady_of_Shalott_%E2%80%93_Version_II_by_John_Atkinson_Grimshaw.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Wikimedia Commons",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/the-lady-of-shalott-1878/thumb.webp",
+    "w": 500,
+    "h": 354
+   },
+   "title": "The Lady of Shalott",
+   "year": "1878"
+  },
+  "midsummer-night": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 95,
+   "sortYear": 1876,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/John_Atkinson_Grimshaw_-_Midsummer_Night_or_Iris.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_Midsummer_Night_or_Iris.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/midsummer-night/thumb.webp",
+    "w": 500,
+    "h": 332
+   },
+   "title": "Midsummer Night (Iris)",
+   "year": "1876"
+  },
+  "the-parable-of-the-lost-sheep": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 96,
+   "sortYear": 1864,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/John_Atkinson_Grimshaw_-_The_Parable_of_the_Lost_Sheep_-_y1990-77_-_Princeton_University_Art_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_The_Parable_of_the_Lost_Sheep_-_y1990-77_-_Princeton_University_Art_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "biblical/apocalyptic",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/the-parable-of-the-lost-sheep/thumb.webp",
+    "w": 500,
+    "h": 367
+   },
+   "title": "The Parable of the Lost Sheep",
+   "year": "unknown"
+  },
+  "view-of-scarborough": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 97,
+   "sortYear": 1876,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/John_Atkinson_Grimshaw_-_View_of_Scarborough_-_57.162_-_Rhode_Island_School_of_Design_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_-_View_of_Scarborough_-_57.162_-_Rhode_Island_School_of_Design_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/view-of-scarborough/thumb.webp",
+    "w": 500,
+    "h": 235
+   },
+   "title": "View of Scarborough",
+   "year": "1876"
+  },
+  "stapleton-park-near-pontefract": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 98,
+   "sortYear": 1877,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/John_atkinson_grimshaw_stapleton_park_near_pontefract102356%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_atkinson_grimshaw_stapleton_park_near_pontefract102356).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/stapleton-park-near-pontefract/thumb.webp",
+    "w": 500,
+    "h": 324
+   },
+   "title": "Stapleton Park, near Pontefract",
+   "year": "unknown"
+  },
+  "yew-court-scalby": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 99,
+   "sortYear": 1875,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/John_Atkinson_Grimshaw_%281836-1893%29_-_Yew_Court%2C_Scalby%2C_near_Scarborough_-_1992.5_-_Scarborough_Art_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_Yew_Court,_Scalby,_near_Scarborough_-_1992.5_-_Scarborough_Art_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/yew-court-scalby/thumb.webp",
+    "w": 500,
+    "h": 316
+   },
+   "title": "Yew Court, Scalby, near Scarborough",
+   "year": "1875"
+  },
+  "a-mossy-glen": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 100,
+   "sortYear": 1864,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/John_Atkinson_Grimshaw_%281836-1893%29_-_A_Mossy_Glen_-_1974.535_-_Calderdale_Metropolitan_Borough_Council.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:John_Atkinson_Grimshaw_(1836-1893)_-_A_Mossy_Glen_-_1974.535_-_Calderdale_Metropolitan_Borough_Council.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "john-atkinson-grimshaw/a-mossy-glen/thumb.webp",
+    "w": 500,
+    "h": 394
+   },
+   "title": "A Mossy Glen",
+   "year": "1864"
+  }
+ }
+}

@@ -1,0 +1,2171 @@
+{
+ "artist": {
+  "born": 1850,
+  "cover": "winter-sunset-in-a-spruce-forest",
+  "died": 1924,
+  "factsChecked": true,
+  "links": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Julius_von_Klever"
+   },
+   {
+    "label": "Wikipedia (Russian)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80,_%D0%AE%D0%BB%D0%B8%D0%B9_%D0%AE%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Julius_von_Klever"
+   }
+  ],
+  "movements": [
+   "Romanticism",
+   "Academic art"
+  ],
+  "name": "Julius Sergius von Klever",
+  "nationality": "Russian",
+  "sortName": "Klever",
+  "status": "browsing",
+  "summary": {
+   "life": "Julius von Klever (in Russian, Yuly Yulyevich Klever) was born in Dorpat, now Tartu in Estonia, on 31 January 1850 (19 January Old Style) into a Baltic German family; his father taught chemistry at the town's veterinary institute. He entered the Imperial Academy of Arts in St Petersburg to study architecture, switched to landscape under Sokrat Vorobiev and Mikhail Klodt, and left without finishing the course. Success came quickly: members of the imperial family bought his pictures, and he became an academician in 1878 and a professor in 1881. Drawn into a scandal at the Academy in the 1890s, he suffered a breakdown and spent years in Germany, returning in 1915. He died in Leningrad on 24 December 1924.",
+   "style": "Klever was the great showman of Russian landscape painting. His favourite theme was the forest at a turning point of the year: snowbound spruce woods and village huts lit by a blazing winter sunset, gold and crimson autumn birches, moonlit nights and gathering storms. He painted with rich, decorative colour and a free hand, valuing mood over topographical accuracy, and his Baltic shores and Estonian villages recall his home region. Hugely popular with collectors, he ran a busy studio in which assistants laid in many canvases, so quality varies and studio pieces circulate under his name. His pictures hang in the Tretyakov Gallery, the Russian Museum and many regional museums."
+  }
+ },
+ "works": {
+  "winter-sunset-in-a-spruce-forest": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Зимний закат в еловом лесу",
+   "rank": 1,
+   "sortYear": 1889,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%B2_%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%BC_%D0%BB%D0%B5%D1%81%D1%83.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%B2_%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%BC_%D0%BB%D0%B5%D1%81%D1%83.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-sunset-in-a-spruce-forest/thumb.webp",
+    "w": 368,
+    "h": 500
+   },
+   "title": "Winter Sunset in a Spruce Forest",
+   "year": "1889"
+  },
+  "virgin-forest": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Девственный лес",
+   "rank": 2,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/1880._%D0%94%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1880._%D0%94%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/virgin-forest/thumb.webp",
+    "w": 500,
+    "h": 433
+   },
+   "title": "Virgin Forest",
+   "year": "1880"
+  },
+  "forgotten-cemetery": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Забытое кладбище",
+   "rank": 3,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/1890._%D0%97%D0%B0%D0%B1%D1%8B%D1%82%D0%BE%D0%B5_%D0%BA%D0%BB%D0%B0%D0%B4%D0%B1%D0%B8%D1%89%D0%B5.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1890._%D0%97%D0%B0%D0%B1%D1%8B%D1%82%D0%BE%D0%B5_%D0%BA%D0%BB%D0%B0%D0%B4%D0%B1%D0%B8%D1%89%D0%B5.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/forgotten-cemetery/thumb.webp",
+    "w": 384,
+    "h": 500
+   },
+   "title": "Forgotten Cemetery",
+   "year": "1890"
+  },
+  "winter-1876": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Зима",
+   "rank": 4,
+   "sortYear": 1876,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/1876._%D0%97%D0%B8%D0%BC%D0%B0.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1876._%D0%97%D0%B8%D0%BC%D0%B0.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-1876/thumb.webp",
+    "w": 500,
+    "h": 397
+   },
+   "title": "Winter",
+   "year": "1876"
+  },
+  "little-red-riding-hood-1887": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Красная шапочка",
+   "rank": 5,
+   "sortYear": 1887,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1887._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D1%88%D0%B0%D0%BF%D0%BE%D1%87%D0%BA%D0%B0.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1887._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D1%88%D0%B0%D0%BF%D0%BE%D1%87%D0%BA%D0%B0.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "julius-sergius-von-klever/little-red-riding-hood-1887/thumb.webp",
+    "w": 414,
+    "h": 500
+   },
+   "title": "Little Red Riding Hood",
+   "year": "1887"
+  },
+  "sunset-in-winter-1891": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Закат солнца зимой",
+   "rank": 6,
+   "sortYear": 1891,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/1891._%D0%97%D0%B0%D0%BA%D0%B0%D1%82_%D1%81%D0%BE%D0%BB%D0%BD%D1%86%D0%B0_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1891._%D0%97%D0%B0%D0%BA%D0%B0%D1%82_%D1%81%D0%BE%D0%BB%D0%BD%D1%86%D0%B0_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/sunset-in-winter-1891/thumb.webp",
+    "w": 500,
+    "h": 324
+   },
+   "title": "Sunset in Winter",
+   "year": "1891"
+  },
+  "village-on-nargen-island": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Деревня на острове Нарген",
+   "rank": 7,
+   "sortYear": 1881,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/1881._%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F_%D0%BD%D0%B0_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5_%D0%9D%D0%B0%D1%80%D0%B3%D0%B5%D0%BD.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1881._%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F_%D0%BD%D0%B0_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5_%D0%9D%D0%B0%D1%80%D0%B3%D0%B5%D0%BD.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/village-on-nargen-island/thumb.webp",
+    "w": 500,
+    "h": 274
+   },
+   "title": "Village on Nargen Island",
+   "year": "1881"
+  },
+  "abandoned-mill": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 8,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/1890_Klever_verlassene_Muehle_anagoria.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1890_Klever_verlassene_Muehle_anagoria.JPG",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/abandoned-mill/thumb.webp",
+    "w": 500,
+    "h": 338
+   },
+   "title": "Abandoned Mill",
+   "year": "1890"
+  },
+  "winter-landscape-1883": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Зимний пейзаж",
+   "rank": 9,
+   "sortYear": 1883,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Julus_von_Klever-Winterlandschaft-1883.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julus_von_Klever-Winterlandschaft-1883.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-1883/thumb.webp",
+    "w": 500,
+    "h": 241
+   },
+   "title": "Winter Landscape",
+   "year": "1883"
+  },
+  "moonlit-night-1879": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Лунная ночь",
+   "rank": 10,
+   "sortYear": 1879,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%D0%AE._%D0%AE._%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80._%D0%9B%D1%83%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BD%D0%BE%D1%87%D1%8C.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%AE._%D0%AE._%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80._%D0%9B%D1%83%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BD%D0%BE%D1%87%D1%8C.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "julius-sergius-von-klever/moonlit-night-1879/thumb.webp",
+    "w": 349,
+    "h": 500
+   },
+   "title": "Moonlit Night",
+   "year": "1879"
+  },
+  "before-the-storm": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Перед грозой",
+   "rank": 11,
+   "sortYear": 1899,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/1899._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%B3%D1%80%D0%BE%D0%B7%D0%BE%D0%B9.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1899._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%B3%D1%80%D0%BE%D0%B7%D0%BE%D0%B9.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/before-the-storm/thumb.webp",
+    "w": 500,
+    "h": 323
+   },
+   "title": "Before the Storm",
+   "year": "1899"
+  },
+  "pond-with-white-lilies": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Пруд с белыми лилиями",
+   "rank": 12,
+   "sortYear": 1893,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/1893._%D0%9F%D1%80%D1%83%D0%B4_%D1%81_%D0%B1%D0%B5%D0%BB%D1%8B%D0%BC%D0%B8_%D0%BB%D0%B8%D0%BB%D0%B8%D1%8F%D0%BC%D0%B8.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1893._%D0%9F%D1%80%D1%83%D0%B4_%D1%81_%D0%B1%D0%B5%D0%BB%D1%8B%D0%BC%D0%B8_%D0%BB%D0%B8%D0%BB%D0%B8%D1%8F%D0%BC%D0%B8.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/pond-with-white-lilies/thumb.webp",
+    "w": 500,
+    "h": 329
+   },
+   "title": "Pond with White Lilies",
+   "year": "1893"
+  },
+  "approaching-blizzard": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Пурга надвигается",
+   "rank": 13,
+   "sortYear": 1910,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/1910._%D0%9F%D1%83%D1%80%D0%B3%D0%B0_%D0%BD%D0%B0%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D0%B5%D1%82%D1%81%D1%8F.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1910._%D0%9F%D1%83%D1%80%D0%B3%D0%B0_%D0%BD%D0%B0%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D0%B5%D1%82%D1%81%D1%8F.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/approaching-blizzard/thumb.webp",
+    "w": 500,
+    "h": 314
+   },
+   "title": "Approaching Blizzard",
+   "year": "1910"
+  },
+  "evening-1894": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Вечер",
+   "rank": 14,
+   "sortYear": 1894,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/1894._%D0%92%D0%B5%D1%87%D0%B5%D1%80.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1894._%D0%92%D0%B5%D1%87%D0%B5%D1%80.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/evening-1894/thumb.webp",
+    "w": 500,
+    "h": 417
+   },
+   "title": "Evening",
+   "year": "1894"
+  },
+  "christ-walking-on-the-waters": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 15,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Christ_Walking_on_the_Waters%2C_Julius_Sergius_Von_Klever.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Christ_Walking_on_the_Waters,_Julius_Sergius_Von_Klever.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "biblical/apocalyptic",
+   "thumb": {
+    "path": "julius-sergius-von-klever/christ-walking-on-the-waters/thumb.webp",
+    "w": 500,
+    "h": 250
+   },
+   "title": "Christ Walking on the Waters",
+   "year": "c. 1880"
+  },
+  "belarusian-landscape-drecheluki-estate": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Белорусский пейзаж. Усадьба Дречелуки",
+   "rank": 16,
+   "sortYear": 1901,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Drecheluki_Country_Estate_by_Julius_von_Klever_%281901%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Drecheluki_Country_Estate_by_Julius_von_Klever_(1901).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/belarusian-landscape-drecheluki-estate/thumb.webp",
+    "w": 500,
+    "h": 375
+   },
+   "title": "Belarusian Landscape. Drecheluki Estate",
+   "year": "1901"
+  },
+  "autumn-1881": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Осень",
+   "rank": 17,
+   "sortYear": 1881,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Autumn_by_Julius_von_Klever_%281881%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Autumn_by_Julius_von_Klever_(1881).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/autumn-1881/thumb.webp",
+    "w": 500,
+    "h": 332
+   },
+   "title": "Autumn",
+   "year": "1881"
+  },
+  "towards-evening": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "К вечеру",
+   "rank": 18,
+   "sortYear": 1876,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%D0%AE._%D0%AE._%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80._%D0%9A_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D1%83.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%AE._%D0%AE._%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80._%D0%9A_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D1%83.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/towards-evening/thumb.webp",
+    "w": 500,
+    "h": 348
+   },
+   "title": "Towards Evening",
+   "year": "1876"
+  },
+  "little-red-riding-hood-1895": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 19,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Julius_von_Klever_-_Little_Red_Riding_Hood.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Little_Red_Riding_Hood.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "julius-sergius-von-klever/little-red-riding-hood-1895/thumb.webp",
+    "w": 380,
+    "h": 500
+   },
+   "title": "Little Red Riding Hood",
+   "year": "1895"
+  },
+  "thaw-on-the-road": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Оттепель на дороге",
+   "rank": 20,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/%D0%9E%D1%82%D1%82%D0%B5%D0%BF%D0%B5%D0%BB%D1%8C_%D0%BD%D0%B0_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B5.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D1%82%D0%B5%D0%BF%D0%B5%D0%BB%D1%8C_%D0%BD%D0%B0_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B5.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/thaw-on-the-road/thumb.webp",
+    "w": 349,
+    "h": 500
+   },
+   "title": "Thaw on the Road",
+   "year": "unknown"
+  },
+  "winter-evening-1898": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Зимний вечер",
+   "rank": 21,
+   "sortYear": 1898,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/1898._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1898._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-evening-1898/thumb.webp",
+    "w": 409,
+    "h": 500
+   },
+   "title": "Winter Evening",
+   "year": "1898"
+  },
+  "winter-landscape-with-pines": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Зимний пейзаж с соснами",
+   "rank": 22,
+   "sortYear": 1896,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/1896._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D1%81%D0%BE%D1%81%D0%BD%D0%B0%D0%BC%D0%B8.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1896._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D1%81%D0%BE%D1%81%D0%BD%D0%B0%D0%BC%D0%B8.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-with-pines/thumb.webp",
+    "w": 393,
+    "h": 500
+   },
+   "title": "Winter Landscape with Pines",
+   "year": "1896"
+  },
+  "winter-evening-hamlet": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Зимний вечер. Деревушка",
+   "rank": 23,
+   "sortYear": 1897,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/1897._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80._%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1897._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80._%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-evening-hamlet/thumb.webp",
+    "w": 500,
+    "h": 319
+   },
+   "title": "Winter Evening. A Hamlet",
+   "year": "1897"
+  },
+  "winter-sunset-kostroma": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Зимний закат",
+   "rank": 24,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80_%D0%AE_%D0%AE.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80_%D0%AE_%D0%AE.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-sunset-kostroma/thumb.webp",
+    "w": 378,
+    "h": 500
+   },
+   "title": "Winter Sunset",
+   "year": "unknown"
+  },
+  "old-park": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Старый парк",
+   "rank": 25,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/old-park/thumb.webp",
+    "w": 399,
+    "h": 500
+   },
+   "title": "Old Park",
+   "year": "unknown"
+  },
+  "in-the-park-of-gatchina-palace": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "В парке Гатчинского дворца",
+   "rank": 26,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/%D0%92_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B4%D0%B2%D0%BE%D1%80%D1%86%D0%B0.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%92_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B4%D0%B2%D0%BE%D1%80%D1%86%D0%B0.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/in-the-park-of-gatchina-palace/thumb.webp",
+    "w": 404,
+    "h": 500
+   },
+   "title": "In the Park of Gatchina Palace",
+   "year": "unknown"
+  },
+  "wilderness": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Дебри",
+   "rank": 27,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/%D0%94%D0%B5%D0%B1%D1%80%D0%B8.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B5%D0%B1%D1%80%D0%B8.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/wilderness/thumb.webp",
+    "w": 390,
+    "h": 500
+   },
+   "title": "Wilderness",
+   "year": "unknown"
+  },
+  "it-is-going-to-rain": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Будет дождь",
+   "rank": 28,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/%D0%91%D1%83%D0%B4%D0%B5%D1%82_%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B5%D1%82_%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/it-is-going-to-rain/thumb.webp",
+    "w": 430,
+    "h": 500
+   },
+   "title": "It Is Going to Rain",
+   "year": "unknown"
+  },
+  "sunset": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Закат",
+   "rank": 29,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/%D0%97%D0%B0%D0%BA%D0%B0%D1%82_%28%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%BA%D0%B0%D1%82_(%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/sunset/thumb.webp",
+    "w": 500,
+    "h": 423
+   },
+   "title": "Sunset",
+   "year": "unknown"
+  },
+  "winter-evening-in-the-village": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Зимний вечер в деревне",
+   "rank": 30,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80_%D0%B2_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D0%B5.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80_%D0%B2_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D0%B5.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-evening-in-the-village/thumb.webp",
+    "w": 500,
+    "h": 343
+   },
+   "title": "Winter Evening in the Village",
+   "year": "unknown"
+  },
+  "forest": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Лес",
+   "rank": 31,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/%D0%9B%D0%B5%D1%81_%28%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D1%81_(%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/forest/thumb.webp",
+    "w": 446,
+    "h": 500
+   },
+   "title": "Forest",
+   "year": "unknown"
+  },
+  "landscape-with-a-hut": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Пейзаж с избушкой",
+   "rank": 32,
+   "sortYear": 1913,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/1913._%D0%9F%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D0%B8%D0%B7%D0%B1%D1%83%D1%88%D0%BA%D0%BE%D0%B9.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1913._%D0%9F%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D0%B8%D0%B7%D0%B1%D1%83%D1%88%D0%BA%D0%BE%D0%B9.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/landscape-with-a-hut/thumb.webp",
+    "w": 500,
+    "h": 393
+   },
+   "title": "Landscape with a Hut",
+   "year": "1913"
+  },
+  "winter-landscape-with-river-and-houses": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Зимний пейзаж с рекой и домами",
+   "rank": 33,
+   "sortYear": 1914,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/1914._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D1%80%D0%B5%D0%BA%D0%BE%D0%B9_%D0%B8_%D0%B4%D0%BE%D0%BC%D0%B0%D0%BC%D0%B8.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1914._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D1%80%D0%B5%D0%BA%D0%BE%D0%B9_%D0%B8_%D0%B4%D0%BE%D0%BC%D0%B0%D0%BC%D0%B8.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-with-river-and-houses/thumb.webp",
+    "w": 401,
+    "h": 500
+   },
+   "title": "Winter Landscape with a River and Houses",
+   "year": "1914"
+  },
+  "ambrosovichi-estate-vitebsk": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 34,
+   "sortYear": 1899,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_%28J._von_Klever%2C_1899%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_(J._von_Klever,_1899).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/ambrosovichi-estate-vitebsk/thumb.webp",
+    "w": 500,
+    "h": 418
+   },
+   "title": "Ambrosovichi Estate",
+   "year": "1899"
+  },
+  "ambrosovichi-estate-simferopol": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 35,
+   "sortYear": 1899,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_%28J._von_Klever%2C_06.1899%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_(J._von_Klever,_06.1899).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/ambrosovichi-estate-simferopol/thumb.webp",
+    "w": 500,
+    "h": 247
+   },
+   "title": "Ambrosovichi Estate",
+   "year": "1899"
+  },
+  "night-landscape-1897": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 36,
+   "sortYear": 1897,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/N%C3%A4chtliche-Landschaft_1897_Julius-von-Klever_imMusBeschlKunst-Brest_20250108_5900px-301dpi.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:N%C3%A4chtliche-Landschaft_1897_Julius-von-Klever_imMusBeschlKunst-Brest_20250108_5900px-301dpi.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "julius-sergius-von-klever/night-landscape-1897/thumb.webp",
+    "w": 500,
+    "h": 408
+   },
+   "title": "Night Landscape",
+   "year": "1897"
+  },
+  "winter-landscape-brest": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 37,
+   "sortYear": 1900,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Winterliche-Landschaft_Julius-von-Klever_imMusBeschlKunst-Brest_20250108_3840px-301dpi.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Winterliche-Landschaft_Julius-von-Klever_imMusBeschlKunst-Brest_20250108_3840px-301dpi.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-brest/thumb.webp",
+    "w": 246,
+    "h": 500
+   },
+   "title": "Winter Landscape",
+   "year": "unknown"
+  },
+  "sunset-1920": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Закат",
+   "rank": 38,
+   "sortYear": 1920,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Julius_von_Klever_-_Sunset_%281920%29_-_National_Art_Museum_of_Belarus.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Sunset_(1920)_-_National_Art_Museum_of_Belarus.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/sunset-1920/thumb.webp",
+    "w": 330,
+    "h": 441
+   },
+   "title": "Sunset",
+   "year": "1920"
+  },
+  "sunset-over-a-ukrainian-hamlet": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 39,
+   "sortYear": 1915,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sunset_over_a_Ukrainian_Hamlet._1915._Julius_Klever.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sunset_over_a_Ukrainian_Hamlet._1915._Julius_Klever.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/sunset-over-a-ukrainian-hamlet/thumb.webp",
+    "w": 500,
+    "h": 276
+   },
+   "title": "Sunset over a Ukrainian Hamlet",
+   "year": "1915"
+  },
+  "winter-sunset-in-a-spruce-forest-1896": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Зимний закат в еловом лесу",
+   "rank": 40,
+   "sortYear": 1896,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%B2_%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%BC_%D0%BB%D0%B5%D1%81%D1%83_-_Julius_von_Klever_%281896%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%B2_%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%BC_%D0%BB%D0%B5%D1%81%D1%83_-_Julius_von_Klever_(1896).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-sunset-in-a-spruce-forest-1896/thumb.webp",
+    "w": 388,
+    "h": 500
+   },
+   "title": "Winter Sunset in a Spruce Forest",
+   "year": "1896"
+  },
+  "winter-sunset-1878": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 41,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Winter_sunset_Klever.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_sunset_Klever.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-sunset-1878/thumb.webp",
+    "w": 500,
+    "h": 389
+   },
+   "title": "Winter Sunset",
+   "year": "1878"
+  },
+  "dusk-on-the-baltic-coast": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 42,
+   "sortYear": 1907,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Julius_von_Klever_-_Scene_at_dusk_on_the_Baltic_coast.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Scene_at_dusk_on_the_Baltic_coast.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "julius-sergius-von-klever/dusk-on-the-baltic-coast/thumb.webp",
+    "w": 500,
+    "h": 337
+   },
+   "title": "Scene at Dusk on the Baltic Coast",
+   "year": "1907"
+  },
+  "winter-landscape-with-a-bridge": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 43,
+   "sortYear": 1905,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Julius_Sergius_Klever_Winterlandschaft_mit_Br%C3%BCcke.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Sergius_Klever_Winterlandschaft_mit_Br%C3%BCcke.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-with-a-bridge/thumb.webp",
+    "w": 500,
+    "h": 355
+   },
+   "title": "Winter Landscape with a Bridge",
+   "year": "unknown"
+  },
+  "returning-home-at-sunset": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 44,
+   "sortYear": 1902,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Julius_von_Klever_-_Returning_home_at_sunset.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Returning_home_at_sunset.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/returning-home-at-sunset/thumb.webp",
+    "w": 500,
+    "h": 363
+   },
+   "title": "Returning Home at Sunset",
+   "year": "1902"
+  },
+  "woodcutters-returning-home": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 45,
+   "sortYear": 1917,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Julius_von_Klever_-_Woodcutters_returning_home.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Woodcutters_returning_home.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/woodcutters-returning-home/thumb.webp",
+    "w": 500,
+    "h": 425
+   },
+   "title": "Woodcutters Returning Home",
+   "year": "1917"
+  },
+  "castle-park-by-moonlight": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 46,
+   "sortYear": 1909,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Julius_von_Klever_Schlosspark_bei_Mondschein.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Schlosspark_bei_Mondschein.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "julius-sergius-von-klever/castle-park-by-moonlight/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Castle Park by Moonlight",
+   "year": "1909"
+  },
+  "little-red-riding-hood-1908": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 47,
+   "sortYear": 1908,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Julius_Sergius_Klever_Rotk%C3%A4ppchen_1908.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Sergius_Klever_Rotk%C3%A4ppchen_1908.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "julius-sergius-von-klever/little-red-riding-hood-1908/thumb.webp",
+    "w": 329,
+    "h": 500
+   },
+   "title": "Little Red Riding Hood",
+   "year": "1908"
+  },
+  "homeward-bound-through-a-wintry-forest-1905": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Дорога домой через зимний лес",
+   "rank": 48,
+   "sortYear": 1905,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/%D0%AE%D0%BB%D0%B8%D0%B9_%D0%AE%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80_-_%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%B4%D0%BE%D0%BC%D0%BE%D0%B9_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%B7%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BB%D0%B8%D0%B9_%D0%AE%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80_-_%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%B4%D0%BE%D0%BC%D0%BE%D0%B9_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%B7%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/homeward-bound-through-a-wintry-forest-1905/thumb.webp",
+    "w": 347,
+    "h": 500
+   },
+   "title": "Homeward Bound through a Wintry Forest",
+   "year": "1905"
+  },
+  "homeward-bound-through-a-wintry-forest-1903": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Дорога домой через зимний лес",
+   "rank": 49,
+   "sortYear": 1903,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Klever_Heimkehr_im_Winter_1903.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Klever_Heimkehr_im_Winter_1903.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/homeward-bound-through-a-wintry-forest-1903/thumb.webp",
+    "w": 312,
+    "h": 500
+   },
+   "title": "Homeward Bound through a Wintry Forest",
+   "year": "1903"
+  },
+  "fishermens-village-in-haapsalu": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 50,
+   "sortYear": 1897,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Von_Klever_Fishermen%27s_village_in_Haapsalu.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Von_Klever_Fishermen%27s_village_in_Haapsalu.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "julius-sergius-von-klever/fishermens-village-in-haapsalu/thumb.webp",
+    "w": 500,
+    "h": 306
+   },
+   "title": "Fishermen's Village in Haapsalu",
+   "year": "1897"
+  },
+  "fishing-village-on-the-baltic-coast": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 51,
+   "sortYear": 1909,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Julius_von_Klever_-_A_fishing_village_on_the_Baltic_coast.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_A_fishing_village_on_the_Baltic_coast.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "julius-sergius-von-klever/fishing-village-on-the-baltic-coast/thumb.webp",
+    "w": 500,
+    "h": 243
+   },
+   "title": "A Fishing Village on the Baltic Coast",
+   "year": "1909"
+  },
+  "seaside-village": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 52,
+   "sortYear": 1900,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Yuli_Klever._Seaside_Village.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Yuli_Klever._Seaside_Village.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "julius-sergius-von-klever/seaside-village/thumb.webp",
+    "w": 500,
+    "h": 300
+   },
+   "title": "Seaside Village",
+   "year": "unknown"
+  },
+  "winter-mood-with-rooks": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 53,
+   "sortYear": 1914,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Julius_von_Klever_Winterstimmung_mit_Saatkr%C3%A4hen.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Winterstimmung_mit_Saatkr%C3%A4hen.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-mood-with-rooks/thumb.webp",
+    "w": 332,
+    "h": 500
+   },
+   "title": "Winter Mood with Rooks",
+   "year": "1914"
+  },
+  "winter-landscape-at-sunset": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 54,
+   "sortYear": 1905,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Julius_Sergius_Klever_Winterlandschaft_bei_untergehender_Sonne.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Sergius_Klever_Winterlandschaft_bei_untergehender_Sonne.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-at-sunset/thumb.webp",
+    "w": 328,
+    "h": 500
+   },
+   "title": "Winter Landscape at Sunset",
+   "year": "unknown"
+  },
+  "river-landscape-near-riga-with-boat": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 55,
+   "sortYear": 1912,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Julius_Klever_Flusslandschaft_bei_Riga_mit_Boot_1912.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Klever_Flusslandschaft_bei_Riga_mit_Boot_1912.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/river-landscape-near-riga-with-boat/thumb.webp",
+    "w": 500,
+    "h": 365
+   },
+   "title": "River Landscape near Riga with a Boat",
+   "year": "1912"
+  },
+  "on-a-hunt": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 56,
+   "sortYear": 1911,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Julius_von_Klever_-_On_a_hunt.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_On_a_hunt.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/on-a-hunt/thumb.webp",
+    "w": 500,
+    "h": 382
+   },
+   "title": "On a Hunt",
+   "year": "1911"
+  },
+  "forest-with-a-brushwood-gatherer-1906": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 57,
+   "sortYear": 1906,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Julius_von_Klever_-_Waldlandschaft_mit_Reisigsammlerin_-_1906.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Waldlandschaft_mit_Reisigsammlerin_-_1906.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/forest-with-a-brushwood-gatherer-1906/thumb.webp",
+    "w": 500,
+    "h": 407
+   },
+   "title": "Forest Landscape with a Brushwood Gatherer",
+   "year": "1906"
+  },
+  "rain-and-wind": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 58,
+   "sortYear": 1924,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Julius_von_Klever_Regen_und_Wind.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Regen_und_Wind.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/rain-and-wind/thumb.webp",
+    "w": 368,
+    "h": 500
+   },
+   "title": "Rain and Wind",
+   "year": "1924"
+  },
+  "moonlit-night-in-the-forest": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 59,
+   "sortYear": 1923,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Julius_von_Klever_-_A_moonlit_night_in_the_forest.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_A_moonlit_night_in_the_forest.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "julius-sergius-von-klever/moonlit-night-in-the-forest/thumb.webp",
+    "w": 500,
+    "h": 479
+   },
+   "title": "A Moonlit Night in the Forest",
+   "year": "1923"
+  },
+  "winter-landscape-1895": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 60,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Julius_Klever_Winterlandschaft_1895.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Klever_Winterlandschaft_1895.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-1895/thumb.webp",
+    "w": 224,
+    "h": 500
+   },
+   "title": "Winter Landscape",
+   "year": "1895"
+  },
+  "winter-landscape-with-birch-in-evening-light": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 61,
+   "sortYear": 1905,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Julius_von_Klever_-_Winter_landscape_with_birch_in_the_evening_light.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Winter_landscape_with_birch_in_the_evening_light.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-with-birch-in-evening-light/thumb.webp",
+    "w": 500,
+    "h": 412
+   },
+   "title": "Winter Landscape with a Birch in the Evening Light",
+   "year": "unknown"
+  },
+  "huts-at-the-forest-edge-at-sunset": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 62,
+   "sortYear": 1905,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Julius_von_Klever_H%C3%BCtten_am_Waldrand_bei_Sonnenuntergang.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_H%C3%BCtten_am_Waldrand_bei_Sonnenuntergang.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/huts-at-the-forest-edge-at-sunset/thumb.webp",
+    "w": 500,
+    "h": 441
+   },
+   "title": "Huts at the Edge of a Forest at Sunset",
+   "year": "unknown"
+  },
+  "winter-landscape-1886": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Зимний пейзаж",
+   "rank": 63,
+   "sortYear": 1886,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Julius_von_Klever-Winterlandschaft-1886.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever-Winterlandschaft-1886.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-1886/thumb.webp",
+    "w": 500,
+    "h": 449
+   },
+   "title": "Winter Landscape",
+   "year": "1886"
+  },
+  "winter-landscape-1903": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 64,
+   "sortYear": 1903,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Julius_von_Klever_Winterlandschaft_1903.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Winterlandschaft_1903.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-1903/thumb.webp",
+    "w": 500,
+    "h": 364
+   },
+   "title": "Winter Landscape",
+   "year": "1903"
+  },
+  "winter-landscape-with-peasants-returning-home": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 65,
+   "sortYear": 1909,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Julius_von_Klever_Winterlandschaft_mit_heimkehrenden_Bauern_1909.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Winterlandschaft_mit_heimkehrenden_Bauern_1909.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-with-peasants-returning-home/thumb.webp",
+    "w": 500,
+    "h": 274
+   },
+   "title": "Winter Landscape with Peasants Returning Home",
+   "year": "1909"
+  },
+  "brushwood-gatherer-1911": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 66,
+   "sortYear": 1911,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Julius_von_Klever_Reisigsammler_1911.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Reisigsammler_1911.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/brushwood-gatherer-1911/thumb.webp",
+    "w": 500,
+    "h": 377
+   },
+   "title": "Brushwood Gatherer",
+   "year": "1911"
+  },
+  "forest-in-autumn-1905": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 67,
+   "sortYear": 1905,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Foresta_in_Autunno.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Foresta_in_Autunno.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/forest-in-autumn-1905/thumb.webp",
+    "w": 369,
+    "h": 500
+   },
+   "title": "Forest in Autumn",
+   "year": "1905"
+  },
+  "calm-of-the-evening": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 68,
+   "sortYear": 1894,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Julius_Sergius_von_Klever_%E2%80%94_Calm_of_the_Evening_%281894%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Sergius_von_Klever_%E2%80%94_Calm_of_the_Evening_(1894).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/calm-of-the-evening/thumb.webp",
+    "w": 500,
+    "h": 320
+   },
+   "title": "Calm of the Evening",
+   "year": "1894"
+  },
+  "ambrosovichi-estate-private": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 69,
+   "sortYear": 1899,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_%28J._von_Klever%2C_1899%29_%282%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_(J._von_Klever,_1899)_(2).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/ambrosovichi-estate-private/thumb.webp",
+    "w": 494,
+    "h": 425
+   },
+   "title": "Ambrosovichi Estate",
+   "year": "1899"
+  },
+  "still-life-with-fish": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 70,
+   "sortYear": 1916,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Julius_von_Klever_Fischstillleben_1916.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Fischstillleben_1916.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "still life",
+   "thumb": {
+    "path": "julius-sergius-von-klever/still-life-with-fish/thumb.webp",
+    "w": 500,
+    "h": 343
+   },
+   "title": "Still Life with Fish",
+   "year": "1916"
+  },
+  "pine-forest-motif-1878": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 71,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/M%C3%A4nnimetsa_motiiv%2C_Julius_Sergius_von_Klever%2C_TKM_TR_8085_M_1419.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A4nnimetsa_motiiv,_Julius_Sergius_von_Klever,_TKM_TR_8085_M_1419.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/pine-forest-motif-1878/thumb.webp",
+    "w": 387,
+    "h": 500
+   },
+   "title": "Pine Forest Motif",
+   "year": "1878"
+  },
+  "evening-landscape-1887": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 72,
+   "sortYear": 1887,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%C3%95htune_maastik%2C_Julius_Sergius_von_Klever%2C_TKM_TR_828_M_252.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%C3%95htune_maastik,_Julius_Sergius_von_Klever,_TKM_TR_828_M_252.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/evening-landscape-1887/thumb.webp",
+    "w": 500,
+    "h": 299
+   },
+   "title": "Evening Landscape",
+   "year": "1887"
+  },
+  "autumn-landscape-1873": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 73,
+   "sortYear": 1873,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/S%C3%BCgismaastik%2C_Julius_Sergius_von_Klever%2C_TKM_TR_820_M_244.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:S%C3%BCgismaastik,_Julius_Sergius_von_Klever,_TKM_TR_820_M_244.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/autumn-landscape-1873/thumb.webp",
+    "w": 351,
+    "h": 500
+   },
+   "title": "Autumn Landscape",
+   "year": "1873"
+  },
+  "sea-motif-1872": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 74,
+   "sortYear": 1872,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Meremotiiv%2C_Julius_Sergius_von_Klever%2C_TKM_TR_2650_M_432.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Meremotiiv,_Julius_Sergius_von_Klever,_TKM_TR_2650_M_432.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "julius-sergius-von-klever/sea-motif-1872/thumb.webp",
+    "w": 500,
+    "h": 297
+   },
+   "title": "Sea Motif",
+   "year": "1872"
+  },
+  "sunset-in-the-forest-1901": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 75,
+   "sortYear": 1901,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Loojang_metsas%2C_Julius_Sergius_von_Klever%2C_NLM_139-48_K_5-48.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Loojang_metsas,_Julius_Sergius_von_Klever,_NLM_139-48_K_5-48.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/sunset-in-the-forest-1901/thumb.webp",
+    "w": 500,
+    "h": 330
+   },
+   "title": "Sunset in the Forest",
+   "year": "1901"
+  },
+  "night-sea-1890": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 76,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/%C3%96ine_meri%2C_Julius_Sergius_von_Klever%2C_EKM_j_275-109_M_1235.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%C3%96ine_meri,_Julius_Sergius_von_Klever,_EKM_j_275-109_M_1235.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "julius-sergius-von-klever/night-sea-1890/thumb.webp",
+    "w": 500,
+    "h": 387
+   },
+   "title": "Night Sea",
+   "year": "1890"
+  },
+  "house-in-a-park-1910": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 77,
+   "sortYear": 1910,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Maja_pargis%2C_Julius_Sergius_von_Klever%2C_EKM_j_37488_M_6265.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maja_pargis,_Julius_Sergius_von_Klever,_EKM_j_37488_M_6265.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/house-in-a-park-1910/thumb.webp",
+    "w": 330,
+    "h": 471
+   },
+   "title": "House in a Park",
+   "year": "1910"
+  },
+  "lake-in-the-mountains": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 78,
+   "sortYear": 1869,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/J%C3%A4rv_m%C3%A4gedes%2C_Julius_Sergius_von_Klever%2C_EKM_j_4028_M_2670.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:J%C3%A4rv_m%C3%A4gedes,_Julius_Sergius_von_Klever,_EKM_j_4028_M_2670.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "julius-sergius-von-klever/lake-in-the-mountains/thumb.webp",
+    "w": 500,
+    "h": 345
+   },
+   "title": "Lake in the Mountains",
+   "year": "1869"
+  },
+  "winter-landscape-in-the-afterglow-1898": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 79,
+   "sortYear": 1898,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Talvemaastik_ehapunas%2C_Julius_Sergius_von_Klever%2C_EKM_j_4885_M_2777.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Talvemaastik_ehapunas,_Julius_Sergius_von_Klever,_EKM_j_4885_M_2777.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-in-the-afterglow-1898/thumb.webp",
+    "w": 500,
+    "h": 381
+   },
+   "title": "Winter Landscape in the Afterglow",
+   "year": "1898"
+  },
+  "dandelions-1912": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 80,
+   "sortYear": 1912,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/V%C3%B5ililled%2C_Julius_Sergius_von_Klever%2C_EKM_j_8350_M_3509.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:V%C3%B5ililled,_Julius_Sergius_von_Klever,_EKM_j_8350_M_3509.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/dandelions-1912/thumb.webp",
+    "w": 330,
+    "h": 396
+   },
+   "title": "Dandelions",
+   "year": "1912"
+  },
+  "cemetery-1876": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 81,
+   "sortYear": 1876,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Kalmistu%2C_Julius_Sergius_von_Klever%2C_EKM_j_283-656_M_1507.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kalmistu,_Julius_Sergius_von_Klever,_EKM_j_283-656_M_1507.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/cemetery-1876/thumb.webp",
+    "w": 328,
+    "h": 392
+   },
+   "title": "Cemetery",
+   "year": "1876"
+  },
+  "golden-autumn-1916": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 82,
+   "sortYear": 1916,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Kuldne_s%C3%BCgis%2C_Julius_Sergius_von_Klever%2C_EKM_j_190-9_M_495.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kuldne_s%C3%BCgis,_Julius_Sergius_von_Klever,_EKM_j_190-9_M_495.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/golden-autumn-1916/thumb.webp",
+    "w": 330,
+    "h": 444
+   },
+   "title": "Golden Autumn",
+   "year": "1916"
+  },
+  "sauna-1916": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 83,
+   "sortYear": 1916,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Maasaun%2C_Julius_Sergius_von_Klever%2C_EKM_j_190-318_M_666.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maasaun,_Julius_Sergius_von_Klever,_EKM_j_190-318_M_666.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/sauna-1916/thumb.webp",
+    "w": 500,
+    "h": 387
+   },
+   "title": "Country Sauna",
+   "year": "1916"
+  },
+  "plyussa-river-landscape-1898": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 84,
+   "sortYear": 1898,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pljussa_j%C3%B5e_maastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_2165_M_2052.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pljussa_j%C3%B5e_maastik,_Julius_Sergius_von_Klever,_EKM_j_2165_M_2052.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/plyussa-river-landscape-1898/thumb.webp",
+    "w": 500,
+    "h": 427
+   },
+   "title": "Plyussa River Landscape",
+   "year": "1898"
+  },
+  "landscape-on-the-plyussa-1919": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 85,
+   "sortYear": 1919,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Maastik_j%C3%B5ega._Maastik_Pljussa%2C_Julius_Sergius_von_Klever%2C_EKM_j_190-775_M_963.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maastik_j%C3%B5ega._Maastik_Pljussa,_Julius_Sergius_von_Klever,_EKM_j_190-775_M_963.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/landscape-on-the-plyussa-1919/thumb.webp",
+    "w": 500,
+    "h": 416
+   },
+   "title": "Landscape on the Plyussa River",
+   "year": "1919"
+  },
+  "winter-landscape-with-sunset": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 86,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Talvemaastik_p%C3%A4ikeseloojanguga%2C_Julius_Sergius_von_Klever%2C_EKM_j_58873_M_7638.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Talvemaastik_p%C3%A4ikeseloojanguga,_Julius_Sergius_von_Klever,_EKM_j_58873_M_7638.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-with-sunset/thumb.webp",
+    "w": 500,
+    "h": 352
+   },
+   "title": "Winter Landscape with Sunset",
+   "year": "unknown"
+  },
+  "winter-landscape-1915-ekm": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 87,
+   "sortYear": 1915,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Talvemaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_5777_M_2962.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Talvemaastik,_Julius_Sergius_von_Klever,_EKM_j_5777_M_2962.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-1915-ekm/thumb.webp",
+    "w": 500,
+    "h": 370
+   },
+   "title": "Winter Landscape",
+   "year": "1915"
+  },
+  "winter-landscape-1909-ekm": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 88,
+   "sortYear": 1909,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Talvemaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_4999_M_2824.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Talvemaastik,_Julius_Sergius_von_Klever,_EKM_j_4999_M_2824.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-1909-ekm/thumb.webp",
+    "w": 336,
+    "h": 500
+   },
+   "title": "Winter Landscape",
+   "year": "1909"
+  },
+  "winter-landscape-1903-ekm": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 89,
+   "sortYear": 1903,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Talvemaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_3918_M_2560.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Talvemaastik,_Julius_Sergius_von_Klever,_EKM_j_3918_M_2560.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/winter-landscape-1903-ekm/thumb.webp",
+    "w": 330,
+    "h": 445
+   },
+   "title": "Winter Landscape",
+   "year": "1903"
+  },
+  "forest-in-winter": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 90,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mets_talvel%2C_Julius_Sergius_von_Klever%2C_EKM_j_237-131_M_1092.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Mets_talvel,_Julius_Sergius_von_Klever,_EKM_j_237-131_M_1092.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "julius-sergius-von-klever/forest-in-winter/thumb.webp",
+    "w": 478,
+    "h": 309
+   },
+   "title": "Forest in Winter",
+   "year": "unknown"
+  },
+  "sea-at-night": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 91,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Meri_%C3%B6%C3%B6sel%2C_Julius_Sergius_von_Klever%2C_EKM_j_4073_M_2715.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Meri_%C3%B6%C3%B6sel,_Julius_Sergius_von_Klever,_EKM_j_4073_M_2715.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "julius-sergius-von-klever/sea-at-night/thumb.webp",
+    "w": 500,
+    "h": 274
+   },
+   "title": "Sea at Night",
+   "year": "unknown"
+  },
+  "fishing": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 92,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kalastamas%2C_Julius_Sergius_von_Klever%2C_EKM_j_190-743_M_938.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kalastamas,_Julius_Sergius_von_Klever,_EKM_j_190-743_M_938.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/fishing/thumb.webp",
+    "w": 358,
+    "h": 500
+   },
+   "title": "Fishing",
+   "year": "unknown"
+  },
+  "evening-in-the-village": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 93,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/%C3%95htu_k%C3%BClas%2C_Julius_Sergius_von_Klever%2C_EKM_j_687_M_1934.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%C3%95htu_k%C3%BClas,_Julius_Sergius_von_Klever,_EKM_j_687_M_1934.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/evening-in-the-village/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Evening in the Village",
+   "year": "unknown"
+  },
+  "landscape-at-sunset-1911": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 94,
+   "sortYear": 1911,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Maastik_p%C3%A4ikese_loojangul%2C_Julius_Sergius_von_Klever%2C_EKM_j_283-665_M_1506.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maastik_p%C3%A4ikese_loojangul,_Julius_Sergius_von_Klever,_EKM_j_283-665_M_1506.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/landscape-at-sunset-1911/thumb.webp",
+    "w": 500,
+    "h": 272
+   },
+   "title": "Landscape at Sunset",
+   "year": "1911"
+  },
+  "forest-landscape-1901": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 95,
+   "sortYear": 1901,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Metsamaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_190-735_M_932.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Metsamaastik,_Julius_Sergius_von_Klever,_EKM_j_190-735_M_932.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/forest-landscape-1901/thumb.webp",
+    "w": 455,
+    "h": 500
+   },
+   "title": "Forest Landscape",
+   "year": "1901"
+  },
+  "forest-landscape-1902": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 96,
+   "sortYear": 1902,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Metsamaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_4026_M_2668.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Metsamaastik,_Julius_Sergius_von_Klever,_EKM_j_4026_M_2668.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/forest-landscape-1902/thumb.webp",
+    "w": 330,
+    "h": 465
+   },
+   "title": "Forest Landscape",
+   "year": "1902"
+  },
+  "forest-landscape-1887": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 97,
+   "sortYear": 1887,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Metsamaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_559_M_1848.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Metsamaastik,_Julius_Sergius_von_Klever,_EKM_j_559_M_1848.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/forest-landscape-1887/thumb.webp",
+    "w": 330,
+    "h": 456
+   },
+   "title": "Forest Landscape",
+   "year": "1887"
+  },
+  "landscape-1886": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 98,
+   "sortYear": 1886,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Maastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_557_M_1846.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maastik,_Julius_Sergius_von_Klever,_EKM_j_557_M_1846.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/landscape-1886/thumb.webp",
+    "w": 500,
+    "h": 352
+   },
+   "title": "Landscape",
+   "year": "1886"
+  },
+  "landscape-1897": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 99,
+   "sortYear": 1897,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Maastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_6172_M_3069.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maastik,_Julius_Sergius_von_Klever,_EKM_j_6172_M_3069.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/landscape-1897/thumb.webp",
+    "w": 439,
+    "h": 500
+   },
+   "title": "Landscape",
+   "year": "1897"
+  },
+  "spring-landscape": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 100,
+   "sortYear": 1890,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Kevadine_maastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_561_M_1850.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kevadine_maastik,_Julius_Sergius_von_Klever,_EKM_j_561_M_1850.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "julius-sergius-von-klever/spring-landscape/thumb.webp",
+    "w": 492,
+    "h": 316
+   },
+   "title": "Spring Landscape",
+   "year": "unknown"
+  }
+ }
+}

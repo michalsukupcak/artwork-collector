@@ -1,0 +1,346 @@
+{
+ "artist": {
+  "slug": "karl-heilmayer",
+  "name": "Karl Heilmayer",
+  "sortName": "Heilmayer",
+  "born": 1829,
+  "died": 1908,
+  "birthPlace": "Munich",
+  "deathPlace": "Munich",
+  "nameVariants": [
+   "Karl Heilmayr",
+   "Karl Heilmeier",
+   "K. Heilmajer (signature)"
+  ],
+  "nationality": "German",
+  "movements": [
+   "Munich School"
+  ],
+  "summary": {
+   "life": "Karl Heilmayer was born in Munich on 5 March 1829, the son of Emil Heilmayr, an actor at the Bavarian court theatre who also painted landscapes. He enrolled at the Munich Academy of Fine Arts in November 1843 but soon left and taught himself, learning mostly outdoors on study trips through Upper Bavaria, South Tyrol and Italy, and later through Belgium, France and northern Germany. He spent his working life in Munich and showed his pictures at exhibitions there and in Berlin, Dresden and Vienna; reference books list works by him in museums in Munich, Dresden and Vienna. He died in his home city on 18 May 1908, aged 79.",
+   "style": "Heilmayer was a painter of mood rather than topography: lakes and coasts veiled in mist, rivers under a full moon, and above all Venice at night, with gondolas and sailing barges silhouetted against moonlit water and the domes of the lagoon city on the horizon. He bathed Rome, Florence and Lake Garda in the same soft, glowing light, and painted Bavarian views such as the Inn valley below the Wendelstein in clear daylight. His output ranges from small oils on panel to canvases nearly a metre wide. Little studied today, he is known mainly through the art market, where his best pictures now fetch high prices; his record, at Dorotheum in 2019, was over €20,000."
+  },
+  "links": [
+   {
+    "label": "Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Karl_Heilmayer"
+   },
+   {
+    "label": "RKD",
+    "url": "https://rkd.nl/artists/37094"
+   },
+   {
+    "label": "Munich Academy register",
+    "url": "https://matrikel.adbk.de/matrikel/mb_1841-1884/jahr_1843/matrikel-00171"
+   }
+  ],
+  "sources": [
+   "German Wikipedia, citing Thieme-Becker vol. 16 (1923), p. 276",
+   "RKD (Netherlands Institute for Art History), artist record 37094",
+   "Matrikelbuch of the Munich Academy of Fine Arts, no. 171 (entered 6 Nov 1843, as Karl Heilmeier)",
+   "Auction catalogues: Dorotheum, Auktionshaus Stahl, Zeller, Düsseldorfer Auktionshaus, Bruun Rasmussen"
+  ],
+  "factNotes": [
+   "Dates agree in German Wikipedia (Thieme-Becker), RKD and Wikidata: born Munich 5 March 1829, died Munich 18 May 1908.",
+   "Movement: no source names one; 'Munich School' (the placeholder) follows his training and lifelong career in Munich.",
+   "Museum holdings in Munich (Neue Pinakothek), Dresden and Vienna are cited from Thieme-Becker and Boetticher in auction catalogues, but none of these museums' online catalogues lists a work by him."
+  ]
+ },
+ "works": [
+  {
+   "id": "karl-heilmayer/venice-the-grand-canal-in-the-moonlight",
+   "title": "Venice, the Grand Canal in the Moonlight",
+   "year": "1892",
+   "sortYear": 1892,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 1,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Venice,_the_Grand_Canal_in_the_Moonlight.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Karl_Heilmayer_-_Venice%2C_the_Grand_Canal_in_the_Moonlight.jpg",
+    "width": 4044,
+    "height": 2813
+   },
+   "details": "https://www.dorotheum.com/en/l/6928780/",
+   "note": "Oil on canvas, 68 × 94.5 cm. Sold at Dorotheum, Vienna; Santa Maria della Salute on the right."
+  },
+  {
+   "id": "karl-heilmayer/venice-a-moonlit-night-in-the-bacino",
+   "title": "Venice, a Moonlit Night in the Bacino",
+   "originalTitle": "Venedig, eine Mondnacht im Bacino",
+   "year": "1900",
+   "sortYear": 1900,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 2,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_Eine_Mondnacht_im_Bacino.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Karl_Heilmayer_Eine_Mondnacht_im_Bacino.jpg",
+    "width": 4492,
+    "height": 3293
+   },
+   "note": "Signed and dated 1900; oil on canvas, 55 × 75 cm. Sold at Dorotheum, Vienna."
+  },
+  {
+   "id": "karl-heilmayer/venice-by-moonlight-1873",
+   "title": "Venice by Moonlight",
+   "originalTitle": "Venedig bei Mondschein",
+   "year": "1873",
+   "sortYear": 1873,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 3,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_Venedig_bei_Mondschein_1873.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Karl_Heilmayer_Venedig_bei_Mondschein_1873.jpg",
+    "width": 5000,
+    "height": 2818
+   },
+   "details": "https://www.dorotheum.com/en/l/9581210/",
+   "note": "Signed and dated 1873; oil on canvas, 59 × 102.5 cm, one of his largest. Sold at Dorotheum, Vienna. San Giorgio Maggiore in a warm evening glow."
+  },
+  {
+   "id": "karl-heilmayer/view-across-the-inn-valley-to-the-wendelstein",
+   "title": "View across the Inn Valley to the Wendelstein",
+   "originalTitle": "Blick übers Innthal auf Wendelstein",
+   "year": "1892",
+   "sortYear": 1892,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 4,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_Blick_%C3%BCbers_Innthal_auf_Wendelstein_1892.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Karl_Heilmayer_Blick_%C3%BCbers_Innthal_auf_Wendelstein_1892.jpg",
+    "width": 5000,
+    "height": 3557
+   },
+   "details": "https://www.dorotheum.com/en/l/9581717/",
+   "note": "Old title on the back; signed and dated 1892; oil on canvas, 67 × 95 cm. Sold at Dorotheum, Vienna. The Commons photo has a white border, trimmed for the thumbnail."
+  },
+  {
+   "id": "karl-heilmayer/roman-scene",
+   "title": "Roman Scene",
+   "year": "1891",
+   "sortYear": 1891,
+   "subject": "city view",
+   "attribution": "by",
+   "rank": 5,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Roman_Scene.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Karl_Heilmayer_-_Roman_Scene.jpg",
+    "width": 3285,
+    "height": 2400
+   },
+   "note": "Castel Sant'Angelo and St Peter's at dusk; 55 × 75 cm. Sold at Dorotheum, Vienna (lot 2308488)."
+  },
+  {
+   "id": "karl-heilmayer/a-morning-in-florence",
+   "title": "A Morning in Florence",
+   "originalTitle": "Ein Morgen in Florenz",
+   "year": "1856",
+   "sortYear": 1856,
+   "subject": "city view",
+   "attribution": "by",
+   "rank": 6,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_Ein_Morgen_in_Florenz_1856.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Karl_Heilmayer_Ein_Morgen_in_Florenz_1856.jpg",
+    "width": 4187,
+    "height": 2724
+   },
+   "note": "Old title, signature and date 1856 on the back; oil on canvas, 25.5 × 39 cm. Sold at Dorotheum, Vienna. His earliest dated work here."
+  },
+  {
+   "id": "karl-heilmayer/gathering-mussels-in-the-venetian-lagoon",
+   "title": "Gathering Mussels in the Venetian Lagoon",
+   "year": "unknown",
+   "sortYear": 1880,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 7,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Gathering_Mussels_in_the_Venetian_Lagoon.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Karl_Heilmayer_-_Gathering_Mussels_in_the_Venetian_Lagoon.jpg",
+    "width": 5093,
+    "height": 3162
+   },
+   "note": "50 × 80 cm. Sold at Dorotheum, Vienna (lot 2337182). Undated."
+  },
+  {
+   "id": "karl-heilmayer/scene-with-gondola-and-fishing-boats",
+   "title": "Scene with Gondola and Fishing Boats",
+   "year": "1877",
+   "sortYear": 1877,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 8,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Scene_with_gondola_and_fishing_boats_-_1877.png",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Karl_Heilmayer_-_Scene_with_gondola_and_fishing_boats_-_1877.png",
+    "width": 5425,
+    "height": 3355
+   },
+   "note": "Signed and dated 1877, oil on canvas. Sold at Bruun Rasmussen, Copenhagen, whose experts placed it in Venice."
+  },
+  {
+   "id": "karl-heilmayer/coastal-landscape-by-full-moon",
+   "title": "Coastal Landscape by Full Moon",
+   "originalTitle": "Küstenlandschaft bei Vollmond",
+   "year": "unknown",
+   "sortYear": 1880,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 9,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_K%C3%BCstenlandschaft_bei_Vollmond.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Karl_Heilmayer_K%C3%BCstenlandschaft_bei_Vollmond.jpg",
+    "width": 1200,
+    "height": 863
+   },
+   "note": "Signed; oil on canvas, 55 × 77 cm. Sold at Düsseldorfer Auktionshaus. Undated. No copy of 1500 px or more found (1200×863 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "karl-heilmayer/full-moon-over-the-coast",
+   "title": "Full Moon over the Coast",
+   "originalTitle": "Vollmond über der Küste",
+   "year": "1868",
+   "sortYear": 1868,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 10,
+   "location": "private collection",
+   "image": {
+    "site": "Auktionshaus Stahl",
+    "pageUrl": "https://www.auktionshaus-stahl.de/en/article/111158-karl-heilmayer-vollmond-ueber-der-kueste",
+    "imageUrl": "https://www.auktionshaus-stahl.de/ressourcen/auktionen_bilder/368/111158_0_karl-heilmayer-vollmond-ueber-der-kueste.jpg",
+    "width": 1380,
+    "height": 1000
+   },
+   "note": "Signed and dated 1868; oil on canvas, 46.5 × 62.5 cm, relined. Sold at Auktionshaus Stahl, Hamburg (lot 566)."
+  },
+  {
+   "id": "karl-heilmayer/romantic-river-landscape-by-full-moon",
+   "title": "Romantic River Landscape by Full Moon",
+   "originalTitle": "Romantische Flusslandschaft bei Vollmond",
+   "year": "unknown",
+   "sortYear": 1880,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 11,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Romantische_Flusslandschaft_bei_Vollmond.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Karl_Heilmayer_-_Romantische_Flusslandschaft_bei_Vollmond.JPG",
+    "width": 1024,
+    "height": 806
+   },
+   "note": "Sold at Zeller, Lindau. Undated. No copy of 1500 px or more found (1024×806 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "karl-heilmayer/zenoburg-near-merano",
+   "title": "Zenoburg near Merano",
+   "originalTitle": "Zenoburg bei Meran",
+   "year": "c. 1900",
+   "sortYear": 1900,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 12,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heilmayer_Zenoburg_bei_Meran.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Heilmayer_Zenoburg_bei_Meran.jpg",
+    "width": 715,
+    "height": 549
+   },
+   "note": "Oil on panel, 20.5 × 27 cm; the castle above the Passer gorge by moonlight. Sold at Zeller, Lindau. No copy of 1500 px or more found (715×549 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "karl-heilmayer/mountain-lake-in-mist",
+   "title": "Mountain Lake in Mist",
+   "originalTitle": "Bergsee im Nebel",
+   "year": "unknown",
+   "sortYear": 1880,
+   "subject": "mountain",
+   "attribution": "by",
+   "rank": 13,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Bergsee_im_Nebel.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Karl_Heilmayer_-_Bergsee_im_Nebel.jpg",
+    "width": 750,
+    "height": 442
+   },
+   "note": "Auction photo via Invaluable. Undated. No copy of 1500 px or more found (750×442 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "karl-heilmayer/lake-garda-near-torbole",
+   "title": "Lake Garda near Torbole",
+   "originalTitle": "Gardasee bei Torbole",
+   "year": "1900",
+   "sortYear": 1900,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 14,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heilmayer_Gardasee_bei_Torbole_1900.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Heilmayer_Gardasee_bei_Torbole_1900.jpg",
+    "width": 710,
+    "height": 549
+   },
+   "note": "Catalogued as 'Gardasee Partie bei Torbole', dated 1900; oil on panel, 20.5 × 27 cm. Sold at Zeller, Lindau. No copy of 1500 px or more found (710×549 px); fine for Browsing, soft in Gallery."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Nächtliche Seelandschaft (Commons)",
+   "reason": "only a Pinterest copy, with no sale or collection record"
+  },
+  {
+   "title": "Aus dem König-Ludwigs Album (Rijksmuseum)",
+   "reason": "a print, not a painting"
+  },
+  {
+   "title": "Venice at Night (1902), and his record lot of 23 October 2019 (both Dorotheum)",
+   "reason": "Dorotheum's site sits behind a bot check, and no other copy of these photos was found"
+  },
+  {
+   "title": "Venedig bei Vollmond; Gebirgssee mit einsamem Ruderboot (Karl & Faber)",
+   "reason": "Karl & Faber's site refuses the workspace; no other copy of the photos found"
+  },
+  {
+   "title": "Venice – Santa Maria della Salute in the Moonlight (1893, Hampel via Drouot)",
+   "reason": "Hampel's and Drouot's sites refuse the workspace; no other copy of the photo found"
+  },
+  {
+   "title": "Coast in Moonlight; Sunset (1867) (Auktionshaus Stahl)",
+   "reason": "the lot pages no longer show photos"
+  },
+  {
+   "title": "Moonlit Seascape with Lighthouse (1896, Fontaine's); Evening Atmosphere on the Venetian Lagoon (1858, dealer Alte Kunst, Vienna)",
+   "reason": "only small dealer or aggregator photos"
+  }
+ ]
+}

@@ -1,0 +1,2236 @@
+{
+  "artist": {
+    "slug": "j-m-w-turner",
+    "name": "J. M. W. Turner",
+    "sortName": "Turner",
+    "born": 1775,
+    "died": 1851,
+    "birthPlace": "Maiden Lane, Covent Garden, London",
+    "deathPlace": "Cheyne Walk, Chelsea, London",
+    "birthDateNote": "Baptised 14 May 1775; Turner gave 23 April 1775 as his birthday, which most sources use.",
+    "nationality": "English",
+    "movements": [
+      "Romanticism"
+    ],
+    "summary": {
+      "life": "Joseph Mallord William Turner was born in Maiden Lane, Covent Garden, the son of a barber, and baptised on 14 May 1775; he later gave 23 April as his birthday. He entered the Royal Academy Schools at fourteen, showed his first watercolour at the Academy a year later and became a full Academician in 1802, aged 26. Tours of Britain and, from 1802, the Continent, above all Switzerland, Italy and Venice, filled hundreds of sketchbooks. He was the Academy's Professor of Perspective from 1807 and kept exhibiting into old age. He died at his Chelsea house on 19 December 1851, was buried in St Paul's Cathedral and left his studio to the nation as the Turner Bequest.",
+      "style": "Turner began as a topographical watercolourist and became the boldest landscape painter of his age. He measured himself against Claude, Poussin and the Dutch sea painters in grand historical and mythological canvases, yet his real subject was light, weather and atmosphere: storms at sea, sunrises dissolving into mist, Venice shimmering on water, and modern subjects such as steamships and railways. In his later years forms melted into veils of colour, which critics mocked while John Ruskin defended him as the truest painter of nature. He is now seen as a forerunner of Impressionism and abstraction, and Britain's best-known art prize bears his name."
+    },
+    "links": [
+      {
+        "label": "Wikipedia",
+        "url": "https://en.wikipedia.org/wiki/J._M._W._Turner"
+      },
+      {
+        "label": "Tate",
+        "url": "https://www.tate.org.uk/art/artists/joseph-mallord-william-turner-558"
+      },
+      {
+        "label": "National Gallery",
+        "url": "https://www.nationalgallery.org.uk/artists/joseph-mallord-william-turner"
+      },
+      {
+        "label": "Art UK",
+        "url": "https://artuk.org/discover/artists/turner-joseph-mallord-william-17751851"
+      }
+    ],
+    "factsChecked": true,
+    "factsSources": [
+      "Tate (J.M.W. Turner: Sketchbooks, Drawings and Watercolours, biography)",
+      "Art UK",
+      "Wikipedia (en)",
+      "Saint Louis Art Museum"
+    ],
+    "researchedAt": "2026-12-15",
+    "rankingSignals": "Wikidata sitelinks, Wikimedia global image usage, museum highlights, standard Turner surveys"
+  },
+  "works": [
+    {
+      "id": "j-m-w-turner/the-fighting-temeraire",
+      "title": "The Fighting Temeraire",
+      "year": "1839",
+      "sortYear": 1839,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 1,
+      "location": "National Gallery, London",
+      "wikidata": "Q257580",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken.jpg",
+        "width": 6000,
+        "height": 4455
+      }
+    },
+    {
+      "id": "j-m-w-turner/rain-steam-and-speed-the-great-western-railway",
+      "title": "Rain, Steam and Speed – The Great Western Railway",
+      "year": "1844",
+      "sortYear": 1844,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 2,
+      "location": "National Gallery, London",
+      "wikidata": "Q2339059",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:J._M._W._Turner_-_Rain%2C_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/J._M._W._Turner_-_Rain%2C_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg",
+        "width": 14429,
+        "height": 10833
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-slave-ship",
+      "title": "The Slave Ship",
+      "year": "1840",
+      "sortYear": 1840,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 3,
+      "location": "Museum of Fine Arts, Boston",
+      "wikidata": "Q219344",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Slave-ship.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Slave-ship.jpg",
+        "width": 2152,
+        "height": 1616
+      },
+      "note": "Full title: Slave Ship (Slavers Throwing Overboard the Dead and Dying, Typhoon Coming On)."
+    },
+    {
+      "id": "j-m-w-turner/snow-storm-steam-boat-off-a-harbours-mouth",
+      "title": "Snow Storm – Steam-Boat off a Harbour's Mouth",
+      "year": "1842",
+      "sortYear": 1842,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 4,
+      "location": "Tate Britain, London",
+      "wikidata": "Q16038731",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
+        "width": 2510,
+        "height": 1879
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00530",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00530_10.jpg",
+        "width": 1536,
+        "height": 1152
+      }
+    },
+    {
+      "id": "j-m-w-turner/snow-storm-hannibal-and-his-army-crossing-the-alps",
+      "title": "Snow Storm: Hannibal and his Army Crossing the Alps",
+      "year": "1812",
+      "sortYear": 1812,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 5,
+      "location": "Tate Britain, London",
+      "wikidata": "Q3646554",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_081.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Joseph_Mallord_William_Turner_081.jpg",
+        "width": 1536,
+        "height": 942
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00490",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00490_9.jpg",
+        "width": 1200,
+        "height": 736
+      }
+    },
+    {
+      "id": "j-m-w-turner/dido-building-carthage",
+      "title": "Dido Building Carthage",
+      "year": "1815",
+      "sortYear": 1815,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 6,
+      "location": "National Gallery, London",
+      "wikidata": "Q3027255",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Dido.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Turner_-_Dido.jpg",
+        "width": 6288,
+        "height": 4226
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-battle-of-trafalgar",
+      "title": "The Battle of Trafalgar",
+      "year": "1822–24",
+      "sortYear": 1823,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 7,
+      "location": "National Maritime Museum, Greenwich",
+      "wikidata": "Q1772871",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner%2C_The_Battle_of_Trafalgar_%281822%29.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Turner%2C_The_Battle_of_Trafalgar_%281822%29.jpg",
+        "width": 1800,
+        "height": 1269
+      }
+    },
+    {
+      "id": "j-m-w-turner/light-and-colour-goethes-theory-the-morning-after-the-deluge",
+      "title": "Light and Colour (Goethe's Theory) – the Morning after the Deluge",
+      "year": "1843",
+      "sortYear": 1843,
+      "subject": "biblical/apocalyptic",
+      "attribution": "by",
+      "rank": 8,
+      "location": "Tate Britain, London",
+      "wikidata": "Q219271",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Unmatinapresledeluge.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Unmatinapresledeluge.jpg",
+        "width": 4893,
+        "height": 4990
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00532",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00532_10.jpg",
+        "width": 1532,
+        "height": 1536
+      }
+    },
+    {
+      "id": "j-m-w-turner/ulysses-deriding-polyphemus",
+      "title": "Ulysses Deriding Polyphemus",
+      "year": "1829",
+      "sortYear": 1829,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 9,
+      "location": "National Gallery, London",
+      "wikidata": "Q4003071",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_064.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Joseph_Mallord_William_Turner_064.jpg",
+        "width": 1920,
+        "height": 1200
+      }
+    },
+    {
+      "id": "j-m-w-turner/norham-castle-sunrise",
+      "title": "Norham Castle, Sunrise",
+      "year": "c. 1845",
+      "sortYear": 1845,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 10,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28539779",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Norham_Castle%2C_Sunrise_-_WGA23182.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Joseph_Mallord_William_Turner_-_Norham_Castle%2C_Sunrise_-_WGA23182.jpg",
+        "width": 1536,
+        "height": 1133
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N01981",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N01/N01981_10.jpg",
+        "width": 1536,
+        "height": 1145
+      }
+    },
+    {
+      "id": "j-m-w-turner/fishermen-at-sea",
+      "title": "Fishermen at Sea",
+      "year": "1796",
+      "sortYear": 1796,
+      "subject": "nocturne",
+      "attribution": "by",
+      "rank": 11,
+      "location": "Tate Britain, London",
+      "wikidata": "Q3412132",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Fishermen_at_Sea_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Joseph_Mallord_William_Turner_-_Fishermen_at_Sea_-_Google_Art_Project.jpg",
+        "width": 2258,
+        "height": 1678
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/T01585",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/T/T01/T01585_10.jpg",
+        "width": 1536,
+        "height": 1143
+      }
+    },
+    {
+      "id": "j-m-w-turner/calais-pier",
+      "title": "Calais Pier",
+      "year": "1803",
+      "sortYear": 1803,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 12,
+      "location": "National Gallery, London",
+      "wikidata": "Q3794814",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_024.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Joseph_Mallord_William_Turner_024.jpg",
+        "width": 5878,
+        "height": 4226
+      }
+    },
+    {
+      "id": "j-m-w-turner/self-portrait",
+      "title": "Self-Portrait",
+      "year": "c. 1799",
+      "sortYear": 1799,
+      "subject": "portrait",
+      "attribution": "by",
+      "rank": 13,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28540717",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_auto-retrato.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Joseph_Mallord_William_Turner_auto-retrato.jpg",
+        "width": 1182,
+        "height": 1536
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00458",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00458_10.jpg",
+        "width": 1190,
+        "height": 1536
+      },
+      "note": "Subject \"portrait\" is a proposed new subject."
+    },
+    {
+      "id": "j-m-w-turner/peace-burial-at-sea",
+      "title": "Peace – Burial at Sea",
+      "year": "1842",
+      "sortYear": 1842,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 14,
+      "location": "Tate Britain, London",
+      "wikidata": "Q27410621",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00528",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00528_10.jpg",
+        "width": 1530,
+        "height": 1536
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Terner_2.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/96/Terner_2.jpg",
+        "width": 1416,
+        "height": 1436
+      }
+    },
+    {
+      "id": "j-m-w-turner/sunrise-with-sea-monsters",
+      "title": "Sunrise with Sea Monsters",
+      "year": "c. 1845",
+      "sortYear": 1845,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 15,
+      "location": "Tate Britain, London",
+      "wikidata": "Q1652056",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Sunrise_with_Sea_Monsters%2C_c.1845%2C_N01990.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Turner_-_Sunrise_with_Sea_Monsters%2C_c.1845%2C_N01990.jpg",
+        "width": 1536,
+        "height": 1152
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N01990",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N01/N01990_9.jpg",
+        "width": 1200,
+        "height": 890
+      }
+    },
+    {
+      "id": "j-m-w-turner/sun-rising-through-vapour",
+      "title": "Sun Rising through Vapour",
+      "year": "before 1807",
+      "sortYear": 1806,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 16,
+      "location": "National Gallery, London",
+      "wikidata": "Q26689431",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_049.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Joseph_Mallord_William_Turner_049.jpg",
+        "width": 5729,
+        "height": 4226
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-golden-bough",
+      "title": "The Golden Bough",
+      "year": "1834",
+      "sortYear": 1834,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 17,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28537062",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%28Barcelona%29_The_Golden_Bough_-_Joseph_Mallord_William_Turner_-_Tate_Britain.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%28Barcelona%29_The_Golden_Bough_-_Joseph_Mallord_William_Turner_-_Tate_Britain.jpg",
+        "width": 6994,
+        "height": 4393
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00371",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00371_9.jpg",
+        "width": 1200,
+        "height": 760
+      },
+      "note": "Exhibition photo (Barcelona): check for frame and perspective."
+    },
+    {
+      "id": "j-m-w-turner/the-fifth-plague-of-egypt",
+      "title": "The Fifth Plague of Egypt",
+      "year": "1800",
+      "sortYear": 1800,
+      "subject": "biblical/apocalyptic",
+      "attribution": "by",
+      "rank": 18,
+      "location": "Newfields (Indianapolis Museum of Art)",
+      "wikidata": "Q7733769",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Fifth_Plague_of_Egypt_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Joseph_Mallord_William_Turner_-_The_Fifth_Plague_of_Egypt_-_Google_Art_Project.jpg",
+        "width": 4918,
+        "height": 3246
+      }
+    },
+    {
+      "id": "j-m-w-turner/dutch-boats-in-a-gale-the-bridgewater-sea-piece",
+      "title": "Dutch Boats in a Gale ('The Bridgewater Sea Piece')",
+      "year": "1801",
+      "sortYear": 1801,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 19,
+      "location": "Private collection (on loan to the National Gallery, London)",
+      "wikidata": "Q16038417",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_047.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Joseph_Mallord_William_Turner_047.jpg",
+        "width": 3176,
+        "height": 2312
+      }
+    },
+    {
+      "id": "j-m-w-turner/modern-rome-campo-vaccino",
+      "title": "Modern Rome – Campo Vaccino",
+      "year": "1839",
+      "sortYear": 1839,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 20,
+      "location": "J. Paul Getty Museum, Los Angeles",
+      "wikidata": "Q6888851",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:JMW_Turner_-_Modern_Rome_-_Campo_Vacino.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/JMW_Turner_-_Modern_Rome_-_Campo_Vacino.jpg",
+        "width": 3347,
+        "height": 2272
+      }
+    },
+    {
+      "id": "j-m-w-turner/shade-and-darkness-the-evening-of-the-deluge",
+      "title": "Shade and Darkness – the Evening of the Deluge",
+      "year": "1843",
+      "sortYear": 1843,
+      "subject": "biblical/apocalyptic",
+      "attribution": "by",
+      "rank": 21,
+      "location": "Tate Britain, London",
+      "wikidata": "Q15077736",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00531",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00531_10.jpg",
+        "width": 1534,
+        "height": 1536
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_Shade_and_Darkness_-_the_Evening_of_the_Deluge_-_N00531_-_National_Gallery.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Joseph_Mallord_William_Turner_%281775-1851%29_-_Shade_and_Darkness_-_the_Evening_of_the_Deluge_-_N00531_-_National_Gallery.jpg",
+        "width": 1198,
+        "height": 1200
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-burning-of-the-houses-of-lords-and-commons-16-october-1834-philadelphia",
+      "title": "The Burning of the Houses of Lords and Commons, 16 October 1834",
+      "year": "1834–35",
+      "sortYear": 1835,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 22,
+      "location": "Philadelphia Museum of Art",
+      "wikidata": "Q3204090",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner%2C_English_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_October_16%2C_1834_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Joseph_Mallord_William_Turner%2C_English_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_October_16%2C_1834_-_Google_Art_Project.jpg",
+        "width": 5313,
+        "height": 3954
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-burning-of-the-houses-of-lords-and-commons-16-october-1834-cleveland",
+      "title": "The Burning of the Houses of Lords and Commons, 16 October 1834",
+      "year": "1835",
+      "sortYear": 1835,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 23,
+      "location": "Cleveland Museum of Art",
+      "wikidata": "Q60514853",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_16_October_1834_-_1942.647_-_Cleveland_Museum_of_Art.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Joseph_Mallord_William_Turner_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_16_October_1834_-_1942.647_-_Cleveland_Museum_of_Art.jpg",
+        "width": 15155,
+        "height": 11254
+      }
+    },
+    {
+      "id": "j-m-w-turner/venice-from-the-porch-of-madonna-della-salute",
+      "title": "Venice, from the Porch of Madonna della Salute",
+      "year": "c. 1835",
+      "sortYear": 1835,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 24,
+      "location": "Metropolitan Museum of Art, New York",
+      "wikidata": "Q20018653",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner%2C_J._M._W._-_The_Grand_Canal_-_Venice.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Turner%2C_J._M._W._-_The_Grand_Canal_-_Venice.jpg",
+        "width": 5898,
+        "height": 4409
+      }
+    },
+    {
+      "id": "j-m-w-turner/chichester-canal",
+      "title": "Chichester Canal",
+      "year": "c. 1828",
+      "sortYear": 1828,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 25,
+      "location": "Tate Britain, London",
+      "wikidata": "Q15149679",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Chichester_Canal_%281828%29.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Chichester_Canal_%281828%29.jpg",
+        "width": 1536,
+        "height": 742
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00560",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00560_10.jpg",
+        "width": 1536,
+        "height": 740
+      }
+    },
+    {
+      "id": "j-m-w-turner/quillebeuf-at-the-mouth-of-the-seine",
+      "title": "Quillebeuf, at the Mouth of the Seine",
+      "year": "1833",
+      "sortYear": 1833,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 26,
+      "location": "Calouste Gulbenkian Museum, Lisbon",
+      "wikidata": "Q25445077",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Quillebeuf_Mouth_of_the_Seine_by_Joseph_Mallord_William_Turner.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Quillebeuf_Mouth_of_the_Seine_by_Joseph_Mallord_William_Turner.jpg",
+        "width": 3571,
+        "height": 2608
+      }
+    },
+    {
+      "id": "j-m-w-turner/childe-harolds-pilgrimage-italy",
+      "title": "Childe Harold's Pilgrimage – Italy",
+      "year": "1832",
+      "sortYear": 1832,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 27,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28538534",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Childe_harold.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Childe_harold.jpg",
+        "width": 2000,
+        "height": 1155
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00516",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00516_9.jpg",
+        "width": 1200,
+        "height": 679
+      }
+    },
+    {
+      "id": "j-m-w-turner/ancient-rome-agrippina-landing-with-the-ashes-of-germanicus",
+      "title": "Ancient Rome; Agrippina Landing with the Ashes of Germanicus",
+      "year": "1839",
+      "sortYear": 1839,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 28,
+      "location": "Tate Britain, London",
+      "wikidata": "Q2843869",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Ancient_Rome%3B_Agrippina_Landing_with_the_Ashes_of_Germanicus_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Joseph_Mallord_William_Turner_-_Ancient_Rome%3B_Agrippina_Landing_with_the_Ashes_of_Germanicus_-_Google_Art_Project.jpg",
+        "width": 4000,
+        "height": 2986
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00523",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00523_10.jpg",
+        "width": 1536,
+        "height": 1140
+      }
+    },
+    {
+      "id": "j-m-w-turner/rome-from-mount-aventine",
+      "title": "Rome, from Mount Aventine",
+      "year": "1835",
+      "sortYear": 1835,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 29,
+      "location": "Private collection",
+      "wikidata": "Q18605938",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Rome%2C_From_Mount_Aventine.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Rome%2C_From_Mount_Aventine.jpg",
+        "width": 2000,
+        "height": 1471
+      }
+    },
+    {
+      "id": "j-m-w-turner/regulus",
+      "title": "Regulus",
+      "year": "1828, reworked 1837",
+      "sortYear": 1828,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 30,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28538656",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Regulus%2C_1828%2C_reworked_1837%2C_N00519.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Turner_-_Regulus%2C_1828%2C_reworked_1837%2C_N00519.jpg",
+        "width": 1536,
+        "height": 1122
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00519",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00519_10.jpg",
+        "width": 1536,
+        "height": 1122
+      }
+    },
+    {
+      "id": "j-m-w-turner/crossing-the-brook",
+      "title": "Crossing the Brook",
+      "year": "1815",
+      "sortYear": 1815,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 31,
+      "location": "Tate Britain, London",
+      "wikidata": "Q3213272",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:William_Turner_-_Crossing_the_Brook.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/William_Turner_-_Crossing_the_Brook.jpg",
+        "width": 1291,
+        "height": 1536
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00497",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00497_10.jpg",
+        "width": 1313,
+        "height": 1536
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-decline-of-the-carthaginian-empire",
+      "title": "The Decline of the Carthaginian Empire",
+      "year": "1817",
+      "sortYear": 1817,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 32,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28540823",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00499",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00499_9.jpg",
+        "width": 1200,
+        "height": 852
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Decline_of_the_Carthaginian_Empire_..._-_N00499_-_National_Gallery.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Decline_of_the_Carthaginian_Empire_..._-_N00499_-_National_Gallery.jpg",
+        "width": 1114,
+        "height": 780
+      },
+      "note": "No larger copy found (checked Commons and the museum site)."
+    },
+    {
+      "id": "j-m-w-turner/rome-from-the-vatican",
+      "title": "Rome, from the Vatican",
+      "year": "1820",
+      "sortYear": 1820,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 33,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28538485",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_074.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Joseph_Mallord_William_Turner_074.jpg",
+        "width": 3200,
+        "height": 1660
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00503",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00503_9.jpg",
+        "width": 1200,
+        "height": 635
+      },
+      "note": "Full title: Rome, from the Vatican. Raffaelle, Accompanied by La Fornarina, Preparing his Pictures for the Decoration of the Loggia."
+    },
+    {
+      "id": "j-m-w-turner/apollo-and-python",
+      "title": "Apollo and Python",
+      "year": "1811",
+      "sortYear": 1811,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 34,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28540935",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%28Barcelona%29_Apollo_and_Python_-_1811_-_William_Turner_-_Tate_Britain.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/%28Barcelona%29_Apollo_and_Python_-_1811_-_William_Turner_-_Tate_Britain.jpg",
+        "width": 7793,
+        "height": 4763
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00488",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00488_9.jpg",
+        "width": 1200,
+        "height": 733
+      },
+      "note": "Exhibition photo (Barcelona): check for frame and perspective."
+    },
+    {
+      "id": "j-m-w-turner/the-shipwreck",
+      "title": "The Shipwreck",
+      "year": "1805",
+      "sortYear": 1805,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 35,
+      "location": "Tate Britain, London",
+      "wikidata": "Q18687275",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Shipwreck_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Joseph_Mallord_William_Turner_-_The_Shipwreck_-_Google_Art_Project.jpg",
+        "width": 2316,
+        "height": 1632
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00476",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00476_10.jpg",
+        "width": 1536,
+        "height": 1096
+      }
+    },
+    {
+      "id": "j-m-w-turner/dolbadern-castle",
+      "title": "Dolbadern Castle",
+      "year": "1800",
+      "sortYear": 1800,
+      "subject": "mountain",
+      "attribution": "by",
+      "rank": 36,
+      "location": "Royal Academy of Arts, London",
+      "wikidata": "Q119023695",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Dolbadern_Castle%2C_1800%2C_031383.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Turner_-_Dolbadern_Castle%2C_1800%2C_031383.jpg",
+        "width": 1200,
+        "height": 1611
+      },
+      "note": "Turner's Royal Academy diploma work."
+    },
+    {
+      "id": "j-m-w-turner/whalers",
+      "title": "Whalers",
+      "year": "c. 1845",
+      "sortYear": 1845,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 37,
+      "location": "Metropolitan Museum of Art, New York",
+      "wikidata": "Q19904831",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Whalers_MET_DP169567.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Whalers_MET_DP169567.jpg",
+        "width": 3915,
+        "height": 2938
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-harbour-of-dieppe",
+      "title": "The Harbour of Dieppe",
+      "year": "1826",
+      "sortYear": 1826,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 38,
+      "location": "The Frick Collection, New York",
+      "wikidata": "Q18687560",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Harbor_of_Dieppe_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Joseph_Mallord_William_Turner_-_The_Harbor_of_Dieppe_-_Google_Art_Project.jpg",
+        "width": 7499,
+        "height": 5796
+      }
+    },
+    {
+      "id": "j-m-w-turner/cologne-the-arrival-of-a-packet-boat-evening",
+      "title": "Cologne, the Arrival of a Packet-Boat: Evening",
+      "year": "1826",
+      "sortYear": 1826,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 39,
+      "location": "The Frick Collection, New York",
+      "wikidata": "Q19857393",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Cologne%2C_the_Arrival_of_a_Packet_Boat_in_the_Evening_-_c_1826_-_The_Frick_Collection.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Joseph_Mallord_William_Turner_-_Cologne%2C_the_Arrival_of_a_Packet_Boat_in_the_Evening_-_c_1826_-_The_Frick_Collection.jpg",
+        "width": 7684,
+        "height": 5954
+      }
+    },
+    {
+      "id": "j-m-w-turner/mortlake-terrace-early-summer-morning",
+      "title": "Mortlake Terrace: Early Summer Morning",
+      "year": "1826",
+      "sortYear": 1826,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 40,
+      "location": "The Frick Collection, New York",
+      "wikidata": "Q19857395",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_Mortlake_Terrace_Early_Summer_Morning_1826.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Turner_Mortlake_Terrace_Early_Summer_Morning_1826.jpg",
+        "width": 6244,
+        "height": 4703
+      }
+    },
+    {
+      "id": "j-m-w-turner/mortlake-terrace",
+      "title": "Mortlake Terrace",
+      "year": "1827",
+      "sortYear": 1827,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 41,
+      "location": "National Gallery of Art, Washington",
+      "wikidata": "Q20185584",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Mortlake_Terrace_A11264.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Mortlake_Terrace_A11264.jpg",
+        "width": 4000,
+        "height": 3012
+      }
+    },
+    {
+      "id": "j-m-w-turner/keelmen-heaving-in-coals-by-moonlight",
+      "title": "Keelmen Heaving in Coals by Moonlight",
+      "year": "1835",
+      "sortYear": 1835,
+      "subject": "nocturne",
+      "attribution": "by",
+      "rank": 42,
+      "location": "National Gallery of Art, Washington",
+      "wikidata": "Q20185817",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Keelmen_Heaving_in_Coals_by_Moonlight_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Joseph_Mallord_William_Turner_-_Keelmen_Heaving_in_Coals_by_Moonlight_-_Google_Art_Project.jpg",
+        "width": 5107,
+        "height": 3805
+      }
+    },
+    {
+      "id": "j-m-w-turner/venice-the-dogana-and-san-giorgio-maggiore",
+      "title": "Venice: The Dogana and San Giorgio Maggiore",
+      "year": "1834",
+      "sortYear": 1834,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 43,
+      "location": "National Gallery of Art, Washington",
+      "wikidata": "Q20018614",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Venice-The_Dogana_and_San_Giorgio_Maggiore.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Turner_-_Venice-The_Dogana_and_San_Giorgio_Maggiore.jpg",
+        "width": 3000,
+        "height": 2223
+      }
+    },
+    {
+      "id": "j-m-w-turner/approach-to-venice",
+      "title": "Approach to Venice",
+      "year": "1844",
+      "sortYear": 1844,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 44,
+      "location": "National Gallery of Art, Washington",
+      "wikidata": "Q20187111",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Approach_to_Venice_A11470.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Approach_to_Venice_A11470.jpg",
+        "width": 4000,
+        "height": 2651
+      }
+    },
+    {
+      "id": "j-m-w-turner/staffa-fingals-cave",
+      "title": "Staffa, Fingal's Cave",
+      "year": "1832",
+      "sortYear": 1832,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 45,
+      "location": "Yale Center for British Art, New Haven",
+      "wikidata": "Q23758119",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Staffa%2C_Fingal%27s_Cave_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Joseph_Mallord_William_Turner_-_Staffa%2C_Fingal%27s_Cave_-_Google_Art_Project.jpg",
+        "width": 5259,
+        "height": 3889
+      }
+    },
+    {
+      "id": "j-m-w-turner/dort-or-dordrecht-the-dort-packet-boat-from-rotterdam-becalmed",
+      "title": "Dort or Dordrecht: The Dort Packet-Boat from Rotterdam Becalmed",
+      "year": "1818",
+      "sortYear": 1818,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 46,
+      "location": "Yale Center for British Art, New Haven",
+      "wikidata": "Q22329821",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Dort_or_Dordrecht-_The_Dort_Packet-Boat_from_Rotterdam_Becalmed_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Joseph_Mallord_William_Turner_-_Dort_or_Dordrecht-_The_Dort_Packet-Boat_from_Rotterdam_Becalmed_-_Google_Art_Project.jpg",
+        "width": 8377,
+        "height": 5603
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-bay-of-baiae-with-apollo-and-the-sibyl",
+      "title": "The Bay of Baiae, with Apollo and the Sibyl",
+      "year": "1823",
+      "sortYear": 1823,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 47,
+      "location": "Tate Britain, London",
+      "wikidata": "Q18687466",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Bay_of_Baiae%2C_with_Apollo_and_the_Sibyl_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Joseph_Mallord_William_Turner_-_The_Bay_of_Baiae%2C_with_Apollo_and_the_Sibyl_-_Google_Art_Project.jpg",
+        "width": 4653,
+        "height": 2850
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00505",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00505_9.jpg",
+        "width": 1200,
+        "height": 732
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-deluge",
+      "title": "The Deluge",
+      "year": "c. 1805",
+      "sortYear": 1805,
+      "subject": "biblical/apocalyptic",
+      "attribution": "by",
+      "rank": 48,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28540902",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner-deluge.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Turner-deluge.jpg",
+        "width": 1536,
+        "height": 939
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00493",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00493_10.jpg",
+        "width": 1536,
+        "height": 934
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-field-of-waterloo",
+      "title": "The Field of Waterloo",
+      "year": "1818",
+      "sortYear": 1818,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 49,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28538509",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Field_of_Waterloo_-_NG500_-_Tate.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Field_of_Waterloo_-_NG500_-_Tate.jpg",
+        "width": 3375,
+        "height": 2055
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00500",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00500_9.jpg",
+        "width": 1200,
+        "height": 732
+      }
+    },
+    {
+      "id": "j-m-w-turner/vision-of-medea",
+      "title": "Vision of Medea",
+      "year": "1828",
+      "sortYear": 1828,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 50,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28538500",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Vision_of_Medea%2C_1828.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Joseph_Mallord_William_Turner_-_Vision_of_Medea%2C_1828.jpg",
+        "width": 1200,
+        "height": 845
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00513",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00513_9.jpg",
+        "width": 1200,
+        "height": 840
+      },
+      "note": "No larger copy found (checked Commons and the museum site)."
+    },
+    {
+      "id": "j-m-w-turner/the-dogano-san-giorgio-citella-from-the-steps-of-the-europa",
+      "title": "The Dogano, San Giorgio, Citella, from the Steps of the Europa",
+      "year": "1842",
+      "sortYear": 1842,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 51,
+      "location": "Tate Britain, London",
+      "wikidata": "Q18687442",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Dogano%2C_San_Giorgio%2C_Citella%2C_from_the_Steps_of_the_Europa_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Joseph_Mallord_William_Turner_-_The_Dogano%2C_San_Giorgio%2C_Citella%2C_from_the_Steps_of_the_Europa_-_Google_Art_Project.jpg",
+        "width": 2500,
+        "height": 1680
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00372",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00372_9.jpg",
+        "width": 1200,
+        "height": 799
+      }
+    },
+    {
+      "id": "j-m-w-turner/london-from-greenwich-park",
+      "title": "London from Greenwich Park",
+      "year": "1809",
+      "sortYear": 1809,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 52,
+      "location": "Tate Britain, London",
+      "wikidata": "Q18687310",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_London_from_Greenwich_Park_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Joseph_Mallord_William_Turner_-_London_from_Greenwich_Park_-_Google_Art_Project.jpg",
+        "width": 6068,
+        "height": 4556
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00483",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00483_10.jpg",
+        "width": 1536,
+        "height": 1145
+      }
+    },
+    {
+      "id": "j-m-w-turner/morning-amongst-the-coniston-fells-cumberland",
+      "title": "Morning amongst the Coniston Fells, Cumberland",
+      "year": "1798",
+      "sortYear": 1798,
+      "subject": "mountain",
+      "attribution": "by",
+      "rank": 53,
+      "location": "Tate Britain, London",
+      "wikidata": "Q18687261",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%28Barcelona%29_Morning_amongst_the_Coniston_Fells%2C_Cumberland_-_William_Turner_-_Tate_Britain.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/%28Barcelona%29_Morning_amongst_the_Coniston_Fells%2C_Cumberland_-_William_Turner_-_Tate_Britain.jpg",
+        "width": 4086,
+        "height": 5631
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00461",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00461_10.jpg",
+        "width": 1146,
+        "height": 1536
+      },
+      "note": "Exhibition photo (Barcelona): check for frame and perspective."
+    },
+    {
+      "id": "j-m-w-turner/bonneville-savoy",
+      "title": "Bonneville, Savoy",
+      "year": "1803",
+      "sortYear": 1803,
+      "subject": "mountain",
+      "attribution": "by",
+      "rank": 54,
+      "location": "Dallas Museum of Art",
+      "wikidata": "Q18674599",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Bonneville%2C_Savoy_-_1985.97.FA_-_Dallas_Museum_of_Art.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Joseph_Mallord_William_Turner_-_Bonneville%2C_Savoy_-_1985.97.FA_-_Dallas_Museum_of_Art.jpg",
+        "width": 8661,
+        "height": 6464
+      }
+    },
+    {
+      "id": "j-m-w-turner/venice-from-the-giudecca",
+      "title": "Venice from the Giudecca",
+      "year": "1840",
+      "sortYear": 1840,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 55,
+      "location": "Victoria and Albert Museum, London",
+      "wikidata": "Q4009608",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_094.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Joseph_Mallord_William_Turner_094.jpg",
+        "width": 2560,
+        "height": 1648
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-campo-santo-venice",
+      "title": "The Campo Santo, Venice",
+      "year": "1842",
+      "sortYear": 1842,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 56,
+      "location": "Toledo Museum of Art",
+      "wikidata": "Q19945715",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Campo_Santo_-_WGA23179.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Joseph_Mallord_William_Turner_-_Campo_Santo_-_WGA23179.jpg",
+        "width": 1351,
+        "height": 900
+      },
+      "note": "No larger copy found (checked Commons and the museum site)."
+    },
+    {
+      "id": "j-m-w-turner/bridge-of-sighs-ducal-palace-and-custom-house-venice-canaletti-painting",
+      "title": "Bridge of Sighs, Ducal Palace and Custom-House, Venice: Canaletti Painting",
+      "year": "1833",
+      "sortYear": 1833,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 57,
+      "location": "Tate Britain, London",
+      "wikidata": "Q20018652",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:William_Turner%2C_Bridge_of_Sighs%2C_Ducal_Palace_and_Custom-House.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/William_Turner%2C_Bridge_of_Sighs%2C_Ducal_Palace_and_Custom-House.jpg",
+        "width": 3543,
+        "height": 2222
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00370",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00370_10.jpg",
+        "width": 1536,
+        "height": 949
+      }
+    },
+    {
+      "id": "j-m-w-turner/war-the-exile-and-the-rock-limpet",
+      "title": "War. The Exile and the Rock Limpet",
+      "year": "1842",
+      "sortYear": 1842,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 58,
+      "location": "Tate Britain, London",
+      "wikidata": "Q27429785",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00529",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00529_10.jpg",
+        "width": 1536,
+        "height": 1529
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:War%2C_the_Exile_and_the_Rock_Limpet_1842_JMW_Turner.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3c/War%2C_the_Exile_and_the_Rock_Limpet_1842_JMW_Turner.jpg",
+        "width": 954,
+        "height": 950
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-wreck-of-a-transport-ship",
+      "title": "The Wreck of a Transport Ship",
+      "year": "c. 1810",
+      "sortYear": 1810,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 59,
+      "location": "Calouste Gulbenkian Museum, Lisbon",
+      "wikidata": "Q25445073",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Shipwreck_of_the_Minotaur_William_Turner.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Shipwreck_of_the_Minotaur_William_Turner.jpg",
+        "width": 4126,
+        "height": 2946
+      }
+    },
+    {
+      "id": "j-m-w-turner/linlithgow-palace",
+      "title": "Linlithgow Palace",
+      "year": "c. 1807",
+      "sortYear": 1807,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 60,
+      "location": "Walker Art Gallery, Liverpool",
+      "wikidata": "Q28796822",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Linlithgow_Palace_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Joseph_Mallord_William_Turner_-_Linlithgow_Palace_-_Google_Art_Project.jpg",
+        "width": 3171,
+        "height": 2369
+      }
+    },
+    {
+      "id": "j-m-w-turner/juliet-and-her-nurse",
+      "title": "Juliet and her Nurse",
+      "year": "1836",
+      "sortYear": 1836,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 61,
+      "location": "Private collection (Colección Amalia Lacroze de Fortabat, Buenos Aires)",
+      "wikidata": "Q20819142",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:J._M._W._Turner_-_Juliet_and_her_Nurse_%281836%29_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/J._M._W._Turner_-_Juliet_and_her_Nurse_%281836%29_Google_Art_Project.jpg",
+        "width": 5543,
+        "height": 4000
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-battle-of-trafalgar-as-seen-from-the-mizen-starboard-shrouds-of-the-victory",
+      "title": "The Battle of Trafalgar, as Seen from the Mizen Starboard Shrouds of the Victory",
+      "year": "1806–08",
+      "sortYear": 1807,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 62,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28540578",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00480",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00480_10.jpg",
+        "width": 1536,
+        "height": 1102
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Battle_of_Trafalgar%2C_as_Seen_from_the_Mizen_Starboard_Shrouds_of_the_Victory_-_N00480_-_National_Gallery.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Battle_of_Trafalgar%2C_as_Seen_from_the_Mizen_Starboard_Shrouds_of_the_Victory_-_N00480_-_National_Gallery.jpg",
+        "width": 1140,
+        "height": 814
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-departure-of-the-fleet",
+      "title": "The Departure of the Fleet",
+      "year": "1850",
+      "sortYear": 1850,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 63,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28538616",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00554",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00554_9.jpg",
+        "width": 1200,
+        "height": 877
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Departure_of_the_Fleet_-_N00554_-_National_Gallery.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Departure_of_the_Fleet_-_N00554_-_National_Gallery.jpg",
+        "width": 1094,
+        "height": 806
+      },
+      "note": "No larger copy found (checked Commons and the museum site)."
+    },
+    {
+      "id": "j-m-w-turner/the-tenth-plague-of-egypt",
+      "title": "The Tenth Plague of Egypt",
+      "year": "1802",
+      "sortYear": 1802,
+      "subject": "biblical/apocalyptic",
+      "attribution": "by",
+      "rank": 64,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28540587",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00470",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00470_9.jpg",
+        "width": 1200,
+        "height": 733
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775%E2%80%931851%29_-_The_Tenth_Plague_of_Egypt_-_N00470_-_National_Gallery.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Joseph_Mallord_William_Turner_%281775%E2%80%931851%29_-_The_Tenth_Plague_of_Egypt_-_N00470_-_National_Gallery.jpg",
+        "width": 1146,
+        "height": 694
+      },
+      "note": "No larger copy found (checked Commons and the museum site)."
+    },
+    {
+      "id": "j-m-w-turner/dunstanburgh-castle-north-east-coast-of-northumberland",
+      "title": "Dunstanburgh Castle, North-East Coast of Northumberland",
+      "year": "1798",
+      "sortYear": 1798,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 65,
+      "location": "National Gallery of Victoria, Melbourne",
+      "wikidata": "Q20398033",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Dunstanburgh_Castle%2C_north-east_coast_of_Northumberland%2C_sunrise_after_a_squally_night%2C_1798%2C_p.313.3-1.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Turner_-_Dunstanburgh_Castle%2C_north-east_coast_of_Northumberland%2C_sunrise_after_a_squally_night%2C_1798%2C_p.313.3-1.jpg",
+        "width": 1280,
+        "height": 954
+      },
+      "note": "No larger copy found (checked Commons and the museum site)."
+    },
+    {
+      "id": "j-m-w-turner/england-richmond-hill-on-the-prince-regents-birthday",
+      "title": "England: Richmond Hill, on the Prince Regent's Birthday",
+      "year": "1819",
+      "sortYear": 1819,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 66,
+      "location": "Tate Britain, London",
+      "wikidata": "Q18687341",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_England-_Richmond_Hill%2C_on_the_Prince_Regent%27s_Birthday_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Joseph_Mallord_William_Turner_-_England-_Richmond_Hill%2C_on_the_Prince_Regent%27s_Birthday_-_Google_Art_Project.jpg",
+        "width": 2700,
+        "height": 1439
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00502",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00502_10.jpg",
+        "width": 1536,
+        "height": 819
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-evening-star",
+      "title": "The Evening Star",
+      "year": "c. 1830",
+      "sortYear": 1830,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 67,
+      "location": "National Gallery, London",
+      "wikidata": "Q26706280",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Evening_Star_%28c._1830%2C_National_Gallery%2C_London%29.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Joseph_Mallord_William_Turner_-_The_Evening_Star_%28c._1830%2C_National_Gallery%2C_London%29.jpg",
+        "width": 5684,
+        "height": 4226
+      }
+    },
+    {
+      "id": "j-m-w-turner/forum-romanum-for-mr-soanes-museum",
+      "title": "Forum Romanum, for Mr Soane's Museum",
+      "year": "1826",
+      "sortYear": 1826,
+      "subject": "architecture",
+      "attribution": "by",
+      "rank": 68,
+      "location": "Tate Britain, London",
+      "wikidata": "Q18687453",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Forum_Romanum%2C_for_Mr_Soane%27s_Museum_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Joseph_Mallord_William_Turner_-_Forum_Romanum%2C_for_Mr_Soane%27s_Museum_-_Google_Art_Project.jpg",
+        "width": 2500,
+        "height": 1451
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00504",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00504_10.jpg",
+        "width": 1536,
+        "height": 940
+      }
+    },
+    {
+      "id": "j-m-w-turner/dido-and-aeneas",
+      "title": "Dido and Aeneas",
+      "year": "1814",
+      "sortYear": 1814,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 69,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28540632",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00494",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00494_10.jpg",
+        "width": 1536,
+        "height": 948
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_Dido_and_Aeneas_-_N00494_-_National_Gallery.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Joseph_Mallord_William_Turner_%281775-1851%29_-_Dido_and_Aeneas_-_N00494_-_National_Gallery.jpg",
+        "width": 1150,
+        "height": 694
+      }
+    },
+    {
+      "id": "j-m-w-turner/boats-carrying-out-anchors-and-cables-to-dutch-men-of-war-in-1665",
+      "title": "Boats Carrying Out Anchors and Cables to Dutch Men of War, in 1665",
+      "year": "1804",
+      "sortYear": 1804,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 70,
+      "location": "National Gallery of Art, Washington (Corcoran Collection)",
+      "wikidata": "Q46626337",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Boats_Carrying_Out_Anchors_to_the_Dutch_Men_of_War_-_2014.136.52_-_Corcoran_Gallery_of_Art.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Joseph_Mallord_William_Turner_-_Boats_Carrying_Out_Anchors_to_the_Dutch_Men_of_War_-_2014.136.52_-_Corcoran_Gallery_of_Art.jpg",
+        "width": 4096,
+        "height": 3212
+      }
+    },
+    {
+      "id": "j-m-w-turner/east-cowes-castle-the-seat-of-j-nash-esq-the-regatta-starting-for-their-moorings",
+      "title": "East Cowes Castle, the Seat of J. Nash, Esq.; the Regatta Starting for their Moorings",
+      "year": "1828",
+      "sortYear": 1828,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 71,
+      "location": "Victoria and Albert Museum, London",
+      "wikidata": "Q111671363",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:0Turner%2C_Joseph_Mallord_William_-_East_Cowes_Castle.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/0Turner%2C_Joseph_Mallord_William_-_East_Cowes_Castle.jpg",
+        "width": 2200,
+        "height": 1655
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-prince-of-orange-william-iii-embarked-from-holland-and-landed-at-torbay",
+      "title": "The Prince of Orange, William III, Embarked from Holland, and Landed at Torbay",
+      "year": "1832",
+      "sortYear": 1832,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 72,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28537066",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Prince_of_Orange%2C_William_III%2C_Embarked_from_Holland%2C_and_Landed_at_Torbay%2C_November_4th%2C_1688%2C_after_a_Stormy_Passage_-_N00369_-_National_Gallery.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Prince_of_Orange%2C_William_III%2C_Embarked_from_Holland%2C_and_Landed_at_Torbay%2C_November_4th%2C_1688%2C_after_a_Stormy_Passage_-_N00369_-_National_Gallery.jpg",
+        "width": 3543,
+        "height": 2667
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00369",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00369_10.jpg",
+        "width": 1536,
+        "height": 1158
+      }
+    },
+    {
+      "id": "j-m-w-turner/venice-the-bridge-of-sighs",
+      "title": "Venice, the Bridge of Sighs",
+      "year": "1840",
+      "sortYear": 1840,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 73,
+      "location": "Tate Britain, London",
+      "wikidata": "Q18687494",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Venice%2C_the_Bridge_of_Sighs_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Joseph_Mallord_William_Turner_-_Venice%2C_the_Bridge_of_Sighs_-_Google_Art_Project.jpg",
+        "width": 3600,
+        "height": 2408
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00527",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00527_10.jpg",
+        "width": 1536,
+        "height": 1020
+      }
+    },
+    {
+      "id": "j-m-w-turner/frosty-morning",
+      "title": "Frosty Morning",
+      "year": "1813",
+      "sortYear": 1813,
+      "subject": "winter",
+      "attribution": "by",
+      "rank": 74,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28545863",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00492",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00492_10.jpg",
+        "width": 1536,
+        "height": 984
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_Frosty_Morning_-_N00492_-_National_Gallery.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Joseph_Mallord_William_Turner_%281775-1851%29_-_Frosty_Morning_-_N00492_-_National_Gallery.jpg",
+        "width": 1200,
+        "height": 768
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-wreck-buoy",
+      "title": "The Wreck Buoy",
+      "year": "c. 1807, reworked 1849",
+      "sortYear": 1849,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 75,
+      "location": "Sudley House, Liverpool",
+      "wikidata": "Q115494645",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_The_Wreck_Buoy%2C_c.1849%2C_WAG_310.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Turner_-_The_Wreck_Buoy%2C_c.1849%2C_WAG_310.jpg",
+        "width": 1000,
+        "height": 867
+      },
+      "note": "No larger copy found (checked Commons and the museum site)."
+    },
+    {
+      "id": "j-m-w-turner/rockets-and-blue-lights-close-at-hand-to-warn-steam-boats-of-shoal-water",
+      "title": "Rockets and Blue Lights (Close at Hand) to Warn Steam-Boats of Shoal-Water",
+      "year": "1840",
+      "sortYear": 1840,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 76,
+      "location": "Clark Art Institute, Williamstown",
+      "wikidata": "Q96621110",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:J.M.W._Turner%27s_Rockets_and_Blue_Lights_%28Close_at_Hand%29_to_Warn_Steamboats_of_Shoal_Water.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/J.M.W._Turner%27s_Rockets_and_Blue_Lights_%28Close_at_Hand%29_to_Warn_Steamboats_of_Shoal_Water.jpg",
+        "width": 6296,
+        "height": 4699
+      }
+    },
+    {
+      "id": "j-m-w-turner/port-ruysdael",
+      "title": "Port Ruysdael",
+      "year": "1827",
+      "sortYear": 1827,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 77,
+      "location": "Yale Center for British Art, New Haven",
+      "wikidata": "Q22330064",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Port_Rusdael.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Turner_-_Port_Rusdael.jpg",
+        "width": 7089,
+        "height": 5241
+      }
+    },
+    {
+      "id": "j-m-w-turner/saltash-with-the-water-ferry-cornwall",
+      "title": "Saltash with the Water Ferry, Cornwall",
+      "year": "1811",
+      "sortYear": 1811,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 78,
+      "location": "Metropolitan Museum of Art, New York",
+      "wikidata": "Q19904861",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Saltash_with_the_Water_Ferry%2C_Cornwall_MET_DP169566.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Saltash_with_the_Water_Ferry%2C_Cornwall_MET_DP169566.jpg",
+        "width": 3915,
+        "height": 2961
+      }
+    },
+    {
+      "id": "j-m-w-turner/queen-mabs-cave",
+      "title": "Queen Mab's Cave",
+      "year": "1846",
+      "sortYear": 1846,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 79,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28538641",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner%2C_Joseph_Mallord_William_-_Queen_Mab%27s_Cave_-_%C8%9Aa%C8%9Be_N00548_10.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Turner%2C_Joseph_Mallord_William_-_Queen_Mab%27s_Cave_-_%C8%9Aa%C8%9Be_N00548_10.jpg",
+        "width": 1536,
+        "height": 1133
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00548",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00548_10.jpg",
+        "width": 1536,
+        "height": 1133
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-fall-of-an-avalanche-in-the-grisons",
+      "title": "The Fall of an Avalanche in the Grisons",
+      "year": "1810",
+      "sortYear": 1810,
+      "subject": "mountain",
+      "attribution": "by",
+      "rank": 80,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28540780",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:%28Barcelona%29_The_Fall_of_an_Avalanche_in_the_Grisons_-_William_Turner_-_Tate_Britain.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%28Barcelona%29_The_Fall_of_an_Avalanche_in_the_Grisons_-_William_Turner_-_Tate_Britain.jpg",
+        "width": 5421,
+        "height": 4024
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00489",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00489_10.jpg",
+        "width": 1536,
+        "height": 1142
+      },
+      "note": "Exhibition photo (Barcelona): check for frame and perspective."
+    },
+    {
+      "id": "j-m-w-turner/the-fish-market-at-hastings-beach",
+      "title": "The Fish Market at Hastings Beach",
+      "year": "1810",
+      "sortYear": 1810,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 81,
+      "location": "Nelson-Atkins Museum of Art, Kansas City",
+      "wikidata": "Q28796838",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Fish_Market_at_Hastings_Beach_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Joseph_Mallord_William_Turner_-_The_Fish_Market_at_Hastings_Beach_-_Google_Art_Project.jpg",
+        "width": 3989,
+        "height": 2963
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-fountain-of-indolence",
+      "title": "The Fountain of Indolence",
+      "year": "1834",
+      "sortYear": 1834,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 82,
+      "location": "Beaverbrook Art Gallery, Fredericton",
+      "wikidata": "Q17014543",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Fountain_of_Indolence_by_J._M._W._Turner.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Fountain_of_Indolence_by_J._M._W._Turner.jpg",
+        "width": 1200,
+        "height": 760
+      },
+      "note": "No larger copy found (checked Commons and the museum site)."
+    },
+    {
+      "id": "j-m-w-turner/the-sun-of-venice-going-to-sea",
+      "title": "The Sun of Venice Going to Sea",
+      "year": "1843",
+      "sortYear": 1843,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 83,
+      "location": "Tate Britain, London",
+      "wikidata": "Q18687507",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Sun_of_Venice_Going_to_Sea_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Joseph_Mallord_William_Turner_-_The_Sun_of_Venice_Going_to_Sea_-_Google_Art_Project.jpg",
+        "width": 4512,
+        "height": 3018
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00535",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00535_10.jpg",
+        "width": 1536,
+        "height": 1022
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-angel-standing-in-the-sun",
+      "title": "The Angel Standing in the Sun",
+      "year": "1846",
+      "sortYear": 1846,
+      "subject": "biblical/apocalyptic",
+      "attribution": "by",
+      "rank": 84,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28538608",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:William_Turner-_The_Angel%2C_Standing_in_the_Sun.JPG",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/William_Turner-_The_Angel%2C_Standing_in_the_Sun.JPG",
+        "width": 1536,
+        "height": 1536
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00550",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00550_9.jpg",
+        "width": 1190,
+        "height": 1200
+      }
+    },
+    {
+      "id": "j-m-w-turner/caligulas-palace-and-bridge",
+      "title": "Caligula's Palace and Bridge",
+      "year": "1831",
+      "sortYear": 1831,
+      "subject": "history",
+      "attribution": "by",
+      "rank": 85,
+      "location": "Tate Britain, London",
+      "wikidata": "Q18687480",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Caligula%27s_Palace_and_Bridge_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Joseph_Mallord_William_Turner_-_Caligula%27s_Palace_and_Bridge_-_Google_Art_Project.jpg",
+        "width": 6633,
+        "height": 3684
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00512",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00512_10.jpg",
+        "width": 1536,
+        "height": 853
+      }
+    },
+    {
+      "id": "j-m-w-turner/glaucus-and-scylla",
+      "title": "Glaucus and Scylla",
+      "year": "1841",
+      "sortYear": 1841,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 86,
+      "location": "Kimbell Art Museum, Fort Worth",
+      "wikidata": "Q28797937",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Glaucus_and_Scylla_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Joseph_Mallord_William_Turner_-_Glaucus_and_Scylla_-_Google_Art_Project.jpg",
+        "width": 3001,
+        "height": 3044
+      }
+    },
+    {
+      "id": "j-m-w-turner/ostend",
+      "title": "Ostend",
+      "year": "1844",
+      "sortYear": 1844,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 87,
+      "location": "Neue Pinakothek, Munich",
+      "wikidata": "Q30063586",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_Ostende_1844.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Joseph_Mallord_William_Turner_Ostende_1844.jpg",
+        "width": 2876,
+        "height": 2160
+      }
+    },
+    {
+      "id": "j-m-w-turner/wreckers-coast-of-northumberland-with-a-steam-boat-assisting-a-ship-off-shore",
+      "title": "Wreckers – Coast of Northumberland, with a Steam-Boat Assisting a Ship off Shore",
+      "year": "1834",
+      "sortYear": 1834,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 88,
+      "location": "Yale Center for British Art, New Haven",
+      "wikidata": "Q23758031",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Wreckers_--_Coast_of_Northumberland%2C_with_a_Steam-Boat_Assisting_a_Ship_off_Shore_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Joseph_Mallord_William_Turner_-_Wreckers_--_Coast_of_Northumberland%2C_with_a_Steam-Boat_Assisting_a_Ship_off_Shore_-_Google_Art_Project.jpg",
+        "width": 5489,
+        "height": 4060
+      }
+    },
+    {
+      "id": "j-m-w-turner/a-disaster-at-sea",
+      "title": "A Disaster at Sea",
+      "year": "c. 1835",
+      "sortYear": 1835,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 89,
+      "location": "Tate Britain, London",
+      "wikidata": "Q18687252",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_A_Disaster_at_Sea_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Joseph_Mallord_William_Turner_-_A_Disaster_at_Sea_-_Google_Art_Project.jpg",
+        "width": 2755,
+        "height": 2101
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00558",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00558_9.jpg",
+        "width": 1200,
+        "height": 927
+      }
+    },
+    {
+      "id": "j-m-w-turner/rough-sea-with-wreckage",
+      "title": "Rough Sea with Wreckage",
+      "year": "c. 1840–45",
+      "sortYear": 1842,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 90,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28539682",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:William_Turner_-_Rough_Sea_with_Wreckage.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/William_Turner_-_Rough_Sea_with_Wreckage.jpg",
+        "width": 3000,
+        "height": 2208
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N01980",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N01/N01980_10.jpg",
+        "width": 1536,
+        "height": 1146
+      }
+    },
+    {
+      "id": "j-m-w-turner/yacht-approaching-the-coast",
+      "title": "Yacht Approaching the Coast",
+      "year": "c. 1840–45",
+      "sortYear": 1842,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 91,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28532910",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Yacht_Approaching_the_Coast.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Joseph_Mallord_William_Turner_-_Yacht_Approaching_the_Coast.jpg",
+        "width": 2190,
+        "height": 1566
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N04662",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N04/N04662_9.jpg",
+        "width": 1200,
+        "height": 869
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-lake-petworth-sunset-fighting-bucks",
+      "title": "The Lake, Petworth: Sunset, Fighting Bucks",
+      "year": "c. 1829",
+      "sortYear": 1829,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 92,
+      "location": "Tate (on display at Petworth House)",
+      "wikidata": "Q28552943",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/T03883",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/T/T03/T03883_10.jpg",
+        "width": 1536,
+        "height": 667
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Lake%2C_Petworth%2C_Sunset%2C_Fighting_Bucks_-_T03883_-_Tate.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Lake%2C_Petworth%2C_Sunset%2C_Fighting_Bucks_-_T03883_-_Tate.jpg",
+        "width": 1188,
+        "height": 514
+      }
+    },
+    {
+      "id": "j-m-w-turner/petworth-park-tillington-church-in-the-distance",
+      "title": "Petworth Park: Tillington Church in the Distance",
+      "year": "c. 1828",
+      "sortYear": 1828,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 93,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28538672",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00559",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00559_10.jpg",
+        "width": 1536,
+        "height": 681
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_Petworth_Park%2C_Tillington_Church_in_the_Distance_-_N00559_-_National_Gallery.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Joseph_Mallord_William_Turner_%281775-1851%29_-_Petworth_Park%2C_Tillington_Church_in_the_Distance_-_N00559_-_National_Gallery.jpg",
+        "width": 1198,
+        "height": 514
+      }
+    },
+    {
+      "id": "j-m-w-turner/lake-avernus-aeneas-and-the-cumaean-sibyl",
+      "title": "Lake Avernus: Aeneas and the Cumaean Sibyl",
+      "year": "1814–15",
+      "sortYear": 1814,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 94,
+      "location": "Yale Center for British Art, New Haven",
+      "wikidata": "Q23758112",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Lake_Avernus-_Aeneas_and_the_Cumaean_Sybil_-_Google_Art_Project.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Joseph_Mallord_William_Turner_-_Lake_Avernus-_Aeneas_and_the_Cumaean_Sybil_-_Google_Art_Project.jpg",
+        "width": 6139,
+        "height": 4501
+      }
+    },
+    {
+      "id": "j-m-w-turner/landscape-with-a-river-and-a-bay-in-the-distance",
+      "title": "Landscape with a River and a Bay in the Distance",
+      "year": "c. 1835–40",
+      "sortYear": 1837,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 95,
+      "location": "Musée du Louvre, Paris",
+      "wikidata": "Q15280947",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7oise_Foliot_-_Turner_-_Paysage_avec_une_rivi%C3%A8re_et_une_baie_dans_le_lointain.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Fran%C3%A7oise_Foliot_-_Turner_-_Paysage_avec_une_rivi%C3%A8re_et_une_baie_dans_le_lointain.jpg",
+        "width": 4938,
+        "height": 3674
+      },
+      "note": "Photo by Françoise Foliot: check for frame."
+    },
+    {
+      "id": "j-m-w-turner/high-street-oxford",
+      "title": "High Street, Oxford",
+      "year": "1810",
+      "sortYear": 1810,
+      "subject": "city view",
+      "attribution": "by",
+      "rank": 96,
+      "location": "Ashmolean Museum, Oxford",
+      "wikidata": "Q21061735",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:High_Street%2C_Oxford_%28painting%29%2C_by_Turner_%281810%29_crop.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/High_Street%2C_Oxford_%28painting%29%2C_by_Turner_%281810%29_crop.jpg",
+        "width": 3030,
+        "height": 2049
+      }
+    },
+    {
+      "id": "j-m-w-turner/raby-castle-the-seat-of-the-earl-of-darlington",
+      "title": "Raby Castle, the Seat of the Earl of Darlington",
+      "year": "1817",
+      "sortYear": 1817,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 97,
+      "location": "Walters Art Museum, Baltimore",
+      "wikidata": "Q18748972",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Raby_Castle%2C_the_Seat_of_the_Earl_of_Darlington_-_Walters_3741.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Joseph_Mallord_William_Turner_-_Raby_Castle%2C_the_Seat_of_the_Earl_of_Darlington_-_Walters_3741.jpg",
+        "width": 1800,
+        "height": 1200
+      }
+    },
+    {
+      "id": "j-m-w-turner/the-goddess-of-discord-choosing-the-apple-of-contention-in-the-garden-of-the-hesperides",
+      "title": "The Goddess of Discord Choosing the Apple of Contention in the Garden of the Hesperides",
+      "year": "1806",
+      "sortYear": 1806,
+      "subject": "literary/mythological",
+      "attribution": "by",
+      "rank": 98,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28540836",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner%2C_Joseph_Mallord_William_-_The_Goddess_of_Discord_Choosing_the_Apple_of_Contention_in_the_Garden_of_the_Hesperides_-_c._1806.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Turner%2C_Joseph_Mallord_William_-_The_Goddess_of_Discord_Choosing_the_Apple_of_Contention_in_the_Garden_of_the_Hesperides_-_c._1806.jpg",
+        "width": 1304,
+        "height": 924
+      },
+      "altImage": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00477",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00477_9.jpg",
+        "width": 1200,
+        "height": 840
+      },
+      "note": "No larger copy found (checked Commons and the museum site)."
+    },
+    {
+      "id": "j-m-w-turner/the-fall-of-the-rhine-at-schaffhausen",
+      "title": "The Fall of the Rhine at Schaffhausen",
+      "year": "1806",
+      "sortYear": 1806,
+      "subject": "landscape",
+      "attribution": "by",
+      "rank": 99,
+      "location": "Museum of Fine Arts, Boston",
+      "wikidata": "Q20540892",
+      "image": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Fall_of_the_Rhine_at_Schaffhausen_-_13.2723_-_Museum_of_Fine_Arts.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Joseph_Mallord_William_Turner_-_Fall_of_the_Rhine_at_Schaffhausen_-_13.2723_-_Museum_of_Fine_Arts.jpg",
+        "width": 1600,
+        "height": 999
+      }
+    },
+    {
+      "id": "j-m-w-turner/whalers-boiling-blubber-entangled-in-flaw-ice-endeavouring-to-extricate-themselves",
+      "title": "Whalers (Boiling Blubber) Entangled in Flaw Ice, Endeavouring to Extricate Themselves",
+      "year": "1846",
+      "sortYear": 1846,
+      "subject": "marine",
+      "attribution": "by",
+      "rank": 100,
+      "location": "Tate Britain, London",
+      "wikidata": "Q28538599",
+      "image": {
+        "site": "Tate",
+        "pageUrl": "https://www.tate.org.uk/art/artworks/N00547",
+        "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00547_10.jpg",
+        "width": 1536,
+        "height": 1147
+      },
+      "altImage": {
+        "site": "Wikimedia Commons",
+        "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_Whalers_%28Boiling_Blubber%29_Entangled_in_Flaw_Ice%2C_Endeavouring_to_Extricate_Themselves_-_N00547_-_National_Gallery.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/51/Joseph_Mallord_William_Turner_%281775-1851%29_-_Whalers_%28Boiling_Blubber%29_Entangled_in_Flaw_Ice%2C_Endeavouring_to_Extricate_Themselves_-_N00547_-_National_Gallery.jpg",
+        "width": 1162,
+        "height": 860
+      }
+    }
+  ],
+  "excluded": [
+    {
+      "title": "Dolbadarn Castle (study for the diploma picture, National Library of Wales)",
+      "reason": "study; the Royal Academy's finished picture is listed"
+    },
+    {
+      "title": "Watercolours that Wikidata tags as paintings (e.g. Lake Lucerne: the Bay of Uri, Sunset from the Top of the Rigi, Lucerne: Moonlight, Transept of Ewenny Priory)",
+      "reason": "watercolours"
+    },
+    {
+      "title": "Steamer and Lightship; a study for 'The Fighting Temeraire', The Lake, Petworth, Sunset; Sample Study",
+      "reason": "studies"
+    },
+    {
+      "title": "Duplicate Wikidata entries (second records for Dido Building Carthage, the 1806 Trafalgar, Buttermere Lake)",
+      "reason": "duplicates"
+    },
+    {
+      "title": "The Fighting Temeraire (Walker Art Gallery, 1884 copy)",
+      "reason": "later copy"
+    },
+    {
+      "title": "Interior at Petworth, Heidelberg, Undine Giving the Ring to Massaniello, The Bright Stone of Honour (Ehrenbreitstein), Death on a Pale Horse",
+      "reason": "well-regarded but outside the top 100 on the ranking signals"
+    }
+  ]
+}

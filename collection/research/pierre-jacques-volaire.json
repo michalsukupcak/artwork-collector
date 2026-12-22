@@ -1,0 +1,760 @@
+{
+ "artist": {
+  "slug": "pierre-jacques-volaire",
+  "name": "Pierre-Jacques Volaire",
+  "sortName": "Volaire",
+  "born": 1729,
+  "died": 1799,
+  "nationality": "French",
+  "movements": [
+   "Romanticism"
+  ],
+  "summary": {
+   "life": "Pierre-Jacques Volaire, known as the Chevalier Volaire, was born in Toulon on 30 April 1729 into a family of painters; his father was the town's official artist. In 1754 Joseph Vernet came to the region to paint the ports of France for Louis XV, and Volaire spent about eight years travelling with him as his assistant. He then left for Rome, where he joined the Academy of Saint Luke and painted seascapes. By 1769 he had settled in Naples, close to a Vesuvius that was unusually active. He climbed it often, sometimes guiding visitors, and sold his pictures of it to travellers on the Grand Tour. He married there, had five children, and died in Naples in 1799.",
+   "style": "Volaire learned shipwrecks, harbours and moonlit coasts from Vernet, then found a subject of his own in the erupting volcano. His typical night scene sets two lights against each other: orange fire and lava on one side, a cold moon over the bay on the other, with small dark figures pointing, fleeing or simply watching. He painted Vesuvius at least thirty times, most often from the Atrio del Cavallo, close to the lava, or from the Maddalena bridge at the edge of Naples, and repeated successful views in different sizes for new buyers. The drama of these pictures points ahead to Romantic landscape painting, and Joseph Wright of Derby is among the artists thought to have drawn on them."
+  },
+  "links": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Pierre-Jacques_Volaire"
+   },
+   {
+    "label": "Web Gallery of Art",
+    "url": "https://www.wga.hu/bio/v/volaire/biograph.html"
+   },
+   {
+    "label": "North Carolina Museum of Art",
+    "url": "https://learn.ncartmuseum.org/artists/pierre-jacques-volaire"
+   },
+   {
+    "label": "Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Pierre-Jacques_Volaire"
+   }
+  ],
+  "factsChecked": true,
+  "birthPlace": "Toulon",
+  "deathPlace": "Naples",
+  "nameVariants": [
+   "Le chevalier Volaire",
+   "Jacques-Antoine Volaire"
+  ],
+  "factNotes": [
+   "Death: 1799 per Beck Saiello's catalogue (19 September 1799, cited by Wikipedia), the Met and the Art Institute of Chicago; NCMA says before 1802, older sources c. 1790-1802.",
+   "Arrival in Rome is given as 1762 or 1764, settling in Naples as 1767 or 1769."
+  ],
+  "leftOut": [
+   "Roman Palace Burning (1767) and The Eruption of Vesuvius, VMFA Richmond; View of Naples in Moonlight and Shipwreck Scene (1770), Huntington: museum sites refuse scripts, no Commons copy found.",
+   "The monumental Eruption of Vesuvius (c. 1774, Maisons-Laffitte): no fetchable picture found. The Waterfall (1768, Toulon): not found.",
+   "Nationalmuseum Stockholm: Coast with a Lighthouse in Moonlight, Fishermen at the Shore, The Shipwreck (1756) have only black-and-white photos; Men near a Fire in the Mountains is too dark to read.",
+   "A Moonlit River Landscape with Figures Fleeing a Burning City: rejected in Beck Saiello's catalogue (PR. 48).",
+   "Eruption of the Mount Vesuvius at Night (WikiArt): attribution not confirmed."
+  ],
+  "workNotes": [
+   "Fire in a Port near Naples, Harbour Scene with Boats and Figures and View of a Mediterranean Shore with Fishermen rest on WikiArt titles only.",
+   "The two Hermitage seascapes are pastels according to the Web Gallery of Art.",
+   "sortYear of works with year 'unknown' is an estimate."
+  ]
+ },
+ "works": [
+  {
+   "id": "pierre-jacques-volaire/the-eruption-of-vesuvius-chicago",
+   "title": "The Eruption of Vesuvius",
+   "year": "1771",
+   "sortYear": 1771,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 1,
+   "location": "Art Institute of Chicago",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Volaire_-_The_Eruption_of_Vesuvius_-_1978.426_-_Art_Institute_of_Chicago.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Pierre-Jacques_Volaire_-_The_Eruption_of_Vesuvius_-_1978.426_-_Art_Institute_of_Chicago.jpg",
+    "width": 3000,
+    "height": 1381
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/the-eruption-of-mt-vesuvius-raleigh",
+   "title": "The Eruption of Mt. Vesuvius",
+   "year": "1777",
+   "sortYear": 1777,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 2,
+   "location": "North Carolina Museum of Art, Raleigh",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:LeChevalierVolaire-MontVesuve.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/LeChevalierVolaire-MontVesuve.jpg",
+    "width": 4791,
+    "height": 2841
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/eruption-of-vesuvius-from-the-ponte-della-maddalena",
+   "title": "Eruption of Vesuvius from the Ponte della Maddalena",
+   "originalTitle": "Eruzione del Vesuvio dal ponte della Maddalena",
+   "year": "c. 1782",
+   "sortYear": 1782,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 3,
+   "location": "Museo di Capodimonte, Naples",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Volaire_-_Vesuvius_eruption.png",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Pierre-Jacques_Volaire_-_Vesuvius_eruption.png",
+    "width": 1200,
+    "height": 704
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/an-eruption-of-vesuvius-by-moonlight",
+   "title": "An Eruption of Vesuvius by Moonlight",
+   "year": "1774",
+   "sortYear": 1774,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 4,
+   "location": "Compton Verney, Warwickshire",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Volaire_(1729-1792%5E)_-_An_Eruption_of_Vesuvius_by_Moonlight_-_CVCSC_,_0259.S_-_Compton_Verney_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Pierre-Jacques_Volaire_%281729-1792%5E%29_-_An_Eruption_of_Vesuvius_by_Moonlight_-_CVCSC_%2C_0259.S_-_Compton_Verney_Art_Gallery.jpg",
+    "width": 1000,
+    "height": 494
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/the-eruption-of-vesuvius-louvre",
+   "title": "The Eruption of Vesuvius",
+   "originalTitle": "Éruption du Vésuve",
+   "year": "1767",
+   "sortYear": 1767,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 5,
+   "location": "Musée du Louvre, Paris",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-jacques_volaire,_eurzione_del_vesuvio,_1767.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Pierre-jacques_volaire%2C_eurzione_del_vesuvio%2C_1767.JPG",
+    "width": 2156,
+    "height": 2920
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/eruption-of-vesuvius-and-view-of-portici",
+   "title": "Eruption of Vesuvius and View of Portici",
+   "originalTitle": "Éruption du Vésuve et vue de Portici",
+   "year": "c. 1771",
+   "sortYear": 1771,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 6,
+   "location": "Musée d'arts de Nantes",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%C3%89ruption_du_V%C3%A9suve_et_vue_de_Portici.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6e/%C3%89ruption_du_V%C3%A9suve_et_vue_de_Portici.jpg",
+    "width": 1000,
+    "height": 564
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/the-eruption-of-vesuvius-14-may-1771",
+   "title": "The Eruption of Vesuvius on 14 May 1771",
+   "originalTitle": "Der Ausbruch des Vesuvs am 14. Mai 1771",
+   "year": "c. 1771",
+   "sortYear": 1771,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 7,
+   "location": "Staatliche Kunsthalle Karlsruhe",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Vesuv_Volaire.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/79/Vesuv_Volaire.jpg",
+    "width": 2032,
+    "height": 1212
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/the-eruption-of-vesuvius-a-view-of-naples-beyond",
+   "title": "The Eruption of Vesuvius, A View of Naples Beyond",
+   "year": "c. 1776",
+   "sortYear": 1776,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 8,
+   "location": "The Metropolitan Museum of Art, New York (promised gift)",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Eruption_of_Vesuvius_by_Pierre-Jacques_Volaire,_c._1776,_oil_on_canvas.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/50/The_Eruption_of_Vesuvius_by_Pierre-Jacques_Volaire%2C_c._1776%2C_oil_on_canvas.jpg",
+    "width": 2130,
+    "height": 1455
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/vesuvius-erupting-at-night",
+   "title": "Vesuvius Erupting at Night",
+   "year": "1770s",
+   "sortYear": 1775,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 9,
+   "location": "Compton Verney, Warwickshire",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Volaire_(1729-1792%5E)_-_Vesuvius_Erupting_at_Night_-_CVCSC_,_0343.S_-_Compton_Verney_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/43/Pierre-Jacques_Volaire_%281729-1792%5E%29_-_Vesuvius_Erupting_at_Night_-_CVCSC_%2C_0343.S_-_Compton_Verney_Art_Gallery.jpg",
+    "width": 713,
+    "height": 1200
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/eruption-of-mount-vesuvius-with-the-ponte-della-maddalena",
+   "title": "Eruption of Mount Vesuvius with the Ponte della Maddalena in the Distance",
+   "year": "c. 1770",
+   "sortYear": 1770,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 10,
+   "location": "Paul G. Allen Family Collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Antoine_Volaire_-_Eruption_of_Mount_Vesuvius_with_the_ponte_della_Maddalena_in_the_Distance.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Pierre-Jacques_Antoine_Volaire_-_Eruption_of_Mount_Vesuvius_with_the_ponte_della_Maddalena_in_the_Distance.jpg",
+    "width": 1100,
+    "height": 772
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/eruption-of-vesuvius-le-havre",
+   "title": "Eruption of Vesuvius",
+   "originalTitle": "Éruption du Vésuve",
+   "year": "1771",
+   "sortYear": 1771,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 11,
+   "location": "MuMa, Le Havre",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre_Jacques_Volaire_(1723-1799)_-_L'%C3%A9ruption_du_V%C3%A9suve.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Pierre_Jacques_Volaire_%281723-1799%29_-_L%27%C3%A9ruption_du_V%C3%A9suve.jpg",
+    "width": 5511,
+    "height": 2876
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/eruption-of-vesuvius-toulon",
+   "title": "Eruption of Vesuvius",
+   "originalTitle": "Éruption du Vésuve",
+   "year": "1785",
+   "sortYear": 1785,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 12,
+   "location": "Musée d'art de Toulon",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Eruption_du_V%C3%A9suve_1785,_Pierre-Jacques_Volaire.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Eruption_du_V%C3%A9suve_1785%2C_Pierre-Jacques_Volaire.jpg",
+    "width": 2081,
+    "height": 3218
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/eruption-of-mount-vesuvius-in-1779",
+   "title": "Eruption of Mount Vesuvius in 1779",
+   "originalTitle": "L'éruption du Vésuve en 1779",
+   "year": "1779",
+   "sortYear": 1779,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 13,
+   "location": "Maison des Lumières Denis Diderot, Langres",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:L'%C3%A9ruption_du_V%C3%A9suve_en_1779_-_Pierre_Jacques_Volaire_-_MLDD_2022.15.1.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/L%27%C3%A9ruption_du_V%C3%A9suve_en_1779_-_Pierre_Jacques_Volaire_-_MLDD_2022.15.1.jpg",
+    "width": 956,
+    "height": 1371
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/the-eruption-of-mount-vesuvius-15-june-1794",
+   "title": "The Eruption of Mount Vesuvius, 15 June 1794",
+   "year": "c. 1794",
+   "sortYear": 1794,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 14,
+   "location": "Private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_eruption_of_Mount_Vesuvius,_15_June_1794).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/The_eruption_of_Mount_Vesuvius%2C_15_June_1794%29.jpg",
+    "width": 2048,
+    "height": 1470
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/view-of-the-solfatara",
+   "title": "View of the Solfatara",
+   "originalTitle": "Veduta della Solfatara",
+   "year": "1774",
+   "sortYear": 1774,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 15,
+   "location": "Museo di Capodimonte, Naples",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Museo_nazionale_di_Capodimonte._(6100).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Museo_nazionale_di_Capodimonte._%286100%29.jpg",
+    "width": 4891,
+    "height": 2393
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/eruption-of-vesuvius-brest",
+   "title": "Eruption of Vesuvius",
+   "originalTitle": "L'éruption du Vésuve",
+   "year": "c. 1771",
+   "sortYear": 1771,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 16,
+   "location": "Musée des Beaux-Arts de Brest",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:L'%C3%A9ruption_du_V%C3%A9suve_(Pierre-Jacques_Volaire).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/L%27%C3%A9ruption_du_V%C3%A9suve_%28Pierre-Jacques_Volaire%29.jpg",
+    "width": 848,
+    "height": 1374
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/eruption-of-vesuvius-warsaw",
+   "title": "Eruption of Vesuvius",
+   "year": "1771",
+   "sortYear": 1771,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 17,
+   "location": "National Museum in Warsaw",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Volaire_-_Eruption_of_Vesuvius_-_M.Ob.2762_MNW_-_National_Museum_in_Warsaw.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Pierre-Jacques_Volaire_-_Eruption_of_Vesuvius_-_M.Ob.2762_MNW_-_National_Museum_in_Warsaw.jpg",
+    "width": 4000,
+    "height": 2873
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/mediterranean-harbor-scene",
+   "title": "Mediterranean Harbor Scene",
+   "year": "c. 1763",
+   "sortYear": 1763,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 18,
+   "location": "J. Paul Getty Museum, Los Angeles",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Volaire_-_Mediterranean_Harbor_Scene_-_78.PA.209_-_J._Paul_Getty_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Pierre-Jacques_Volaire_-_Mediterranean_Harbor_Scene_-_78.PA.209_-_J._Paul_Getty_Museum.jpg",
+    "width": 4414,
+    "height": 3197
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/seascape-with-fishermen-on-a-rocky-shore",
+   "title": "Seascape with Fishermen on a Rocky Shore",
+   "year": "1774",
+   "sortYear": 1774,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 19,
+   "location": "State Hermitage Museum, Saint Petersburg",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Volaire_-_Seascape_with_Fisherman_on_a_Rocky_Shore_-_WGA25291.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Pierre-Jacques_Volaire_-_Seascape_with_Fisherman_on_a_Rocky_Shore_-_WGA25291.jpg",
+    "width": 1255,
+    "height": 1054
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/shipwreck-hermitage",
+   "title": "Shipwreck",
+   "year": "c. 1774",
+   "sortYear": 1774,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 20,
+   "location": "State Hermitage Museum, Saint Petersburg",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Volaire_-_Ship-Wreck_-_WGA25292.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/00/Pierre-Jacques_Volaire_-_Ship-Wreck_-_WGA25292.jpg",
+    "width": 1255,
+    "height": 1020
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/view-of-gaiola",
+   "title": "View of Gaiola",
+   "year": "c. 1770–90",
+   "sortYear": 1780,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 21,
+   "location": "J. Paul Getty Museum, Los Angeles",
+   "image": {
+    "site": "WikiArt",
+    "pageUrl": "https://www.wikiart.org/en/pierre-jacques-volaire/view-of-gaiola",
+    "imageUrl": "https://uploads3.wikiart.org/00387/images/pierre-jacques-volaire/4bb7bd62-79d9-4660-8d67-41b3c7d3972a-1024.jpg",
+    "width": 1024,
+    "height": 683
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/view-of-the-eruption-of-mount-vesuvius",
+   "title": "View of the Eruption of Mount Vesuvius",
+   "year": "1770s",
+   "sortYear": 1775,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 22,
+   "location": "Private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Volaire_-_View_of_the_Eruption_of_Mount_Vesuvius_-_WGA25290.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/52/Pierre-Jacques_Volaire_-_View_of_the_Eruption_of_Mount_Vesuvius_-_WGA25290.jpg",
+    "width": 900,
+    "height": 648
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/sea-battle-grappling-with-a-ship",
+   "title": "Sea Battle: Grappling with a Ship",
+   "originalTitle": "Абордажный бой",
+   "year": "1765",
+   "sortYear": 1765,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 23,
+   "location": "State Hermitage Museum, Saint Petersburg",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sea_Sattle_-_Grappling_with_a_Ship.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Sea_Sattle_-_Grappling_with_a_Ship.jpg",
+    "width": 1920,
+    "height": 1394
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/fire-in-rome",
+   "title": "Fire in Rome",
+   "originalTitle": "Пожар в Риме",
+   "year": "c. 1769",
+   "sortYear": 1769,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 24,
+   "location": "Pushkin State Museum of Fine Arts, Moscow",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%9F%D1%8C%D0%B5%D1%80_%D0%96%D0%B0%D0%BA_%D0%92%D0%BE%D0%BB%D0%B5%D1%80._%D0%9F%D0%BE%D0%B6%D0%B0%D1%80_%D0%B2_%D0%A0%D0%B8%D0%BC%D0%B5.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/%D0%9F%D1%8C%D0%B5%D1%80_%D0%96%D0%B0%D0%BA_%D0%92%D0%BE%D0%BB%D0%B5%D1%80._%D0%9F%D0%BE%D0%B6%D0%B0%D1%80_%D0%B2_%D0%A0%D0%B8%D0%BC%D0%B5.jpg",
+    "width": 517,
+    "height": 368
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/the-eruption-of-vesuvius-liverpool",
+   "title": "The Eruption of Vesuvius",
+   "year": "unknown",
+   "sortYear": 1775,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 25,
+   "location": "Walker Art Gallery, Liverpool",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Volaire_(1729-1792%5E)_-_The_Eruption_of_Vesuvius_-_WAG_6130_-_Walker_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Pierre-Jacques_Volaire_%281729-1792%5E%29_-_The_Eruption_of_Vesuvius_-_WAG_6130_-_Walker_Art_Gallery.jpg",
+    "width": 1000,
+    "height": 731
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/mount-vesuvius-erupting-seen-from-the-atrio-del-cavallo",
+   "title": "Mount Vesuvius Erupting by Night, Seen from the Atrio del Cavallo",
+   "year": "unknown",
+   "sortYear": 1775,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 26,
+   "location": "Private collection",
+   "image": {
+    "site": "WikiArt",
+    "pageUrl": "https://www.wikiart.org/en/pierre-jacques-volaire/mount-vesuvius-erupting-by-night-seen-from-the-atrio-del-cavallo-with-spectators-in-the-foreground-a",
+    "imageUrl": "https://uploads4.wikiart.org/00387/images/pierre-jacques-volaire/h0027-l41079072.jpg",
+    "width": 750,
+    "height": 470
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/castaways-on-the-sea",
+   "title": "Castaways on the Sea",
+   "year": "c. 1763–68",
+   "sortYear": 1766,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 27,
+   "location": "National Museum in Warsaw",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pierre-Jacques_Volaire_-_Castaways_on_the_sea_-_M.Ob.1334_MNW_-_National_Museum_in_Warsaw.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Pierre-Jacques_Volaire_-_Castaways_on_the_sea_-_M.Ob.1334_MNW_-_National_Museum_in_Warsaw.jpg",
+    "width": 4000,
+    "height": 2959
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/the-eruption-of-mount-vesuvius-from-the-atrio-del-cavallo",
+   "title": "The Eruption of Mount Vesuvius from the Atrio del Cavallo",
+   "year": "c. 1780",
+   "sortYear": 1780,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 28,
+   "location": "Galerie Heim",
+   "image": {
+    "site": "Galerie Heim",
+    "pageUrl": "https://galerieheim.com/en/stock/the-eruption-of-mount-vesuvius-from-he-atrio-del-cavallo/",
+    "imageUrl": "https://galerieheim.com/medias/volaire-eruption-of-mount-vesuvius.jpg",
+    "width": 2500,
+    "height": 1151
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/shipwreck-stockholm",
+   "title": "Shipwreck",
+   "originalTitle": "Skeppsbrott",
+   "year": "unknown",
+   "sortYear": 1765,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 29,
+   "location": "Nationalmuseum, Stockholm",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Shipwreck_(Pierre_Jacques_Volaire)_-_Nationalmuseum_-_17896.tif",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Shipwreck_%28Pierre_Jacques_Volaire%29_-_Nationalmuseum_-_17896.tif",
+    "width": 5307,
+    "height": 3723
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/the-eruption-of-vesuvius-of-1771",
+   "title": "The Eruption of Vesuvius of 1771",
+   "originalTitle": "L'éruption du Vésuve de 1771",
+   "year": "after 1771",
+   "sortYear": 1772,
+   "subject": "volcano",
+   "attribution": "by",
+   "rank": 30,
+   "location": "Private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:L'Eruption_du_V%C3%A9suve_de_1771_-_Pierre-Jacques_VOLAIRE.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/L%27Eruption_du_V%C3%A9suve_de_1771_-_Pierre-Jacques_VOLAIRE.jpg",
+    "width": 4215,
+    "height": 2025
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/shores-of-the-mediterranean-white-flag",
+   "title": "View of the Shores of the Mediterranean (White Flag)",
+   "originalTitle": "Vue des bords de la Méditerranée (drapeau blanc)",
+   "year": "unknown",
+   "sortYear": 1765,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 31,
+   "location": "Musée des Beaux-Arts d'Agen",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:(Agen)_Vue_des_bords_de_la_M%C3%A9diterran%C3%A9e_(drapeau_blanc)-_Pierre-Jacques_Volaire_-_Mus%C3%A9e_des_Beaux-Arts_d'Agen.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/%28Agen%29_Vue_des_bords_de_la_M%C3%A9diterran%C3%A9e_%28drapeau_blanc%29-_Pierre-Jacques_Volaire_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg",
+    "width": 5688,
+    "height": 4669
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/shores-of-the-mediterranean-blue-flag",
+   "title": "View of the Shores of the Mediterranean (Blue Flag)",
+   "originalTitle": "Vue des bords de la Méditerranée (drapeau bleu)",
+   "year": "unknown",
+   "sortYear": 1765,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 32,
+   "location": "Musée des Beaux-Arts d'Agen",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:(Agen)_Vue_des_bords_de_la_M%C3%A9diterran%C3%A9e_(drapeau_bleu)-_Pierre-Jacques_Volaire_-_Mus%C3%A9e_des_Beaux-Arts_d'Agen.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/%28Agen%29_Vue_des_bords_de_la_M%C3%A9diterran%C3%A9e_%28drapeau_bleu%29-_Pierre-Jacques_Volaire_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg",
+    "width": 5266,
+    "height": 4625
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/company-embarking-on-a-launch",
+   "title": "Company Embarking on a Launch",
+   "originalTitle": "Sällskap som stiger ombord på en slup",
+   "year": "unknown",
+   "sortYear": 1765,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 33,
+   "location": "Nationalmuseum, Stockholm",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Company_Embarking_on_a_Launch_(Pierre_Jacques_Volaire)_-_Nationalmuseum_-_17897FXD.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4c/Company_Embarking_on_a_Launch_%28Pierre_Jacques_Volaire%29_-_Nationalmuseum_-_17897FXD.jpg",
+    "width": 3543,
+    "height": 2493
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/fire-in-a-port-near-naples",
+   "title": "Fire in a Port near Naples",
+   "originalTitle": "Incendie dans un port aux environs de Naples",
+   "year": "unknown",
+   "sortYear": 1770,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 34,
+   "location": "Private collection",
+   "image": {
+    "site": "WikiArt",
+    "pageUrl": "https://www.wikiart.org/en/pierre-jacques-volaire/incendie-dans-un-port-aux-environs-de-naples",
+    "imageUrl": "https://uploads3.wikiart.org/00387/images/pierre-jacques-volaire/h1118-l64322503.jpg",
+    "width": 640,
+    "height": 456
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/the-hermit",
+   "title": "The Hermit",
+   "originalTitle": "L'Ermite",
+   "year": "1760–70",
+   "sortYear": 1765,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 35,
+   "location": "Musée des Beaux-Arts d'Agen",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:(Agen)_L'Ermite_-_Pierre-Jacques_Volaire_1760-70_-_Mus%C3%A9e_des_Beaux-Arts_d'Agen.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/%28Agen%29_L%27Ermite_-_Pierre-Jacques_Volaire_1760-70_-_Mus%C3%A9e_des_Beaux-Arts_d%27Agen.jpg",
+    "width": 4660,
+    "height": 5582
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/coastal-landscape-near-naples",
+   "title": "Coastal Landscape near Naples",
+   "year": "c. 1765–70",
+   "sortYear": 1768,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 36,
+   "location": "Private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Coastal_landscape_near_Naples.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/20/Coastal_landscape_near_Naples.jpg",
+    "width": 2000,
+    "height": 1436
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/harbour-scene-with-boats-and-figures",
+   "title": "Harbour Scene with Boats and Figures",
+   "year": "unknown",
+   "sortYear": 1770,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 37,
+   "location": "Private collection",
+   "image": {
+    "site": "WikiArt",
+    "pageUrl": "https://www.wikiart.org/en/pierre-jacques-volaire/harbour-scene-with-boats-and-figures",
+    "imageUrl": "https://uploads3.wikiart.org/00387/images/pierre-jacques-volaire/h0267-l19243200.jpg",
+    "width": 600,
+    "height": 486
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/bathing-men",
+   "title": "Bathing Men",
+   "originalTitle": "Badande män",
+   "year": "unknown",
+   "sortYear": 1765,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 38,
+   "location": "Nationalmuseum, Stockholm",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Bathing_Men_(Pierre_Jacques_Volaire)_-_Nationalmuseum_-_17898.tif",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Bathing_Men_%28Pierre_Jacques_Volaire%29_-_Nationalmuseum_-_17898.tif",
+    "width": 2446,
+    "height": 2894
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/view-of-a-mediterranean-shore-with-fishermen",
+   "title": "View of a Mediterranean Shore with Fishermen",
+   "originalTitle": "Vue d'un rivage méditerranéen animé de pêcheurs",
+   "year": "unknown",
+   "sortYear": 1770,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 39,
+   "location": "Private collection",
+   "image": {
+    "site": "WikiArt",
+    "pageUrl": "https://www.wikiart.org/en/pierre-jacques-volaire/view-of-a-mediterranean-shore-with-fishermen",
+    "imageUrl": "https://uploads4.wikiart.org/00387/images/pierre-jacques-volaire/h0046-l17353403.jpg",
+    "width": 750,
+    "height": 750
+   }
+  },
+  {
+   "id": "pierre-jacques-volaire/seacoast-with-ships",
+   "title": "Seacoast with Ships",
+   "year": "c. 1750–99",
+   "sortYear": 1775,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 40,
+   "location": "Spencer Museum of Art, Lawrence, Kansas",
+   "image": {
+    "site": "Spencer Museum of Art",
+    "pageUrl": "https://spencerart.ku.edu/art/collections-online/object/12417",
+    "imageUrl": "https://sma-search-api.ku.edu/271eaba00a5896ad7d382f6b3cfa5eeedb2599d8ed4071cc8fc9bad7b36fd308/1974.0139.jpg",
+    "width": 1800,
+    "height": 1237
+   }
+  }
+ ]
+}

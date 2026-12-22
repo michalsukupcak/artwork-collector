@@ -1,0 +1,534 @@
+{
+ "artist": {
+  "slug": "james-francis-danby",
+  "name": "James Francis Danby",
+  "sortName": "Danby",
+  "born": 1816,
+  "died": 1875,
+  "birthPlace": "Bristol",
+  "deathPlace": "Hampstead, London",
+  "birthDateNote": "Died 22 October 1875 (Dictionary of National Biography). Exact birth date not found.",
+  "nationality": "English",
+  "movements": [
+   "Romanticism"
+  ],
+  "summary": {
+   "life": "James Francis Danby was born in Bristol in 1816, the eldest son of the Irish Romantic painter Francis Danby, who taught him to paint. His childhood was unsettled: when his parents' marriage broke up around 1830, his father took the children abroad to escape creditors, first to Bruges, then to Geneva, where they lived in poverty, and later to Paris. James was back in England by 1839 and married Sophia Carter in 1841; they had eight children. From the 1840s he showed regularly at the Royal Academy, the British Institution and the Society of British Artists, of which he became a member. He died of apoplexy at his home in Hampstead in October 1875 and was buried in Highgate Cemetery.",
+   "style": "Danby kept to the calmer side of his father's art rather than its apocalyptic visions. Sunrise and sunset were his speciality: the Thames at Westminster and Greenwich burning red, beaches and harbours on the south coast, Scottish lochs and Welsh castles, and ships at anchor or wrecked on a rocky shore under skies of orange and gold. He also painted a few naval actions. Contemporaries valued him for these light effects, though the Dictionary of National Biography judged that he had his father's handling without his poetry. Little known today, he is represented in a small group of British and Irish public collections, and his canvases appear regularly at auction."
+  },
+  "links": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/James_Francis_Danby"
+   },
+   {
+    "label": "Art UK",
+    "url": "https://artuk.org/discover/artists/danby-james-francis-18161875"
+   },
+   {
+    "label": "Government Art Collection",
+    "url": "https://artcollection.dcms.gov.uk/person/danby-james-francis"
+   }
+  ],
+  "sources": [
+   "Government Art Collection biography (DCMS)",
+   "Dictionary of National Biography, vol. 14 (1888), 'Danby, James Francis'",
+   "Wikipedia (from Bryan's Dictionary of Painters and Engravers, 1886)",
+   "Art UK artist record; Wikidata Q6134153"
+  ],
+  "factNotes": [
+   "First Royal Academy exhibit: 1842 (Government Art Collection, Arran Arts Heritage Trail), 1847 (Dictionary of National Biography) or 1849 (Adam's catalogue). The summary says 'from the 1840s'.",
+   "Nationality: English (born in Bristol). Irish reference books such as Strickland's Dictionary of Irish Artists include him because of his Irish father.",
+   "Movement: no source names one formally; 'Romanticism' follows his training under his father and the closeness of his style to his father's later work."
+  ]
+ },
+ "works": [
+  {
+   "id": "james-francis-danby/the-houses-of-parliament-from-the-river",
+   "title": "The Houses of Parliament from the River",
+   "year": "1864",
+   "sortYear": 1864,
+   "subject": "city view",
+   "attribution": "by",
+   "rank": 1,
+   "location": "Victoria and Albert Museum, London",
+   "image": {
+    "site": "Victoria and Albert Museum",
+    "pageUrl": "https://collections.vam.ac.uk/item/O16549/",
+    "imageUrl": "https://framemark.vam.ac.uk/collections/2024NX3089/full/full/0/default.jpg",
+    "width": 2500,
+    "height": 1475
+   },
+   "altImage": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_The_Houses_of_Parliament_from_the_River_-_1013-1886_-_Victoria_and_Albert_Museum.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/James_Francis_Danby_%281816-1875%29_-_The_Houses_of_Parliament_from_the_River_-_1013-1886_-_Victoria_and_Albert_Museum.jpg",
+    "width": 800,
+    "height": 473
+   }
+  },
+  {
+   "id": "james-francis-danby/view-of-westminster-bridge-and-the-houses-of-parliament-with-a-hay-barge",
+   "title": "View of Westminster Bridge and the Houses of Parliament with a Hay Barge",
+   "year": "1859",
+   "sortYear": 1859,
+   "subject": "city view",
+   "attribution": "by",
+   "rank": 2,
+   "location": "Parliamentary Art Collection, London",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_View_of_Westminster_Bridge_and_the_Houses_of_Parliament_with_a_Hay_Barge_-_WOA_5478_-_Parliamentary_Art_Collection.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b0/James_Francis_Danby_%281816-1875%29_-_View_of_Westminster_Bridge_and_the_Houses_of_Parliament_with_a_Hay_Barge_-_WOA_5478_-_Parliamentary_Art_Collection.jpg",
+    "width": 1200,
+    "height": 785
+   },
+   "note": "No copy of 1500 px or more found (1200×785 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/shipwreck-at-sunset",
+   "title": "Shipwreck at Sunset",
+   "year": "1856",
+   "sortYear": 1856,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 3,
+   "location": "Stirling Smith Art Gallery and Museum",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_Shipwreck_at_Sunset_-_8072.000_-_Stirling_Smith_Museum_and_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/James_Francis_Danby_%281816-1875%29_-_Shipwreck_at_Sunset_-_8072.000_-_Stirling_Smith_Museum_and_Art_Gallery.jpg",
+    "width": 1200,
+    "height": 733
+   },
+   "note": "No copy of 1500 px or more found (1200×733 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/port-of-london-greenwich-palace",
+   "title": "Port of London: Greenwich Palace",
+   "year": "1871",
+   "sortYear": 1871,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 4,
+   "location": "Government Art Collection, London",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_Port_of_London,_Greenwich_Palace_-_18284_-_Government_Art_Collection.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/James_Francis_Danby_%281816-1875%29_-_Port_of_London%2C_Greenwich_Palace_-_18284_-_Government_Art_Collection.jpg",
+    "width": 1200,
+    "height": 789
+   },
+   "note": "No copy of 1500 px or more found (1200×789 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/the-last-gleam-of-sunset",
+   "title": "The Last Gleam of Sunset",
+   "year": "unknown",
+   "sortYear": 1860,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 5,
+   "location": "National Gallery of Ireland, Dublin",
+   "image": {
+    "site": "National Gallery of Ireland",
+    "pageUrl": "https://onlinecollection.nationalgallery.ie/objects/6591",
+    "imageUrl": "https://onlinecollection.nationalgallery.ie/internal/media/dispatcher/23542/full",
+    "width": 1339,
+    "height": 1000
+   },
+   "altImage": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Last_Gleam_of_Sunset_.PNG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/The_Last_Gleam_of_Sunset_.PNG",
+    "width": 687,
+    "height": 512
+   },
+   "note": "Undated. No copy of 1500 px or more found (1339×1000 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/castle-of-chillon-lake-geneva",
+   "title": "Castle of Chillon, Lake Geneva",
+   "year": "1857",
+   "sortYear": 1857,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 6,
+   "location": "National Library of Wales, Aberystwyth",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Castle_of_Chillon,_Lake_Geneva.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Castle_of_Chillon%2C_Lake_Geneva.jpg",
+    "width": 1200,
+    "height": 739
+   },
+   "note": "No copy of 1500 px or more found (1200×739 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/caernarvon-castle-at-sunset",
+   "title": "Caernarvon Castle at Sunset",
+   "year": "1855",
+   "sortYear": 1855,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 7,
+   "location": "National Trust",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_Caernarvon_Castle_at_Sunset_-_1230414_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/James_Francis_Danby_%281816-1875%29_-_Caernarvon_Castle_at_Sunset_-_1230414_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 796
+   },
+   "note": "No copy of 1500 px or more found (1200×796 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/the-thames-at-sunset",
+   "title": "The Thames at Sunset",
+   "year": "1869",
+   "sortYear": 1869,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 8,
+   "location": "St John's College, Oxford",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_The_Thames_at_Sunset_-_CD03_-_St_John%27s_College.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/James_Francis_Danby_%281816-1875%29_-_The_Thames_at_Sunset_-_CD03_-_St_John%27s_College.jpg",
+    "width": 1200,
+    "height": 768
+   },
+   "note": "No copy of 1500 px or more found (1200×768 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/sunset-at-greenwich",
+   "title": "Sunset at Greenwich",
+   "year": "1867",
+   "sortYear": 1867,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 9,
+   "location": "private collection",
+   "image": {
+    "site": "Sotheby's",
+    "pageUrl": "https://www.sothebys.com/en/auctions/ecatalogue/2007/british-continental-pictures-including-sporting-and-marine-paintings-w07703/lot.195.html",
+    "imageUrl": "https://sothebys-brightspot-migration.s3.amazonaws.com/61/14/8e/7ebfd3f7c218d580f99d85236fbfc585b196fbc8acb646ab098678cf50/w07703-195-lr-1.jpg",
+    "width": 2000,
+    "height": 2000
+   },
+   "note": "Sotheby's photo sits on a white square: padding trimmed for the thumbnail (painting about 1995×1259 px). Sold in 2007 for £7,200, about five times its upper estimate."
+  },
+  {
+   "id": "james-francis-danby/sunset-behind-elizabeth-castle-jersey",
+   "title": "Sunset behind Elizabeth Castle, Jersey",
+   "year": "1867",
+   "sortYear": 1867,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 10,
+   "location": "private collection",
+   "image": {
+    "site": "Toovey's",
+    "pageUrl": "https://www.tooveys.com/lots/621636/james-francis-danby-british-1816-1875-sunset-behind-elizabeth-castle",
+    "imageUrl": "https://www.tooveys.com/lots/621636/0013-1.jpg",
+    "width": 1200,
+    "height": 674
+   },
+   "note": "Toovey's, June 2026; earlier misidentified as Carrickfergus Castle (1867), a title Bryan's Dictionary lists among his best works. Use the unframed photo (0013-1). No copy of 1500 px or more found (1200×674 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/boatmen-along-the-aegean-coast-at-sunset",
+   "title": "Boatmen along the Aegean Coast at Sunset",
+   "year": "1868",
+   "sortYear": 1868,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 11,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_-_Boatmen_along_the_Aegean_coast_at_sunset_oil_on_canvas_signed_and_dated_%2768.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/James_Francis_Danby_-_Boatmen_along_the_Aegean_coast_at_sunset_oil_on_canvas_signed_and_dated_%2768.jpg",
+    "width": 1000,
+    "height": 584
+   },
+   "altImage": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_-_Boatmen_Along_the_Aegean_Coast_at_Sunset_Signed_and_dated_(18)%2768_Oil_on_canvas,_46_x_75cm.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/James_Francis_Danby_-_Boatmen_Along_the_Aegean_Coast_at_Sunset_Signed_and_dated_%2818%29%2768_Oil_on_canvas%2C_46_x_75cm.jpg",
+    "width": 3000,
+    "height": 2095
+   },
+   "note": "Thumbnail from the unframed Gorringe's photo (2022). The 3000 px Adam's photo (2024) shows the painting in its gilt frame: crop it for Gallery."
+  },
+  {
+   "id": "james-francis-danby/a-boat-and-breakwater-by-the-seashore-at-sunset",
+   "title": "A Boat and Breakwater by the Seashore at Sunset",
+   "year": "1871",
+   "sortYear": 1871,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 12,
+   "location": "National Gallery of Ireland, Dublin",
+   "image": {
+    "site": "National Gallery of Ireland",
+    "pageUrl": "https://onlinecollection.nationalgallery.ie/objects/8148",
+    "imageUrl": "https://onlinecollection.nationalgallery.ie/internal/media/dispatcher/34858/full",
+    "width": 1634,
+    "height": 1000
+   },
+   "altImage": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Boat_and_Breakwater_by_the_Seashore_at_Sunset_.PNG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/A_Boat_and_Breakwater_by_the_Seashore_at_Sunset_.PNG",
+    "width": 687,
+    "height": 424
+   },
+   "note": "The museum photo shows a small white label near the top right; check it at download."
+  },
+  {
+   "id": "james-francis-danby/ship-on-fire",
+   "title": "Ship on Fire",
+   "year": "1873",
+   "sortYear": 1873,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 13,
+   "location": "Tameside Museums and Galleries (Astley Cheetham Art Collection)",
+   "image": {
+    "site": "Art UK",
+    "pageUrl": "https://artuk.org/discover/artworks/ship-on-fire-89313",
+    "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/GMI/TMG/GMI_TMG_ASTAC1935_1-001.jpg",
+    "width": 1000,
+    "height": 598
+   },
+   "note": "No copy of 1500 px or more found (1000×598 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/loch-fyne-with-inveraray-castle",
+   "title": "Loch Fyne with Inverary Castle from the South West",
+   "year": "1852",
+   "sortYear": 1852,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 14,
+   "location": "Sunderland Museum and Winter Gardens",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_Loch_Fyne_with_Inverary_Castle_from_the_South_West_-_TWCMS_,_B1270_-_Sunderland_Museum_and_Winter_Gardens.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f0/James_Francis_Danby_%281816-1875%29_-_Loch_Fyne_with_Inverary_Castle_from_the_South_West_-_TWCMS_%2C_B1270_-_Sunderland_Museum_and_Winter_Gardens.jpg",
+    "width": 800,
+    "height": 496
+   },
+   "note": "No copy of 1500 px or more found (800×496 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/east-cliff-hastings",
+   "title": "East Cliff, Hastings",
+   "year": "1845",
+   "sortYear": 1845,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 15,
+   "location": "National Trust, Fenton House, London",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_Hastings_-_1449153_-_National_Trust.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/James_Francis_Danby_%281816-1875%29_-_Hastings_-_1449153_-_National_Trust.jpg",
+    "width": 1200,
+    "height": 703
+   },
+   "note": "Art UK titles it simply 'Hastings'. No copy of 1500 px or more found (1200×703 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/sunset-after-the-storm",
+   "title": "Sunset after the Storm",
+   "year": "1869",
+   "sortYear": 1869,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 16,
+   "location": "private collection",
+   "image": {
+    "site": "de Veres",
+    "pageUrl": "https://deveres.ie/art/sunset-after-the-storm/181060/",
+    "imageUrl": "https://deveres.ie/images/auction/1917/63.jpg",
+    "width": 1000,
+    "height": 586
+   },
+   "note": "No copy of 1500 px or more found (1000×586 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/southend-beach",
+   "title": "Southend Beach",
+   "year": "1865",
+   "sortYear": 1865,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 17,
+   "location": "Beecroft Art Gallery, Southend-on-Sea",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_Southend_Beach_-_SOUAG.S46_-_Beecroft_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/James_Francis_Danby_%281816-1875%29_-_Southend_Beach_-_SOUAG.S46_-_Beecroft_Art_Gallery.jpg",
+    "width": 800,
+    "height": 515
+   },
+   "note": "No copy of 1500 px or more found (800×515 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/action-between-bonne-citoyenne-and-la-furieuse",
+   "title": "Action between HM Sloop 'Bonne Citoyenne' and the French Frigate 'La Furieuse'",
+   "year": "unknown",
+   "sortYear": 1855,
+   "subject": "history",
+   "attribution": "by",
+   "rank": 18,
+   "location": "Portsmouth Museums",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_Action_between_HM_Sloop_%27Bonne_Citoyenne%27,_and_the_French_Frigate_%27La_Furieuse%27_-_1986-155_-_Portsmouth_Museums_and_Visitor_Services.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/James_Francis_Danby_%281816-1875%29_-_Action_between_HM_Sloop_%27Bonne_Citoyenne%27%2C_and_the_French_Frigate_%27La_Furieuse%27_-_1986-155_-_Portsmouth_Museums_and_Visitor_Services.jpg",
+    "width": 1200,
+    "height": 762
+   },
+   "note": "Undated pair with the next work; the battle was fought in 1809. No copy of 1500 px or more found (1200×762 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/bonne-citoyenne-taking-la-furieuse-in-tow",
+   "title": "HM Sloop 'Bonne Citoyenne' Taking the French Frigate 'La Furieuse' in Tow",
+   "year": "unknown",
+   "sortYear": 1855,
+   "subject": "history",
+   "attribution": "by",
+   "rank": 19,
+   "location": "Portsmouth Museums",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_HM_Sloop_%27Bonne_Citoyenne%27_Taking_the_French_Frigate_%27La_Furieuse%27_in_Tow_-_1986-156_-_Portsmouth_Museums_and_Visitor_Services.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/James_Francis_Danby_%281816-1875%29_-_HM_Sloop_%27Bonne_Citoyenne%27_Taking_the_French_Frigate_%27La_Furieuse%27_in_Tow_-_1986-156_-_Portsmouth_Museums_and_Visitor_Services.jpg",
+    "width": 1200,
+    "height": 676
+   },
+   "note": "Undated pair with the previous work. No copy of 1500 px or more found (1200×676 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/landscape-1862",
+   "title": "Landscape",
+   "year": "1862",
+   "sortYear": 1862,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 20,
+   "location": "Bristol Museum & Art Gallery",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:James_Francis_Danby_(1816-1875)_-_Landscape_-_K794_-_Bristol_City_Museum_%5E_Art_Gallery.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/James_Francis_Danby_%281816-1875%29_-_Landscape_-_K794_-_Bristol_City_Museum_%5E_Art_Gallery.jpg",
+    "width": 1200,
+    "height": 694
+   },
+   "note": "No copy of 1500 px or more found (1200×694 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/isle-of-arran",
+   "title": "Isle of Arran",
+   "year": "unknown",
+   "sortYear": 1860,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 21,
+   "location": "Tameside Museums and Galleries (Astley Cheetham Art Collection)",
+   "image": {
+    "site": "Art UK",
+    "pageUrl": "https://artuk.org/discover/artworks/isle-of-arran-89314",
+    "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/GMI/TMG/GMI_TMG_ASTAC1932_19-001.jpg",
+    "width": 1000,
+    "height": 701
+   },
+   "note": "Undated; small panel (16 × 24 cm). No copy of 1500 px or more found (1000×701 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/lake-scene",
+   "title": "Lake Scene",
+   "year": "unknown",
+   "sortYear": 1860,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 22,
+   "location": "Tameside Museums and Galleries (Astley Cheetham Art Collection)",
+   "image": {
+    "site": "Art UK",
+    "pageUrl": "https://artuk.org/discover/artworks/lake-scene-89315",
+    "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/GMI/TMG/GMI_TMG_ASTAC1932_24-001.jpg",
+    "width": 1000,
+    "height": 609
+   },
+   "note": "Undated. No copy of 1500 px or more found (1000×609 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "james-francis-danby/dinas-braun-neath",
+   "title": "Dinas Braun, Neath",
+   "year": "c. 1840",
+   "sortYear": 1840,
+   "subject": "landscape",
+   "attribution": "attributed",
+   "rank": 23,
+   "location": "Hopton Hall Gallery, Derbyshire",
+   "image": {
+    "site": "Art UK",
+    "pageUrl": "https://artuk.org/discover/artworks/dinas-braun-neath-1182893",
+    "imageUrl": "https://d3d00swyhr67nd.cloudfront.net/w1200h1200/collection/DBY/HOP/DBY_HOP_HH_00410-001.jpg",
+    "width": 1200,
+    "height": 979
+   },
+   "note": "Catalogued as 'attributed to' James Francis Danby. No copy of 1500 px or more found (1200×979 px); fine for Browsing, soft in Gallery."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "The Residence of Francis Danby at Exmouth (Royal Albert Memorial Museum, Exeter)",
+   "reason": "pencil drawing, not a painting"
+  },
+  {
+   "title": "Fisherman's Home (Art UK)",
+   "reason": "by John Barrett, only 'possibly after' Danby"
+  },
+  {
+   "title": "Investigating the Derelict at Dusk (1871), Fishing Boats off a Coastal Landscape (1849), Waiting for the Catch, Sunset, Sunset over the Thames at Westminster (1867), Sunset at Sea after a Storm (all Christie's)",
+   "reason": "Christie's image server refuses the workspace and the browser needs the owner's go-ahead for christies.com; can be added later"
+  },
+  {
+   "title": "A Three-master and other Shipping lying at Anchor, Sunset (1869, Christie's)",
+   "reason": "no image published"
+  },
+  {
+   "title": "View of Westminster Bridge and the Houses of Parliament with a hay barge (Christie's 1999)",
+   "reason": "probably the painting now in the Parliamentary Art Collection"
+  },
+  {
+   "title": "Sunset on the Medway, near Rochester (1874, Hindman)",
+   "reason": "no image found"
+  },
+  {
+   "title": "Loch Lomond; Dover, from the Canterbury Road (1849); Dumbarton Rock (1854); Morning on the Thames (1860); Wreck on Exmouth Bar (1861); North Shields: Sunrise (1869)",
+   "reason": "Royal Academy exhibits named by Bryan's Dictionary; present whereabouts and images unknown"
+  },
+  {
+   "title": "'Inverlochy Castle' (Commons, from an auction listing with Francis Danby's dates)",
+   "reason": "attribution confused with his father"
+  },
+  {
+   "title": "A village scene on paper (Commons)",
+   "reason": "watercolour"
+  },
+  {
+   "title": "'Blick auf Themse' (Commons, German auction)",
+   "reason": "untitled listing, photo includes the frame; attribution unverified"
+  },
+  {
+   "title": "WikiArt and print-shop pages for 'James Francis Danby'",
+   "reason": "they mix in Francis Danby's works (e.g. 'The Golden Age', 1827), so they were not used"
+  }
+ ]
+}

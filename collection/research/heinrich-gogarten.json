@@ -1,0 +1,1249 @@
+{
+ "artist": {
+  "slug": "heinrich-gogarten",
+  "name": "Heinrich Gogarten",
+  "sortName": "Gogarten",
+  "born": 1850,
+  "died": 1911,
+  "birthPlace": "Linz am Rhein",
+  "deathPlace": "Munich",
+  "birthDateNote": "Born 23 August 1850 as Emil Heinrich Gogarten; died 16 November 1911. Also signed Henri or Henry Gogarten.",
+  "nationality": "German",
+  "movements": [
+   "Düsseldorf School",
+   "Munich School"
+  ],
+  "summary": {
+   "life": "Emil Heinrich Gogarten was born in Linz am Rhein in 1850 and grew up in Düsseldorf, where he began classes at the Kunstakademie at fifteen while still at school. From 1867 he studied landscape under Oswald Achenbach. He spent the mid-1870s in Paris, where he came to know the open-air painting of the Barbizon circle, and then settled in Hamburg, where he married, taught a few private pupils and sold well. In 1889 the family moved to Munich, and he showed regularly at the Glaspalast. In the 1890s he joined the painters around Dachau and later lived nearby at Karlsfeld. Sales dwindled in his last years, and he died in Munich in 1911.",
+   "style": "Gogarten was above all a painter of winter. His typical picture is a quiet stretch of snow at dusk: a frozen stream or lane, bare birches, a distant church tower and a low sun turning the sky orange, with a wood gatherer or a pair of walkers as small figures. He also painted the moors around Dachau, the Bavarian Alps near Garmisch and, late in life, the coasts of southern Italy. His brushwork is loose and fairly thick, closer to late Impressionist mood painting than to his teacher's polish. Most of his pictures are small, made for middle-class homes. Popular in his lifetime, he was soon largely forgotten, and his work now surfaces mainly at auction."
+  },
+  "links": [
+   {
+    "label": "Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Heinrich_Gogarten"
+   },
+   {
+    "label": "Amperland: Borowski, “Heinrich Gogarten (1850–1911)” (2021, PDF)",
+    "url": "https://www.zeitschrift-amperland.de/wp-content/uploads/2025/08/2021-57_057_Borowski_Heinrich_Gogarten_1850-1911.pdf"
+   },
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Heinrich_Gogarten"
+   }
+  ],
+  "sources": [
+   "German Wikipedia, Heinrich Gogarten (citing Thieme-Becker vol. 14; Thiemann-Stoedtner, Dachauer Maler; Düsseldorf Academy student lists)",
+   "Peter Borowski, Heinrich Gogarten (1850–1911): Ein (fast) vergessener Landschaftsmaler in München, Dachau und Karlsfeld, Amperland 57 (2021)",
+   "Commons/Wikidata Q1597363; VeryImportantLot artist page; Auktionshaus Stahl artist page"
+  ],
+  "factNotes": [
+   "Paris: 1874–77 in Wikipedia and Thieme-Becker; Borowski says he stayed until 1879 but was back in Hamburg from 1877. The summary says 'the mid-1870s'.",
+   "Dachau: Wikipedia has him joining the colony in 1891; Borowski has him settling in Dachau in 1898. Karlsfeld: 1902 (Wikipedia) or soon after his wife's death in July 1901 (Borowski).",
+   "Movements: no source names one formally beyond his Düsseldorf training under Achenbach. 'Munich School' reflects his 22 years exhibiting in Munich; the seeded 'Realism' was replaced."
+  ]
+ },
+ "works": [
+  {
+   "id": "heinrich-gogarten/winter-landscape-at-sunset",
+   "title": "Winter Landscape at Sunset",
+   "originalTitle": "Winterlandschaft im Abendrot",
+   "year": "1896",
+   "sortYear": 1896,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 1,
+   "location": "private collection",
+   "soldAt": "Neumeister Kunstauktionen, München, 5 July 2017, lot 658",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterlandschaft_im_Abendrot_(1896).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/Heinrich_Gogarten_-_Winterlandschaft_im_Abendrot_%281896%29.jpg",
+    "width": 3660,
+    "height": 2686
+   }
+  },
+  {
+   "id": "heinrich-gogarten/winter-evening-near-mitterndorf-dachau",
+   "title": "Winter Evening near Mitterndorf, Dachau",
+   "originalTitle": "Winterabend bei Mitterndorf-Dachau",
+   "year": "1905",
+   "sortYear": 1905,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 2,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Wendl, Rudolstadt, 26 October 2019, lot 4013 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterabend_bei_Mitterndorf-Dachau_(1905).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Heinrich_Gogarten_-_Winterabend_bei_Mitterndorf-Dachau_%281905%29.jpg",
+    "width": 1578,
+    "height": 1200
+   }
+  },
+  {
+   "id": "heinrich-gogarten/in-the-dachau-moor",
+   "title": "In the Dachau Moor",
+   "originalTitle": "Im Dachauer Moos",
+   "year": "1898",
+   "sortYear": 1898,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 3,
+   "location": "private collection",
+   "soldAt": "Scheublein Art &amp; Auktionen, München, 24 September 2021, lot 561 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Im_Dachauer_Moos_(1898).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/74/Heinrich_Gogarten_-_Im_Dachauer_Moos_%281898%29.jpg",
+    "width": 2156,
+    "height": 2845
+   }
+  },
+  {
+   "id": "heinrich-gogarten/monk-on-the-amalfi-coast",
+   "title": "Monk on the Amalfi Coast",
+   "originalTitle": "Mönch an der Küste von Amalfi",
+   "year": "c. 1909–11",
+   "sortYear": 1910,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 4,
+   "location": "private collection",
+   "soldAt": "Hampel Auctions",
+   "details": "Mönch an der Küste von Amalfi. Öl auf Leinwand. 102 x 71 cm. Links unten signiert",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_M%C3%B6nch_an_der_K%C3%BCste_von_Amalfi.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Heinrich_Gogarten_M%C3%B6nch_an_der_K%C3%BCste_von_Amalfi.jpg",
+    "width": 2920,
+    "height": 4342
+   },
+   "note": "Undated; Borowski places his Amalfi and Ravello views in his last Italian years."
+  },
+  {
+   "id": "heinrich-gogarten/view-of-the-bay-of-naples",
+   "title": "View of the Bay of Naples",
+   "originalTitle": "Blick in die Bucht von Neapel",
+   "year": "1909",
+   "sortYear": 1909,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 5,
+   "location": "private collection",
+   "soldAt": "Dorotheum : Info about artwork , Vienna , 7 March 2023, Lot No. 96",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Blick_in_die_Bucht_von_Neapel_(1909).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Heinrich_Gogarten_-_Blick_in_die_Bucht_von_Neapel_%281909%29.jpg",
+    "width": 4960,
+    "height": 3292
+   }
+  },
+  {
+   "id": "heinrich-gogarten/wood-gatherer-in-the-winter-forest",
+   "title": "Wood Gatherer in the Winter Forest",
+   "year": "1892",
+   "sortYear": 1892,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 6,
+   "location": "art market (Alte Kunst, Vienna)",
+   "details": "Oil on canvas, 93 × 82 cm, signed and dated 1892 Munich lower right",
+   "image": {
+    "site": "Proantic (Alte Kunst, Vienna)",
+    "pageUrl": "https://www.proantic.com/en/1269950-wood-collector-in-the-winter-forest-by-heinrich-gogarten-german-1850-1911.html",
+    "imageUrl": "https://www.proantic.com/galerie/alte-kunst/img/1269950-main-65b270b97beae.jpg",
+    "width": 893,
+    "height": 1000
+   },
+   "note": "Dealer photo includes the frame: crop to the canvas. Dealer text also says 1887; the inscription reads 1892 Munich. No larger copy found (893×1000 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/snowy-path-with-figures-at-sunset",
+   "title": "Snowy Path with Figures at Sunset",
+   "originalTitle": "Verschneiter Weg mit Figurenstaffage bei Sonnenuntergang",
+   "year": "1881",
+   "sortYear": 1881,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 7,
+   "location": "private collection",
+   "soldAt": "Bonhams, New York and San Francisco, 29 October 2010, lot 112",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Verschneiter_Weg_mit_Figurenstaffage_bei_Sonnenuntergang_(1881).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Heinrich_Gogarten_-_Verschneiter_Weg_mit_Figurenstaffage_bei_Sonnenuntergang_%281881%29.jpg",
+    "width": 4133,
+    "height": 2733
+   }
+  },
+  {
+   "id": "heinrich-gogarten/dachau-summer-landscape",
+   "title": "Dachau Summer Landscape",
+   "originalTitle": "Dachauer Sommerlandschaft",
+   "year": "1896",
+   "sortYear": 1896,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 8,
+   "location": "private collection",
+   "soldAt": "http://www.auktion-bergmann.de/ufItemInfo.aspx?i_id=286545&amp;a_id=92&amp;l=C&amp;s_id=208",
+   "details": "Henri Gogarten - \"Dachauer Sommerlandschaft . Öl auf Leinwand, signiert, datiert: (18)96, 17.5x30 cm (6 7/8 x 11 3/4 in))",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Henri_Gogarten_-_Dachauer_Sommerlandschaft,_1896.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Henri_Gogarten_-_Dachauer_Sommerlandschaft%2C_1896.jpg",
+    "width": 1250,
+    "height": 712
+   },
+   "note": "No larger copy found (1250×712 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/the-woman-artist-in-the-countryside",
+   "title": "The Woman Artist in the Countryside",
+   "originalTitle": "Die Künstlerin auf dem Lande",
+   "year": "1902",
+   "sortYear": 1902,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 9,
+   "location": "private collection",
+   "soldAt": "Düsseldorfer Auktionshaus",
+   "details": "Die Künstlerin auf dem Lande. Signiert. Datiert (19)02. Öl auf Leinwand, 42 x 54 cm",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Die_K%C3%BCnstlerin_auf_dem_Lande_1902.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Heinrich_Gogarten_Die_K%C3%BCnstlerin_auf_dem_Lande_1902.jpg",
+    "width": 1200,
+    "height": 894
+   },
+   "note": "No larger copy found (1200×894 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/at-the-riessersee",
+   "title": "At the Riessersee",
+   "originalTitle": "Partie beim Riessersee",
+   "year": "1894",
+   "sortYear": 1894,
+   "subject": "mountain",
+   "attribution": "by",
+   "rank": 10,
+   "location": "private collection",
+   "soldAt": "Dorotheum, Wien, 11 December 2012, Lot No. 171 via Arcadja auctions results",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Partie_beim_Riessersee_(1894).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/Heinrich_Gogarten_-_Partie_beim_Riessersee_%281894%29.jpg",
+    "width": 1709,
+    "height": 1312
+   }
+  },
+  {
+   "id": "heinrich-gogarten/winter-evening-in-hamburg",
+   "title": "Winter Evening in Hamburg",
+   "originalTitle": "Winterabend in Hamburg",
+   "year": "1892",
+   "sortYear": 1892,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 11,
+   "location": "private collection",
+   "soldAt": "Historia Auktionshaus, Berlin, 23 January 2019, lot 7278 via lotsearch , image",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterabend_in_Hamburg_(1892).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e4/Heinrich_Gogarten_-_Winterabend_in_Hamburg_%281892%29.jpg",
+    "width": 1546,
+    "height": 2144
+   }
+  },
+  {
+   "id": "heinrich-gogarten/poppy-field",
+   "title": "Poppy Field",
+   "originalTitle": "Mohnfeld",
+   "year": "1903",
+   "sortYear": 1903,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 12,
+   "location": "private collection",
+   "soldAt": "Dorotheum : Info about artwork",
+   "details": "Mohnfeld, signiert, bezeichnet und datiert H. Gogarten (19)03Dachau, Öl auf Leinwand, 34 x 46,5 cm",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Mohnfeld_1903.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Heinrich_Gogarten_Mohnfeld_1903.jpg",
+    "width": 2472,
+    "height": 1829
+   },
+   "altImage": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Mohnfeld_(1903).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/Heinrich_Gogarten_-_Mohnfeld_%281903%29.jpg",
+    "width": 2000,
+    "height": 1518
+   }
+  },
+  {
+   "id": "heinrich-gogarten/winter-landscape-with-mother-and-child",
+   "title": "Winter Landscape with Mother and Child",
+   "year": "1889",
+   "sortYear": 1889,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 13,
+   "location": "art market (Brave Fine Art, 2026)",
+   "details": "Oil on canvas laid on board, 98 × 60 cm, signed and dated lower right",
+   "image": {
+    "site": "Brave Fine Art",
+    "pageUrl": "https://bravefineart.com/products/heinrich-gogarten-winter-landscape-with-mother-child",
+    "imageUrl": "https://cdn.shopify.com/s/files/1/2508/9760/files/BRV2301_w.jpg",
+    "width": 2300,
+    "height": 2300
+   },
+   "note": "Dealer photo is on a white square: trim the white padding."
+  },
+  {
+   "id": "heinrich-gogarten/the-hauser-castle-at-allach",
+   "title": "The Hauser Castle at Allach",
+   "year": "c. 1902–11",
+   "sortYear": 1906,
+   "subject": "architecture",
+   "attribution": "by",
+   "rank": 14,
+   "location": "private collection",
+   "soldAt": "MAN Nutzfahrzeuge AG; gescannt aus: Franz Schröther: S’Geld muaß unter d’Leit – Die Lebensgeschichte von Lorenz Hauser . Verlag Geschichtswerkstatt Neuhausen, 2. Auflage, München 2009. ISBN 978-3-931231-11-8",
+   "details": "Das Hauser-Schloss Waldeck (Schloss Allach) von Westen gesehen. Ölgemälde von Heinrich Gogarten.",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Hauser-Schloss.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3a/Heinrich_Gogarten_Hauser-Schloss.jpg",
+    "width": 1762,
+    "height": 2140
+   },
+   "note": "Scanned from a book; painted in his Karlsfeld years, when Lorenz Hauser was his neighbour."
+  },
+  {
+   "id": "heinrich-gogarten/winter-landscape-under-an-evening-glow",
+   "title": "Winter Landscape under an Evening Glow",
+   "originalTitle": "Abendrot über einer Winterlandschaft",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 15,
+   "location": "private collection",
+   "soldAt": "Dorotheum, Wien, 11 March 2014, Lot No. 57 via Arcadja auctions results",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Abendrot_%C3%BCber_einer_Winterlandschaft.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Heinrich_Gogarten_-_Abendrot_%C3%BCber_einer_Winterlandschaft.jpg",
+    "width": 4011,
+    "height": 2230
+   }
+  },
+  {
+   "id": "heinrich-gogarten/dusk-over-a-winter-landscape",
+   "title": "Dusk over a Winter Landscape",
+   "originalTitle": "Abenddämmerung über einer Winterlandschaft",
+   "year": "1889",
+   "sortYear": 1889,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 16,
+   "location": "private collection",
+   "soldAt": "Dorotheum, Wien, 11 March 2014, Lot No. 106 via Arcadja auctions results",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Abendd%C3%A4mmerung_%C3%BCber_einer_Winterlandschaft_(1889).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Heinrich_Gogarten_-_Abendd%C3%A4mmerung_%C3%BCber_einer_Winterlandschaft_%281889%29.jpg",
+    "width": 2000,
+    "height": 1520
+   }
+  },
+  {
+   "id": "heinrich-gogarten/winter-forest",
+   "title": "Winter Forest",
+   "originalTitle": "Winterwald",
+   "year": "1911",
+   "sortYear": 1911,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 17,
+   "location": "private collection",
+   "soldAt": "Dorotheum, Wien, 11 December 2013, Lot No. 154 via Arcadja auctions results",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterwald_(1911).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/Heinrich_Gogarten_-_Winterwald_%281911%29.jpg",
+    "width": 2000,
+    "height": 1411
+   }
+  },
+  {
+   "id": "heinrich-gogarten/skaters-at-dusk-on-a-frozen-canal",
+   "title": "Skaters at Dusk on a Frozen Canal",
+   "originalTitle": "Schlittschuhläufer in der Abenddämmerung auf einem zugefrorenen Kanal",
+   "year": "1880",
+   "sortYear": 1880,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 18,
+   "location": "private collection",
+   "soldAt": "John Nicholson's Fine Art Auctioneers &amp; Valuers, Fernhurst, UK, 21 December 2022, lot 2 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Schlittschuhl%C3%A4ufer_in_der_Abendd%C3%A4mmerung_auf_einem_zugefrorenen_Kanal_(1880).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Heinrich_Gogarten_-_Schlittschuhl%C3%A4ufer_in_der_Abendd%C3%A4mmerung_auf_einem_zugefrorenen_Kanal_%281880%29.jpg",
+    "width": 1624,
+    "height": 1100
+   }
+  },
+  {
+   "id": "heinrich-gogarten/evening-in-the-hollental",
+   "title": "Evening in the Höllental",
+   "originalTitle": "Abend im Höllenthal",
+   "year": "c. 1890",
+   "sortYear": 1890,
+   "subject": "mountain",
+   "attribution": "by",
+   "rank": 19,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Mehlis",
+   "details": "Abend im Höllenthal bei Garmisch, Blick ins Wettersteingebirge bei abendlichem Licht, Öl auf Malplatte, undatiert um 1890, rechts unten signiert \"H Gogarten\", rückseitig alt beschriebener Zettel \"Abend im Höllenthal bei Garmisch – H. Gogarten\", ca. 44,5 x 28 cm",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Abend_im_H%C3%B6llenthal.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Heinrich_Gogarten_Abend_im_H%C3%B6llenthal.jpg",
+    "width": 1051,
+    "height": 1772
+   }
+  },
+  {
+   "id": "heinrich-gogarten/the-eibsee-on-an-august-day",
+   "title": "The Eibsee on an August Day",
+   "originalTitle": "Blick auf den Eibsee an einem Augusttag",
+   "year": "1898",
+   "sortYear": 1898,
+   "subject": "mountain",
+   "attribution": "by",
+   "rank": 20,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Michael Zeller, Lindau, 7 December 2023, lot 1212",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Blick_auf_den_Eibsee_an_einem_Augusttag_(1898).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Heinrich_Gogarten_-_Blick_auf_den_Eibsee_an_einem_Augusttag_%281898%29.jpg",
+    "width": 999,
+    "height": 662
+   },
+   "note": "No larger copy found (999×662 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/southern-view",
+   "title": "Southern View",
+   "originalTitle": "Südliche Ansicht",
+   "year": "1911",
+   "sortYear": 1911,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 21,
+   "location": "private collection",
+   "soldAt": "http://www.dorotheum.com",
+   "details": "Südliche Ansicht, signiert und datiert H. Gogarten, 1911, Öl auf Karton, 23,5 x 31 cm",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_S%C3%BCdliche_Ansicht.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e9/Heinrich_Gogarten_S%C3%BCdliche_Ansicht.jpg",
+    "width": 4893,
+    "height": 3540
+   }
+  },
+  {
+   "id": "heinrich-gogarten/dachau",
+   "title": "Dachau",
+   "year": "1903",
+   "sortYear": 1903,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 22,
+   "location": "private collection",
+   "soldAt": "Bonhams, London, 26 October 2010, lot 174",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Dachau_(1903).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Heinrich_Gogarten_-_Dachau_%281903%29.jpg",
+    "width": 1968,
+    "height": 1588
+   }
+  },
+  {
+   "id": "heinrich-gogarten/wintry-sunset",
+   "title": "Wintry Sunset",
+   "originalTitle": "Winterlicher Sonnenuntergang",
+   "year": "1891",
+   "sortYear": 1891,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 23,
+   "location": "private collection",
+   "soldAt": "1. Unknown source Unknown source 2. Art Renewal Center",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Winterlicher-sonnenuntergang.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Winterlicher-sonnenuntergang.jpg",
+    "width": 1000,
+    "height": 750
+   },
+   "note": "No larger copy found (1000×750 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/winter-landscape-with-deer-and-ravens",
+   "title": "Winter Landscape with Deer and Ravens",
+   "originalTitle": "Winterlandschaft mit Rehen und Raben",
+   "year": "1893",
+   "sortYear": 1893,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 24,
+   "location": "private collection",
+   "soldAt": "http://www.zeller.de/",
+   "details": "Winterlandschaft mit Rehen und Raben, 1893. Öl/Holz. 40,5 x 32 cm",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Winterlandschaft.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a4/Heinrich_Gogarten_Winterlandschaft.jpg",
+    "width": 803,
+    "height": 1024
+   },
+   "note": "No larger copy found (803×1024 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/young-woman-with-a-parasol-on-a-forest-bridge",
+   "title": "Young Woman with a Parasol on a Forest Bridge",
+   "originalTitle": "Junge Frau mit Sonnenschirm auf einer Waldbrücke",
+   "year": "1893",
+   "sortYear": 1893,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 25,
+   "location": "private collection",
+   "soldAt": "artshop-berlin.com/",
+   "details": "Junge Frau mit Sonnenschirm auf einer Waldbrücke (München 1893). Öl auf Leinwand. Ca. 40 x 50cm",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Henri_Gogarten_Junge_Frau_mit_Sonnenschirm_auf_einer_Waldbr%C3%BCcke.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Henri_Gogarten_Junge_Frau_mit_Sonnenschirm_auf_einer_Waldbr%C3%BCcke.jpg",
+    "width": 1014,
+    "height": 1294
+   },
+   "note": "No larger copy found (1014×1294 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/wood-gatherers-on-a-snowy-forest-path",
+   "title": "Wood Gatherers on a Snowy Forest Path",
+   "originalTitle": "Reisigsammlerinnen auf verschneitem Waldweg",
+   "year": "1896",
+   "sortYear": 1896,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 26,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Rotherbaum, Hamburg, 24 September 2023, lot 1321 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Reisigsammlerinnen_auf_verschneitem_Waldweg_(1896).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Heinrich_Gogarten_-_Reisigsammlerinnen_auf_verschneitem_Waldweg_%281896%29.jpg",
+    "width": 1790,
+    "height": 1427
+   }
+  },
+  {
+   "id": "heinrich-gogarten/wood-gatherer-returning-home-in-a-winter-landscape",
+   "title": "Wood Gatherer Returning Home in a Winter Landscape",
+   "originalTitle": "Heimkehrende Reisigsammlerin in Winterlandschaft",
+   "year": "1897",
+   "sortYear": 1897,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 27,
+   "location": "private collection",
+   "soldAt": "Kunst &amp; Auktionshaus Ruef, Landshut, 2 April 2022, lot 265",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Heimkehrende_Reisigsammlerin_in_Winterlandschaft_(1897).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Heinrich_Gogarten_-_Heimkehrende_Reisigsammlerin_in_Winterlandschaft_%281897%29.jpg",
+    "width": 2176,
+    "height": 2602
+   }
+  },
+  {
+   "id": "heinrich-gogarten/wood-gatherer-returning-home-by-a-frozen-stream",
+   "title": "Wood Gatherer Returning Home by a Frozen Stream",
+   "originalTitle": "Heimkehrende Reisigsammlerin in Winterlandschaft am gefrorenen Bachlauf",
+   "year": "unknown",
+   "sortYear": 1897,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 28,
+   "location": "private collection",
+   "soldAt": "Kunst &amp; Auktionshaus Ruef, Landshut, 2 April 2022, lot 264",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Heimkehrende_Reisigsammlerin_in_Winterlandschaft_am_gefrorenen_Bachlauf.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Heinrich_Gogarten_-_Heimkehrende_Reisigsammlerin_in_Winterlandschaft_am_gefrorenen_Bachlauf.jpg",
+    "width": 2699,
+    "height": 1962
+   },
+   "note": "Sold as the lot next to the 1897 picture; date assumed close to it."
+  },
+  {
+   "id": "heinrich-gogarten/wanderer-in-a-winter-landscape",
+   "title": "Wanderer in a Winter Landscape",
+   "originalTitle": "Wanderer in Winterlandschaft",
+   "year": "c. 1900",
+   "sortYear": 1900,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 29,
+   "location": "private collection",
+   "soldAt": "Mehlis Auktionen, Plauen, 25 February 2023, lot 4504 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Wanderer_in_Winterlandschaft_(ca._1900).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/Heinrich_Gogarten_-_Wanderer_in_Winterlandschaft_%28ca._1900%29.jpg",
+    "width": 3500,
+    "height": 2667
+   }
+  },
+  {
+   "id": "heinrich-gogarten/sunset-in-winter",
+   "title": "Sunset in Winter",
+   "originalTitle": "Sonnenuntergang im Winter",
+   "year": "1890",
+   "sortYear": 1890,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 30,
+   "location": "private collection",
+   "soldAt": "GAILER Kunstauktionshaus am Chiemsee, 16./17. Januar 2026, Auktion 24, Los 84",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Sonnenuntergang_im_Winter_(1890).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/11/Heinrich_Gogarten_-_Sonnenuntergang_im_Winter_%281890%29.jpg",
+    "width": 2153,
+    "height": 2500
+   }
+  },
+  {
+   "id": "heinrich-gogarten/winter-landscape-with-crows",
+   "title": "Winter Landscape with Crows",
+   "year": "1887",
+   "sortYear": 1887,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 31,
+   "location": "private collection",
+   "soldAt": "http://www.altekunst-vienna.com/frontend/scripts/index.php?groupId=0&amp;productId=3310&amp;setMainAreaTemplatePath=mainarea_productdetail.html",
+   "details": "Winter landscape with crows",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_landscape_with_crows.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Winter_landscape_with_crows.jpg",
+    "width": 2065,
+    "height": 2598
+   }
+  },
+  {
+   "id": "heinrich-gogarten/thaw",
+   "title": "Thaw",
+   "originalTitle": "Thauwetter",
+   "year": "c. 1895",
+   "sortYear": 1895,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 32,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Rotherbaum, Hamburg, 3 July 2022, lot 1247 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Thauwetter.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Heinrich_Gogarten_-_Thauwetter.jpg",
+    "width": 1235,
+    "height": 1617
+   }
+  },
+  {
+   "id": "heinrich-gogarten/lake-nemi-in-the-alban-hills",
+   "title": "Lake Nemi in the Alban Hills",
+   "originalTitle": "Lago di Nemi in den Albaner Bergen",
+   "year": "1886",
+   "sortYear": 1886,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 33,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Wendl, Rudolstadt, 29 October 2022, lot 3126 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Lago_di_Nemi_in_den_Albaner_Bergen_(1886).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Heinrich_Gogarten_-_Lago_di_Nemi_in_den_Albaner_Bergen_%281886%29.jpg",
+    "width": 1991,
+    "height": 1200
+   }
+  },
+  {
+   "id": "heinrich-gogarten/snow-covered-alpine-rocks-in-evening-light",
+   "title": "Snow-Covered Alpine Rocks in Evening Light",
+   "originalTitle": "Verschneite alpine Felsen im Abendlicht",
+   "year": "1880",
+   "sortYear": 1880,
+   "subject": "mountain",
+   "attribution": "by",
+   "rank": 34,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Wendl, Rudolstadt, 27 June 2020, lot 2442 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Verschneite_alpine_Felsen_im_Abendlicht_(1880).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Heinrich_Gogarten_-_Verschneite_alpine_Felsen_im_Abendlicht_%281880%29.jpg",
+    "width": 1539,
+    "height": 1200
+   }
+  },
+  {
+   "id": "heinrich-gogarten/the-hollental-and-the-zugspitze",
+   "title": "The Höllental and the Zugspitze",
+   "originalTitle": "Höllental Zugspitze",
+   "year": "unknown",
+   "sortYear": 1894,
+   "subject": "mountain",
+   "attribution": "by",
+   "rank": 35,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Wendl, Rudolstadt, 29 October 2022, lot 3155 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_H%C3%B6llental_Zugspitze.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/06/Heinrich_Gogarten_-_H%C3%B6llental_Zugspitze.jpg",
+    "width": 1200,
+    "height": 1610
+   },
+   "note": "Unsigned; titled on the back. Catalogued as Gogarten by the auction house."
+  },
+  {
+   "id": "heinrich-gogarten/winter-landscape-with-a-wood-gatherer",
+   "title": "Winter Landscape with a Wood Gatherer",
+   "originalTitle": "Winterlandschaft mit Reisigsammlerin",
+   "year": "1899",
+   "sortYear": 1899,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 36,
+   "location": "private collection",
+   "soldAt": "an auction, 30 June 2010, lot 598 via Arcadja auctions results",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterlandschaft_mit_Reisigsammlerin_(1899).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Heinrich_Gogarten_-_Winterlandschaft_mit_Reisigsammlerin_%281899%29.jpg",
+    "width": 1171,
+    "height": 1500
+   }
+  },
+  {
+   "id": "heinrich-gogarten/woman-gathering-wood-in-a-snowy-forest",
+   "title": "Woman Gathering Wood in a Snowy Forest",
+   "originalTitle": "Holz sammelnde Frau im verschneiten Wald",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 37,
+   "location": "private collection",
+   "soldAt": "Twents Veilinghuis, Enschede, Netherlands, 7 July 2022, lot 1007 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Holz_sammelnde_Frau_im_verschneiten_Wald.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Heinrich_Gogarten_-_Holz_sammelnde_Frau_im_verschneiten_Wald.jpg",
+    "width": 2055,
+    "height": 1444
+   }
+  },
+  {
+   "id": "heinrich-gogarten/winter-evening-in-the-forest",
+   "title": "Winter Evening in the Forest",
+   "originalTitle": "Winterabend im Walde",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 38,
+   "location": "private collection",
+   "soldAt": "Kunstauktionshaus Schlosser, Bamberg, 14 May 2020, lot 185 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterabend_im_Walde.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Heinrich_Gogarten_-_Winterabend_im_Walde.jpg",
+    "width": 2469,
+    "height": 1790
+   }
+  },
+  {
+   "id": "heinrich-gogarten/harbour-view-at-sunset",
+   "title": "Harbour View at Sunset",
+   "originalTitle": "Hafenansicht bei Sonnenuntergang",
+   "year": "1891",
+   "sortYear": 1891,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 39,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Wendl, Rudolstadt, 26 June 2021, lot 3821 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Stimmungsvolle_n%C3%A4chtliche_Hafenansicht.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Heinrich_Gogarten_-_Stimmungsvolle_n%C3%A4chtliche_Hafenansicht.jpg",
+    "width": 1200,
+    "height": 1550
+   },
+   "altImage": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Hafenansicht.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Heinrich_Gogarten_Hafenansicht.jpg",
+    "width": 775,
+    "height": 1000
+   }
+  },
+  {
+   "id": "heinrich-gogarten/winter-evening-landscape-with-figures",
+   "title": "Winter Evening Landscape with Figures",
+   "originalTitle": "Abendliche Winterlandschaft mit Figuren",
+   "year": "1894",
+   "sortYear": 1894,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 40,
+   "location": "private collection",
+   "soldAt": "Von Zengen Kunstauktionen, Bonn-Beuel, 15 March 2019, lot 1845 via Lot-tissimo",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Abendliche_Winterlandschaft_mit_Figuren_(1894).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Heinrich_Gogarten_-_Abendliche_Winterlandschaft_mit_Figuren_%281894%29.jpg",
+    "width": 877,
+    "height": 1200
+   },
+   "note": "No larger copy found (877×1200 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/crow-on-a-branch-in-a-winter-landscape",
+   "title": "Crow on a Branch in a Winter Landscape",
+   "originalTitle": "Krähe auf Geäst in winterlicher Landschaft, im Hintergrund Dorfkirche",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 41,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Rotherbaum, Hamburg, 27 June 2020, lot 567 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Kr%C3%A4he_auf_Geaest_in_winterlicher_Landschaft,_im_Hintergrund_Dorfkirche.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a1/Heinrich_Gogarten_-_Kr%C3%A4he_auf_Geaest_in_winterlicher_Landschaft%2C_im_Hintergrund_Dorfkirche.jpg",
+    "width": 2309,
+    "height": 2959
+   }
+  },
+  {
+   "id": "heinrich-gogarten/spring-landscape",
+   "title": "Spring Landscape",
+   "originalTitle": "Frühlingslandschaft",
+   "year": "1896",
+   "sortYear": 1896,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 42,
+   "location": "private collection",
+   "soldAt": "Antikauktion Krefeld, 20 February 2021, lot 582 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Fr%C3%BChlingslandschaft_(1896).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Heinrich_Gogarten_-_Fr%C3%BChlingslandschaft_%281896%29.jpg",
+    "width": 2000,
+    "height": 1586
+   }
+  },
+  {
+   "id": "heinrich-gogarten/idyllic-landscape-with-farmstead-and-grazing-cattle",
+   "title": "Idyllic Landscape with Farmstead and Grazing Cattle",
+   "originalTitle": "Idyllische Landschaft mit Bauernhof und grasendem Vieh",
+   "year": "1884",
+   "sortYear": 1884,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 43,
+   "location": "private collection",
+   "soldAt": "Auktionskammare Uppsala, Sweden, 8 June 2010, lot 163 via Arcadja auctions results",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Idyllische_Landschaft_mit_Bauernhof_und_grasendem_Vieh_(1884).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Heinrich_Gogarten_-_Idyllische_Landschaft_mit_Bauernhof_und_grasendem_Vieh_%281884%29.jpg",
+    "width": 2930,
+    "height": 1782
+   }
+  },
+  {
+   "id": "heinrich-gogarten/winter-landscape-1894",
+   "title": "Winter Landscape",
+   "originalTitle": "Winterlandschaft",
+   "year": "1894",
+   "sortYear": 1894,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 44,
+   "location": "private collection",
+   "soldAt": "Wettmann, Essen, 17 June 2023, lot 34 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterlandschaft_(1894).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Heinrich_Gogarten_-_Winterlandschaft_%281894%29.jpg",
+    "width": 2342,
+    "height": 1516
+   }
+  },
+  {
+   "id": "heinrich-gogarten/wood-gatherer-in-winter",
+   "title": "Wood Gatherer in Winter",
+   "originalTitle": "Reisigsammlerin im Winter",
+   "year": "1896",
+   "sortYear": 1896,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 45,
+   "location": "private collection",
+   "soldAt": "Kunst-Auktionshaus Wendl, Rudolstadt, 23 June 2018, lot 3863 via Very Important Lot",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Reisigsammlerin_im_Winter_(1896).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Heinrich_Gogarten_-_Reisigsammlerin_im_Winter_%281896%29.jpg",
+    "width": 1051,
+    "height": 828
+   },
+   "note": "No larger copy found (1051×828 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/small-winter-landscape-with-a-windmill-by-a-stream",
+   "title": "Small Winter Landscape with a Windmill by a Stream",
+   "originalTitle": "Kleine Winterlandschaft mit Windmühle an einem Bach",
+   "year": "1897",
+   "sortYear": 1897,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 46,
+   "location": "private collection",
+   "soldAt": "Kunstauktionshaus Schlosser, Bamberg, 29 July 2022, lot 153 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Kleine_Winterlandschaft_mit_Windm%C3%BChle_an_einem_Bach_(1897).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Heinrich_Gogarten_-_Kleine_Winterlandschaft_mit_Windm%C3%BChle_an_einem_Bach_%281897%29.jpg",
+    "width": 1675,
+    "height": 1330
+   }
+  },
+  {
+   "id": "heinrich-gogarten/landscape-at-sunset",
+   "title": "Landscape at Sunset",
+   "originalTitle": "Landschaft bei Sonnenuntergang",
+   "year": "1880",
+   "sortYear": 1880,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 47,
+   "location": "private collection",
+   "soldAt": "William Bunch Auctions &amp; Appraisals, Chadds Ford, PA, US, 27 September 2022, lot 50600 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Landschaft_bei_Sonnenuntergang_(1880).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Heinrich_Gogarten_-_Landschaft_bei_Sonnenuntergang_%281880%29.jpg",
+    "width": 1250,
+    "height": 1737
+   }
+  },
+  {
+   "id": "heinrich-gogarten/village-in-winter",
+   "title": "Village in Winter",
+   "originalTitle": "Dorf im Winter",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 48,
+   "location": "private collection",
+   "soldAt": "Scheublein Art &amp; Auktionen, München, 1 December 2023, lot 564 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Dorf_im_Winter.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Heinrich_Gogarten_-_Dorf_im_Winter.jpg",
+    "width": 1378,
+    "height": 1000
+   },
+   "note": "No larger copy found (1378×1000 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/winter-fun-on-the-ice",
+   "title": "Winter Fun on the Ice",
+   "originalTitle": "Winterliches Eisvergnügen",
+   "year": "unknown",
+   "sortYear": 1890,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 49,
+   "location": "private collection",
+   "soldAt": "Henry's Auktionshaus, Mutterstadt, 27 August 2022, lot 6023 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterliches_Eisvergn%C3%BCgen.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Heinrich_Gogarten_-_Winterliches_Eisvergn%C3%BCgen.jpg",
+    "width": 1800,
+    "height": 1399
+   }
+  },
+  {
+   "id": "heinrich-gogarten/wild-boar-in-a-winter-forest",
+   "title": "Wild Boar in a Winter Forest",
+   "originalTitle": "Wildschwein im Winterwald",
+   "year": "1881",
+   "sortYear": 1881,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 50,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Wendl, Rudolstadt, 29 October 2022, lot 3510 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Wildschwein_im_Winterwald_(1881).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Heinrich_Gogarten_-_Wildschwein_im_Winterwald_%281881%29.jpg",
+    "width": 1200,
+    "height": 1472
+   },
+   "note": "No larger copy found (1200×1472 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/mountain-waterfall",
+   "title": "Mountain Waterfall",
+   "originalTitle": "Wasserfall im Gebirge",
+   "year": "1886",
+   "sortYear": 1886,
+   "subject": "mountain",
+   "attribution": "by",
+   "rank": 51,
+   "location": "private collection",
+   "soldAt": "Historia Auctionata, Berlin, 29 August 2023, lot 7331 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Wasserfall_im_Gebirge_(1886).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c2/Heinrich_Gogarten_-_Wasserfall_im_Gebirge_%281886%29.jpg",
+    "width": 1222,
+    "height": 1549
+   }
+  },
+  {
+   "id": "heinrich-gogarten/the-bleaching-ground",
+   "title": "The Bleaching Ground",
+   "originalTitle": "Wäschebleiche",
+   "year": "1876",
+   "sortYear": 1876,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 52,
+   "location": "private collection",
+   "soldAt": "Mehlis Auktionen, Plauen, 29 February 2020, lot 4343 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_W%C3%A4schebleiche_(1876).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/Heinrich_Gogarten_-_W%C3%A4schebleiche_%281876%29.jpg",
+    "width": 1388,
+    "height": 1089
+   },
+   "note": "No larger copy found (1388×1089 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/autumn-landscape-with-figures",
+   "title": "Autumn Landscape with Figures",
+   "originalTitle": "Herbstlandschaft mit Figurenstaffage",
+   "year": "1893",
+   "sortYear": 1893,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 53,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Demessieur, Düsseldorf, 17 June 2023, lot 1925 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Herbstlandschaft_mit_Figurenstaffage_(1893).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Heinrich_Gogarten_-_Herbstlandschaft_mit_Figurenstaffage_%281893%29.jpg",
+    "width": 2000,
+    "height": 3861
+   }
+  },
+  {
+   "id": "heinrich-gogarten/winter-forest-with-a-frozen-stream-and-crows",
+   "title": "Winter Forest with a Frozen Stream and Crows",
+   "originalTitle": "Winterliche Waldlandschaft mit gefrorenem Bachlauf und Krähen im Abendlicht",
+   "year": "1899",
+   "sortYear": 1899,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 54,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Rotherbaum, Hamburg, 25 September 2022, lot 1620 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterliche_Waldlandschaft_mit_gefrorenem_Bachlauf_und_Kr%C3%A4hen_im_Abendlicht.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/47/Heinrich_Gogarten_-_Winterliche_Waldlandschaft_mit_gefrorenem_Bachlauf_und_Kr%C3%A4hen_im_Abendlicht.jpg",
+    "width": 777,
+    "height": 919
+   },
+   "note": "No larger copy found (777×919 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/winter-scene-with-a-windmill",
+   "title": "Winter Scene with a Windmill",
+   "originalTitle": "Winterszene mit Windmühle",
+   "year": "unknown",
+   "sortYear": 1890,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 55,
+   "location": "private collection",
+   "soldAt": "Veilinghuis Van Spengen, Hilversum, 12 December 2023, lot 1071 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterszene_mit_Windm%C3%BChle.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Heinrich_Gogarten_-_Winterszene_mit_Windm%C3%BChle.jpg",
+    "width": 1000,
+    "height": 1320
+   },
+   "note": "No larger copy found (1000×1320 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/wood-gatherers-near-rome",
+   "title": "Wood Gatherers near Rome",
+   "originalTitle": "Reisigsammlerinnen bei Rom",
+   "year": "unknown",
+   "sortYear": 1886,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 56,
+   "location": "private collection",
+   "soldAt": "Düsseldorfer Auktionshaus",
+   "details": "Reisigsammlerinnen bei Rom. Signiert. Öl/Lwd., 53 x 42 cm.",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_Reisigsammlerinnen.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Heinrich_Gogarten_Reisigsammlerinnen.jpg",
+    "width": 804,
+    "height": 1000
+   },
+   "note": "Undated; placed with his 1886 Italian pictures. No larger copy found (804×1000 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "heinrich-gogarten/summer-landscape",
+   "title": "Summer Landscape",
+   "originalTitle": "Sommerlandschaft",
+   "year": "1888",
+   "sortYear": 1888,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 57,
+   "location": "private collection",
+   "soldAt": "Hargesheimer Kunstauktionen Düsseldorf, 13 March 2021, lot 1777 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Sommerlandschaft_(1888).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Heinrich_Gogarten_-_Sommerlandschaft_%281888%29.jpg",
+    "width": 1855,
+    "height": 2428
+   },
+   "note": "Pendant to the 1888 Winter Landscape."
+  },
+  {
+   "id": "heinrich-gogarten/winter-landscape-1888",
+   "title": "Winter Landscape",
+   "originalTitle": "Winterlandschaft",
+   "year": "1888",
+   "sortYear": 1888,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 58,
+   "location": "private collection",
+   "soldAt": "Hargesheimer Kunstauktionen Düsseldorf, 13 March 2021, lot 1777 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Winterlandschaft_(1888).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Heinrich_Gogarten_-_Winterlandschaft_%281888%29.jpg",
+    "width": 1844,
+    "height": 2422
+   },
+   "note": "Pendant to the 1888 Summer Landscape."
+  },
+  {
+   "id": "heinrich-gogarten/dachau-landscape",
+   "title": "Dachau Landscape",
+   "originalTitle": "Dachauer Landschaft",
+   "year": "1882",
+   "sortYear": 1882,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 59,
+   "location": "private collection",
+   "soldAt": "Auktionshaus Wendl, Rudolstadt, 25 June 2022, lot 3210 via Invaluable",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heinrich_Gogarten_-_Dachauer_Landschaft_(1882).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Heinrich_Gogarten_-_Dachauer_Landschaft_%281882%29.jpg",
+    "width": 1200,
+    "height": 1629
+   },
+   "note": "Auction title and date conflict: he lived in Hamburg in 1882 and reached Munich in 1889."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Capri (1874), Commons file 'Gogarten Capri.jpg'",
+   "reason": "uploaded as 'own work' with no sale, owner or signature details; attribution can't be checked"
+  },
+  {
+   "title": "Mohnfeld (1903), Commons file 'Heinrich Gogarten - Mohnfeld (1903).jpg'",
+   "reason": "same painting as 'Heinrich Gogarten Mohnfeld 1903.jpg' (kept as the alternative image)"
+  },
+  {
+   "title": "Hafenansicht, Commons file 'Heinrich Gogarten Hafenansicht.jpg'",
+   "reason": "same painting as 'Stimmungsvolle nächtliche Hafenansicht' (kept as the alternative image)"
+  },
+  {
+   "title": "Kinder am Ufer des Inn bei Rattenberg in Tirol (1899), Zugspitzmassiv (1894), Nymphenburg Park (1898), Bergpanorama mit Almwiesen im Abendrot (1896) and other Art Renewal Center entries",
+   "reason": "only image is ARC's sub-1-megapixel copy, and ARC's site certificate is currently invalid; no other image found"
+  },
+  {
+   "title": "A woman gathering fire-wood in a snow-covered wood (1893), Christie's Amsterdam 2000, lot 354",
+   "reason": "no image published"
+  },
+  {
+   "title": "Zugspitze, von Ober-Grainau aus gesehen, Karl & Faber auction 234",
+   "reason": "lot page no longer online; no image found"
+  },
+  {
+   "title": "Winterlandschaft, 87 × 126 cm, private collection (Bildarchiv Foto Marburg)",
+   "reason": "archive photograph only, not checked; probably black and white"
+  },
+  {
+   "title": "Departing steamer, Hamburg 1889",
+   "reason": "watercolour"
+  },
+  {
+   "title": "Van Ham 'Winterlandschaft bei Sonnenuntergang' (lot 844, January 2026)",
+   "reason": "by W. Moras, not Gogarten (search-engine mismatch)"
+  }
+ ]
+}

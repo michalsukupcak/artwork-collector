@@ -1,0 +1,2081 @@
+{
+ "artist": {
+  "born": 1775,
+  "cover": "the-fighting-temeraire",
+  "died": 1851,
+  "factsChecked": true,
+  "links": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/J._M._W._Turner"
+   },
+   {
+    "label": "Tate",
+    "url": "https://www.tate.org.uk/art/artists/joseph-mallord-william-turner-558"
+   },
+   {
+    "label": "National Gallery",
+    "url": "https://www.nationalgallery.org.uk/artists/joseph-mallord-william-turner"
+   },
+   {
+    "label": "Art UK",
+    "url": "https://artuk.org/discover/artists/turner-joseph-mallord-william-17751851"
+   }
+  ],
+  "movements": [
+   "Romanticism"
+  ],
+  "name": "J. M. W. Turner",
+  "nationality": "English",
+  "sortName": "Turner",
+  "status": "browsing",
+  "summary": {
+   "life": "Joseph Mallord William Turner was born in Maiden Lane, Covent Garden, the son of a barber, and baptised on 14 May 1775; he later gave 23 April as his birthday. He entered the Royal Academy Schools at fourteen, showed his first watercolour at the Academy a year later and became a full Academician in 1802, aged 26. Tours of Britain and, from 1802, the Continent, above all Switzerland, Italy and Venice, filled hundreds of sketchbooks. He was the Academy's Professor of Perspective from 1807 and kept exhibiting into old age. He died at his Chelsea house on 19 December 1851, was buried in St Paul's Cathedral and left his studio to the nation as the Turner Bequest.",
+   "style": "Turner began as a topographical watercolourist and became the boldest landscape painter of his age. He measured himself against Claude, Poussin and the Dutch sea painters in grand historical and mythological canvases, yet his real subject was light, weather and atmosphere: storms at sea, sunrises dissolving into mist, Venice shimmering on water, and modern subjects such as steamships and railways. In his later years forms melted into veils of colour, which critics mocked while John Ruskin defended him as the truest painter of nature. He is now seen as a forerunner of Impressionism and abstraction, and Britain's best-known art prize bears his name."
+  }
+ },
+ "works": {
+  "the-fighting-temeraire": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 1,
+   "sortYear": 1839,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/94/Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner%2C_J._M._W._-_The_Fighting_T%C3%A9m%C3%A9raire_tugged_to_her_last_Berth_to_be_broken.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/the-fighting-temeraire/thumb.webp",
+    "w": 500,
+    "h": 371
+   },
+   "title": "The Fighting Temeraire",
+   "year": "1839"
+  },
+  "rain-steam-and-speed-the-great-western-railway": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 2,
+   "sortYear": 1844,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5f/J._M._W._Turner_-_Rain%2C_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:J._M._W._Turner_-_Rain%2C_Steam_and_Speed_%E2%80%93_The_Great_Western_Railway.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/rain-steam-and-speed-the-great-western-railway/thumb.webp",
+    "w": 500,
+    "h": 376
+   },
+   "title": "Rain, Steam and Speed – The Great Western Railway",
+   "year": "1844"
+  },
+  "the-slave-ship": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 3,
+   "sortYear": 1840,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/Slave-ship.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Slave-ship.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/the-slave-ship/thumb.webp",
+    "w": 500,
+    "h": 376
+   },
+   "title": "The Slave Ship",
+   "year": "1840"
+  },
+  "snow-storm-steam-boat-off-a-harbours-mouth": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 4,
+   "sortYear": 1842,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/30/Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Snow_Storm_-_Steam-Boat_off_a_Harbour%27s_Mouth_-_WGA23178.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/snow-storm-steam-boat-off-a-harbours-mouth/thumb.webp",
+    "w": 500,
+    "h": 374
+   },
+   "title": "Snow Storm – Steam-Boat off a Harbour's Mouth",
+   "year": "1842"
+  },
+  "snow-storm-hannibal-and-his-army-crossing-the-alps": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 5,
+   "sortYear": 1812,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Joseph_Mallord_William_Turner_081.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_081.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "j-m-w-turner/snow-storm-hannibal-and-his-army-crossing-the-alps/thumb.webp",
+    "w": 500,
+    "h": 307
+   },
+   "title": "Snow Storm: Hannibal and his Army Crossing the Alps",
+   "year": "1812"
+  },
+  "dido-building-carthage": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 6,
+   "sortYear": 1815,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Turner_-_Dido.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Dido.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/dido-building-carthage/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "Dido Building Carthage",
+   "year": "1815"
+  },
+  "the-battle-of-trafalgar": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 7,
+   "sortYear": 1823,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Turner%2C_The_Battle_of_Trafalgar_%281822%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner%2C_The_Battle_of_Trafalgar_%281822%29.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "j-m-w-turner/the-battle-of-trafalgar/thumb.webp",
+    "w": 500,
+    "h": 353
+   },
+   "title": "The Battle of Trafalgar",
+   "year": "1822–24"
+  },
+  "light-and-colour-goethes-theory-the-morning-after-the-deluge": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 8,
+   "sortYear": 1843,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Unmatinapresledeluge.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Unmatinapresledeluge.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "biblical/apocalyptic",
+   "thumb": {
+    "path": "j-m-w-turner/light-and-colour-goethes-theory-the-morning-after-the-deluge/thumb.webp",
+    "w": 490,
+    "h": 500
+   },
+   "title": "Light and Colour (Goethe's Theory) – the Morning after the Deluge",
+   "year": "1843"
+  },
+  "ulysses-deriding-polyphemus": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 9,
+   "sortYear": 1829,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Joseph_Mallord_William_Turner_064.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_064.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/ulysses-deriding-polyphemus/thumb.webp",
+    "w": 500,
+    "h": 313
+   },
+   "title": "Ulysses Deriding Polyphemus",
+   "year": "1829"
+  },
+  "norham-castle-sunrise": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 10,
+   "sortYear": 1845,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Joseph_Mallord_William_Turner_-_Norham_Castle%2C_Sunrise_-_WGA23182.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Norham_Castle%2C_Sunrise_-_WGA23182.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/norham-castle-sunrise/thumb.webp",
+    "w": 500,
+    "h": 369
+   },
+   "title": "Norham Castle, Sunrise",
+   "year": "c. 1845"
+  },
+  "fishermen-at-sea": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 11,
+   "sortYear": 1796,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0d/Joseph_Mallord_William_Turner_-_Fishermen_at_Sea_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Fishermen_at_Sea_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "j-m-w-turner/fishermen-at-sea/thumb.webp",
+    "w": 500,
+    "h": 371
+   },
+   "title": "Fishermen at Sea",
+   "year": "1796"
+  },
+  "calais-pier": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 12,
+   "sortYear": 1803,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Joseph_Mallord_William_Turner_024.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_024.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/calais-pier/thumb.webp",
+    "w": 500,
+    "h": 359
+   },
+   "title": "Calais Pier",
+   "year": "1803"
+  },
+  "self-portrait": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 13,
+   "sortYear": 1799,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Joseph_Mallord_William_Turner_auto-retrato.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_auto-retrato.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "portrait",
+   "thumb": {
+    "path": "j-m-w-turner/self-portrait/thumb.webp",
+    "w": 385,
+    "h": 500
+   },
+   "title": "Self-Portrait",
+   "year": "c. 1799"
+  },
+  "peace-burial-at-sea": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 14,
+   "sortYear": 1842,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00528_10.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/N00528",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "title": "Peace – Burial at Sea",
+   "year": "1842"
+  },
+  "sunrise-with-sea-monsters": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 15,
+   "sortYear": 1845,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Turner_-_Sunrise_with_Sea_Monsters%2C_c.1845%2C_N01990.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Sunrise_with_Sea_Monsters%2C_c.1845%2C_N01990.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/sunrise-with-sea-monsters/thumb.webp",
+    "w": 500,
+    "h": 375
+   },
+   "title": "Sunrise with Sea Monsters",
+   "year": "c. 1845"
+  },
+  "sun-rising-through-vapour": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 16,
+   "sortYear": 1806,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Joseph_Mallord_William_Turner_049.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_049.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/sun-rising-through-vapour/thumb.webp",
+    "w": 500,
+    "h": 369
+   },
+   "title": "Sun Rising through Vapour",
+   "year": "before 1807"
+  },
+  "the-golden-bough": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 17,
+   "sortYear": 1834,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d4/%28Barcelona%29_The_Golden_Bough_-_Joseph_Mallord_William_Turner_-_Tate_Britain.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%28Barcelona%29_The_Golden_Bough_-_Joseph_Mallord_William_Turner_-_Tate_Britain.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/the-golden-bough/thumb.webp",
+    "w": 500,
+    "h": 314
+   },
+   "title": "The Golden Bough",
+   "year": "1834"
+  },
+  "the-fifth-plague-of-egypt": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 18,
+   "sortYear": 1800,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Joseph_Mallord_William_Turner_-_The_Fifth_Plague_of_Egypt_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Fifth_Plague_of_Egypt_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "biblical/apocalyptic",
+   "thumb": {
+    "path": "j-m-w-turner/the-fifth-plague-of-egypt/thumb.webp",
+    "w": 500,
+    "h": 330
+   },
+   "title": "The Fifth Plague of Egypt",
+   "year": "1800"
+  },
+  "dutch-boats-in-a-gale-the-bridgewater-sea-piece": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 19,
+   "sortYear": 1801,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/23/Joseph_Mallord_William_Turner_047.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_047.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/dutch-boats-in-a-gale-the-bridgewater-sea-piece/thumb.webp",
+    "w": 500,
+    "h": 364
+   },
+   "title": "Dutch Boats in a Gale ('The Bridgewater Sea Piece')",
+   "year": "1801"
+  },
+  "modern-rome-campo-vaccino": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 20,
+   "sortYear": 1839,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/JMW_Turner_-_Modern_Rome_-_Campo_Vacino.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:JMW_Turner_-_Modern_Rome_-_Campo_Vacino.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/modern-rome-campo-vaccino/thumb.webp",
+    "w": 500,
+    "h": 340
+   },
+   "title": "Modern Rome – Campo Vaccino",
+   "year": "1839"
+  },
+  "shade-and-darkness-the-evening-of-the-deluge": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 21,
+   "sortYear": 1843,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00531_10.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/N00531",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "biblical/apocalyptic",
+   "title": "Shade and Darkness – the Evening of the Deluge",
+   "year": "1843"
+  },
+  "the-burning-of-the-houses-of-lords-and-commons-16-october-1834-philadelphia": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 22,
+   "sortYear": 1835,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Joseph_Mallord_William_Turner%2C_English_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_October_16%2C_1834_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner%2C_English_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_October_16%2C_1834_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "j-m-w-turner/the-burning-of-the-houses-of-lords-and-commons-16-october-1834-philadelphia/thumb.webp",
+    "w": 500,
+    "h": 372
+   },
+   "title": "The Burning of the Houses of Lords and Commons, 16 October 1834",
+   "year": "1834–35"
+  },
+  "the-burning-of-the-houses-of-lords-and-commons-16-october-1834-cleveland": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 23,
+   "sortYear": 1835,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Joseph_Mallord_William_Turner_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_16_October_1834_-_1942.647_-_Cleveland_Museum_of_Art.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Burning_of_the_Houses_of_Lords_and_Commons%2C_16_October_1834_-_1942.647_-_Cleveland_Museum_of_Art.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "j-m-w-turner/the-burning-of-the-houses-of-lords-and-commons-16-october-1834-cleveland/thumb.webp",
+    "w": 500,
+    "h": 371
+   },
+   "title": "The Burning of the Houses of Lords and Commons, 16 October 1834",
+   "year": "1835"
+  },
+  "venice-from-the-porch-of-madonna-della-salute": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 24,
+   "sortYear": 1835,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Turner%2C_J._M._W._-_The_Grand_Canal_-_Venice.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner%2C_J._M._W._-_The_Grand_Canal_-_Venice.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/venice-from-the-porch-of-madonna-della-salute/thumb.webp",
+    "w": 500,
+    "h": 374
+   },
+   "title": "Venice, from the Porch of Madonna della Salute",
+   "year": "c. 1835"
+  },
+  "chichester-canal": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 25,
+   "sortYear": 1828,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f8/Chichester_Canal_%281828%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Chichester_Canal_%281828%29.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/chichester-canal/thumb.webp",
+    "w": 500,
+    "h": 242
+   },
+   "title": "Chichester Canal",
+   "year": "c. 1828"
+  },
+  "quillebeuf-at-the-mouth-of-the-seine": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 26,
+   "sortYear": 1833,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fa/Quillebeuf_Mouth_of_the_Seine_by_Joseph_Mallord_William_Turner.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Quillebeuf_Mouth_of_the_Seine_by_Joseph_Mallord_William_Turner.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/quillebeuf-at-the-mouth-of-the-seine/thumb.webp",
+    "w": 500,
+    "h": 365
+   },
+   "title": "Quillebeuf, at the Mouth of the Seine",
+   "year": "1833"
+  },
+  "childe-harolds-pilgrimage-italy": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 27,
+   "sortYear": 1832,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/35/Childe_harold.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Childe_harold.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/childe-harolds-pilgrimage-italy/thumb.webp",
+    "w": 500,
+    "h": 289
+   },
+   "title": "Childe Harold's Pilgrimage – Italy",
+   "year": "1832"
+  },
+  "ancient-rome-agrippina-landing-with-the-ashes-of-germanicus": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 28,
+   "sortYear": 1839,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Joseph_Mallord_William_Turner_-_Ancient_Rome%3B_Agrippina_Landing_with_the_Ashes_of_Germanicus_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Ancient_Rome%3B_Agrippina_Landing_with_the_Ashes_of_Germanicus_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "j-m-w-turner/ancient-rome-agrippina-landing-with-the-ashes-of-germanicus/thumb.webp",
+    "w": 500,
+    "h": 373
+   },
+   "title": "Ancient Rome; Agrippina Landing with the Ashes of Germanicus",
+   "year": "1839"
+  },
+  "rome-from-mount-aventine": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 29,
+   "sortYear": 1835,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Rome%2C_From_Mount_Aventine.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rome%2C_From_Mount_Aventine.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/rome-from-mount-aventine/thumb.webp",
+    "w": 500,
+    "h": 368
+   },
+   "title": "Rome, from Mount Aventine",
+   "year": "1835"
+  },
+  "regulus": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 30,
+   "sortYear": 1828,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Turner_-_Regulus%2C_1828%2C_reworked_1837%2C_N00519.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Regulus%2C_1828%2C_reworked_1837%2C_N00519.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "j-m-w-turner/regulus/thumb.webp",
+    "w": 500,
+    "h": 365
+   },
+   "title": "Regulus",
+   "year": "1828, reworked 1837"
+  },
+  "crossing-the-brook": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 31,
+   "sortYear": 1815,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/59/William_Turner_-_Crossing_the_Brook.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:William_Turner_-_Crossing_the_Brook.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/crossing-the-brook/thumb.webp",
+    "w": 420,
+    "h": 500
+   },
+   "title": "Crossing the Brook",
+   "year": "1815"
+  },
+  "the-decline-of-the-carthaginian-empire": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 32,
+   "sortYear": 1817,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00499_9.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/N00499",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "title": "The Decline of the Carthaginian Empire",
+   "year": "1817"
+  },
+  "rome-from-the-vatican": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 33,
+   "sortYear": 1820,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Joseph_Mallord_William_Turner_074.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_074.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/rome-from-the-vatican/thumb.webp",
+    "w": 500,
+    "h": 259
+   },
+   "title": "Rome, from the Vatican",
+   "year": "1820"
+  },
+  "apollo-and-python": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 34,
+   "sortYear": 1811,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/13/%28Barcelona%29_Apollo_and_Python_-_1811_-_William_Turner_-_Tate_Britain.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%28Barcelona%29_Apollo_and_Python_-_1811_-_William_Turner_-_Tate_Britain.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/apollo-and-python/thumb.webp",
+    "w": 500,
+    "h": 306
+   },
+   "title": "Apollo and Python",
+   "year": "1811"
+  },
+  "the-shipwreck": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 35,
+   "sortYear": 1805,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Joseph_Mallord_William_Turner_-_The_Shipwreck_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Shipwreck_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/the-shipwreck/thumb.webp",
+    "w": 500,
+    "h": 352
+   },
+   "title": "The Shipwreck",
+   "year": "1805"
+  },
+  "dolbadern-castle": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 36,
+   "sortYear": 1800,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Turner_-_Dolbadern_Castle%2C_1800%2C_031383.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Dolbadern_Castle%2C_1800%2C_031383.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "j-m-w-turner/dolbadern-castle/thumb.webp",
+    "w": 372,
+    "h": 500
+   },
+   "title": "Dolbadern Castle",
+   "year": "1800"
+  },
+  "whalers": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 37,
+   "sortYear": 1845,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2a/Whalers_MET_DP169567.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Whalers_MET_DP169567.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC0"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/whalers/thumb.webp",
+    "w": 500,
+    "h": 375
+   },
+   "title": "Whalers",
+   "year": "c. 1845"
+  },
+  "the-harbour-of-dieppe": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 38,
+   "sortYear": 1826,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Joseph_Mallord_William_Turner_-_The_Harbor_of_Dieppe_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Harbor_of_Dieppe_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/the-harbour-of-dieppe/thumb.webp",
+    "w": 500,
+    "h": 386
+   },
+   "title": "The Harbour of Dieppe",
+   "year": "1826"
+  },
+  "cologne-the-arrival-of-a-packet-boat-evening": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 39,
+   "sortYear": 1826,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Joseph_Mallord_William_Turner_-_Cologne%2C_the_Arrival_of_a_Packet_Boat_in_the_Evening_-_c_1826_-_The_Frick_Collection.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Cologne%2C_the_Arrival_of_a_Packet_Boat_in_the_Evening_-_c_1826_-_The_Frick_Collection.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC0"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/cologne-the-arrival-of-a-packet-boat-evening/thumb.webp",
+    "w": 500,
+    "h": 388
+   },
+   "title": "Cologne, the Arrival of a Packet-Boat: Evening",
+   "year": "1826"
+  },
+  "mortlake-terrace-early-summer-morning": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 40,
+   "sortYear": 1826,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Turner_Mortlake_Terrace_Early_Summer_Morning_1826.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_Mortlake_Terrace_Early_Summer_Morning_1826.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/mortlake-terrace-early-summer-morning/thumb.webp",
+    "w": 500,
+    "h": 377
+   },
+   "title": "Mortlake Terrace: Early Summer Morning",
+   "year": "1826"
+  },
+  "mortlake-terrace": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 41,
+   "sortYear": 1827,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Mortlake_Terrace_A11264.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Mortlake_Terrace_A11264.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/mortlake-terrace/thumb.webp",
+    "w": 500,
+    "h": 377
+   },
+   "title": "Mortlake Terrace",
+   "year": "1827"
+  },
+  "keelmen-heaving-in-coals-by-moonlight": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 42,
+   "sortYear": 1835,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/Joseph_Mallord_William_Turner_-_Keelmen_Heaving_in_Coals_by_Moonlight_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Keelmen_Heaving_in_Coals_by_Moonlight_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "j-m-w-turner/keelmen-heaving-in-coals-by-moonlight/thumb.webp",
+    "w": 500,
+    "h": 372
+   },
+   "title": "Keelmen Heaving in Coals by Moonlight",
+   "year": "1835"
+  },
+  "venice-the-dogana-and-san-giorgio-maggiore": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 43,
+   "sortYear": 1834,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Turner_-_Venice-The_Dogana_and_San_Giorgio_Maggiore.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Venice-The_Dogana_and_San_Giorgio_Maggiore.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/venice-the-dogana-and-san-giorgio-maggiore/thumb.webp",
+    "w": 500,
+    "h": 370
+   },
+   "title": "Venice: The Dogana and San Giorgio Maggiore",
+   "year": "1834"
+  },
+  "approach-to-venice": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 44,
+   "sortYear": 1844,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a8/Approach_to_Venice_A11470.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Approach_to_Venice_A11470.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/approach-to-venice/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Approach to Venice",
+   "year": "1844"
+  },
+  "staffa-fingals-cave": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 45,
+   "sortYear": 1832,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Joseph_Mallord_William_Turner_-_Staffa%2C_Fingal%27s_Cave_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Staffa%2C_Fingal%27s_Cave_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/staffa-fingals-cave/thumb.webp",
+    "w": 500,
+    "h": 370
+   },
+   "title": "Staffa, Fingal's Cave",
+   "year": "1832"
+  },
+  "dort-or-dordrecht-the-dort-packet-boat-from-rotterdam-becalmed": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 46,
+   "sortYear": 1818,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Joseph_Mallord_William_Turner_-_Dort_or_Dordrecht-_The_Dort_Packet-Boat_from_Rotterdam_Becalmed_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Dort_or_Dordrecht-_The_Dort_Packet-Boat_from_Rotterdam_Becalmed_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/dort-or-dordrecht-the-dort-packet-boat-from-rotterdam-becalmed/thumb.webp",
+    "w": 500,
+    "h": 334
+   },
+   "title": "Dort or Dordrecht: The Dort Packet-Boat from Rotterdam Becalmed",
+   "year": "1818"
+  },
+  "the-bay-of-baiae-with-apollo-and-the-sibyl": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 47,
+   "sortYear": 1823,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8b/Joseph_Mallord_William_Turner_-_The_Bay_of_Baiae%2C_with_Apollo_and_the_Sibyl_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Bay_of_Baiae%2C_with_Apollo_and_the_Sibyl_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/the-bay-of-baiae-with-apollo-and-the-sibyl/thumb.webp",
+    "w": 500,
+    "h": 306
+   },
+   "title": "The Bay of Baiae, with Apollo and the Sibyl",
+   "year": "1823"
+  },
+  "the-deluge": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 48,
+   "sortYear": 1805,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Turner-deluge.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner-deluge.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "biblical/apocalyptic",
+   "thumb": {
+    "path": "j-m-w-turner/the-deluge/thumb.webp",
+    "w": 500,
+    "h": 306
+   },
+   "title": "The Deluge",
+   "year": "c. 1805"
+  },
+  "the-field-of-waterloo": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 49,
+   "sortYear": 1818,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Field_of_Waterloo_-_NG500_-_Tate.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Field_of_Waterloo_-_NG500_-_Tate.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "j-m-w-turner/the-field-of-waterloo/thumb.webp",
+    "w": 500,
+    "h": 305
+   },
+   "title": "The Field of Waterloo",
+   "year": "1818"
+  },
+  "vision-of-medea": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 50,
+   "sortYear": 1828,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Joseph_Mallord_William_Turner_-_Vision_of_Medea%2C_1828.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Vision_of_Medea%2C_1828.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/vision-of-medea/thumb.webp",
+    "w": 500,
+    "h": 352
+   },
+   "title": "Vision of Medea",
+   "year": "1828"
+  },
+  "the-dogano-san-giorgio-citella-from-the-steps-of-the-europa": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 51,
+   "sortYear": 1842,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/91/Joseph_Mallord_William_Turner_-_The_Dogano%2C_San_Giorgio%2C_Citella%2C_from_the_Steps_of_the_Europa_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Dogano%2C_San_Giorgio%2C_Citella%2C_from_the_Steps_of_the_Europa_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/the-dogano-san-giorgio-citella-from-the-steps-of-the-europa/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "The Dogano, San Giorgio, Citella, from the Steps of the Europa",
+   "year": "1842"
+  },
+  "london-from-greenwich-park": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 52,
+   "sortYear": 1809,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f4/Joseph_Mallord_William_Turner_-_London_from_Greenwich_Park_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_London_from_Greenwich_Park_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/london-from-greenwich-park/thumb.webp",
+    "w": 500,
+    "h": 376
+   },
+   "title": "London from Greenwich Park",
+   "year": "1809"
+  },
+  "morning-amongst-the-coniston-fells-cumberland": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 53,
+   "sortYear": 1798,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/%28Barcelona%29_Morning_amongst_the_Coniston_Fells%2C_Cumberland_-_William_Turner_-_Tate_Britain.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%28Barcelona%29_Morning_amongst_the_Coniston_Fells%2C_Cumberland_-_William_Turner_-_Tate_Britain.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "j-m-w-turner/morning-amongst-the-coniston-fells-cumberland/thumb.webp",
+    "w": 363,
+    "h": 500
+   },
+   "title": "Morning amongst the Coniston Fells, Cumberland",
+   "year": "1798"
+  },
+  "bonneville-savoy": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 54,
+   "sortYear": 1803,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Joseph_Mallord_William_Turner_-_Bonneville%2C_Savoy_-_1985.97.FA_-_Dallas_Museum_of_Art.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Bonneville%2C_Savoy_-_1985.97.FA_-_Dallas_Museum_of_Art.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "j-m-w-turner/bonneville-savoy/thumb.webp",
+    "w": 500,
+    "h": 373
+   },
+   "title": "Bonneville, Savoy",
+   "year": "1803"
+  },
+  "venice-from-the-giudecca": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 55,
+   "sortYear": 1840,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Joseph_Mallord_William_Turner_094.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_094.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/venice-from-the-giudecca/thumb.webp",
+    "w": 500,
+    "h": 322
+   },
+   "title": "Venice from the Giudecca",
+   "year": "1840"
+  },
+  "the-campo-santo-venice": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 56,
+   "sortYear": 1842,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Joseph_Mallord_William_Turner_-_Campo_Santo_-_WGA23179.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Campo_Santo_-_WGA23179.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/the-campo-santo-venice/thumb.webp",
+    "w": 500,
+    "h": 333
+   },
+   "title": "The Campo Santo, Venice",
+   "year": "1842"
+  },
+  "bridge-of-sighs-ducal-palace-and-custom-house-venice-canaletti-painting": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 57,
+   "sortYear": 1833,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/William_Turner%2C_Bridge_of_Sighs%2C_Ducal_Palace_and_Custom-House.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:William_Turner%2C_Bridge_of_Sighs%2C_Ducal_Palace_and_Custom-House.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/bridge-of-sighs-ducal-palace-and-custom-house-venice-canaletti-painting/thumb.webp",
+    "w": 500,
+    "h": 302
+   },
+   "title": "Bridge of Sighs, Ducal Palace and Custom-House, Venice: Canaletti Painting",
+   "year": "1833"
+  },
+  "war-the-exile-and-the-rock-limpet": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 58,
+   "sortYear": 1842,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00529_10.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/N00529",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "title": "War. The Exile and the Rock Limpet",
+   "year": "1842"
+  },
+  "the-wreck-of-a-transport-ship": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 59,
+   "sortYear": 1810,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a0/Shipwreck_of_the_Minotaur_William_Turner.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Shipwreck_of_the_Minotaur_William_Turner.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/the-wreck-of-a-transport-ship/thumb.webp",
+    "w": 500,
+    "h": 357
+   },
+   "title": "The Wreck of a Transport Ship",
+   "year": "c. 1810"
+  },
+  "linlithgow-palace": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 60,
+   "sortYear": 1807,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Joseph_Mallord_William_Turner_-_Linlithgow_Palace_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Linlithgow_Palace_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/linlithgow-palace/thumb.webp",
+    "w": 500,
+    "h": 373
+   },
+   "title": "Linlithgow Palace",
+   "year": "c. 1807"
+  },
+  "juliet-and-her-nurse": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 61,
+   "sortYear": 1836,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/J._M._W._Turner_-_Juliet_and_her_Nurse_%281836%29_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:J._M._W._Turner_-_Juliet_and_her_Nurse_%281836%29_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/juliet-and-her-nurse/thumb.webp",
+    "w": 500,
+    "h": 361
+   },
+   "title": "Juliet and her Nurse",
+   "year": "1836"
+  },
+  "the-battle-of-trafalgar-as-seen-from-the-mizen-starboard-shrouds-of-the-victory": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 62,
+   "sortYear": 1807,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00480_10.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/N00480",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "title": "The Battle of Trafalgar, as Seen from the Mizen Starboard Shrouds of the Victory",
+   "year": "1806–08"
+  },
+  "the-departure-of-the-fleet": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 63,
+   "sortYear": 1850,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00554_9.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/N00554",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "title": "The Departure of the Fleet",
+   "year": "1850"
+  },
+  "the-tenth-plague-of-egypt": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 64,
+   "sortYear": 1802,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00470_9.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/N00470",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "biblical/apocalyptic",
+   "title": "The Tenth Plague of Egypt",
+   "year": "1802"
+  },
+  "dunstanburgh-castle-north-east-coast-of-northumberland": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 65,
+   "sortYear": 1798,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Turner_-_Dunstanburgh_Castle%2C_north-east_coast_of_Northumberland%2C_sunrise_after_a_squally_night%2C_1798%2C_p.313.3-1.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Dunstanburgh_Castle%2C_north-east_coast_of_Northumberland%2C_sunrise_after_a_squally_night%2C_1798%2C_p.313.3-1.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/dunstanburgh-castle-north-east-coast-of-northumberland/thumb.webp",
+    "w": 500,
+    "h": 372
+   },
+   "title": "Dunstanburgh Castle, North-East Coast of Northumberland",
+   "year": "1798"
+  },
+  "england-richmond-hill-on-the-prince-regents-birthday": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 66,
+   "sortYear": 1819,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Joseph_Mallord_William_Turner_-_England-_Richmond_Hill%2C_on_the_Prince_Regent%27s_Birthday_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_England-_Richmond_Hill%2C_on_the_Prince_Regent%27s_Birthday_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/england-richmond-hill-on-the-prince-regents-birthday/thumb.webp",
+    "w": 500,
+    "h": 267
+   },
+   "title": "England: Richmond Hill, on the Prince Regent's Birthday",
+   "year": "1819"
+  },
+  "the-evening-star": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 67,
+   "sortYear": 1830,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Joseph_Mallord_William_Turner_-_The_Evening_Star_%28c._1830%2C_National_Gallery%2C_London%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Evening_Star_%28c._1830%2C_National_Gallery%2C_London%29.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/the-evening-star/thumb.webp",
+    "w": 500,
+    "h": 372
+   },
+   "title": "The Evening Star",
+   "year": "c. 1830"
+  },
+  "forum-romanum-for-mr-soanes-museum": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 68,
+   "sortYear": 1826,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Joseph_Mallord_William_Turner_-_Forum_Romanum%2C_for_Mr_Soane%27s_Museum_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Forum_Romanum%2C_for_Mr_Soane%27s_Museum_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "architecture",
+   "thumb": {
+    "path": "j-m-w-turner/forum-romanum-for-mr-soanes-museum/thumb.webp",
+    "w": 500,
+    "h": 290
+   },
+   "title": "Forum Romanum, for Mr Soane's Museum",
+   "year": "1826"
+  },
+  "dido-and-aeneas": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 69,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00494_10.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/N00494",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "title": "Dido and Aeneas",
+   "year": "1814"
+  },
+  "boats-carrying-out-anchors-and-cables-to-dutch-men-of-war-in-1665": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 70,
+   "sortYear": 1804,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Joseph_Mallord_William_Turner_-_Boats_Carrying_Out_Anchors_to_the_Dutch_Men_of_War_-_2014.136.52_-_Corcoran_Gallery_of_Art.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Boats_Carrying_Out_Anchors_to_the_Dutch_Men_of_War_-_2014.136.52_-_Corcoran_Gallery_of_Art.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/boats-carrying-out-anchors-and-cables-to-dutch-men-of-war-in-1665/thumb.webp",
+    "w": 500,
+    "h": 392
+   },
+   "title": "Boats Carrying Out Anchors and Cables to Dutch Men of War, in 1665",
+   "year": "1804"
+  },
+  "east-cowes-castle-the-seat-of-j-nash-esq-the-regatta-starting-for-their-moorings": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 71,
+   "sortYear": 1828,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/04/0Turner%2C_Joseph_Mallord_William_-_East_Cowes_Castle.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:0Turner%2C_Joseph_Mallord_William_-_East_Cowes_Castle.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/east-cowes-castle-the-seat-of-j-nash-esq-the-regatta-starting-for-their-moorings/thumb.webp",
+    "w": 500,
+    "h": 376
+   },
+   "title": "East Cowes Castle, the Seat of J. Nash, Esq.; the Regatta Starting for their Moorings",
+   "year": "1828"
+  },
+  "the-prince-of-orange-william-iii-embarked-from-holland-and-landed-at-torbay": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 72,
+   "sortYear": 1832,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Prince_of_Orange%2C_William_III%2C_Embarked_from_Holland%2C_and_Landed_at_Torbay%2C_November_4th%2C_1688%2C_after_a_Stormy_Passage_-_N00369_-_National_Gallery.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_%281775-1851%29_-_The_Prince_of_Orange%2C_William_III%2C_Embarked_from_Holland%2C_and_Landed_at_Torbay%2C_November_4th%2C_1688%2C_after_a_Stormy_Passage_-_N00369_-_National_Gallery.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "j-m-w-turner/the-prince-of-orange-william-iii-embarked-from-holland-and-landed-at-torbay/thumb.webp",
+    "w": 500,
+    "h": 375
+   },
+   "title": "The Prince of Orange, William III, Embarked from Holland, and Landed at Torbay",
+   "year": "1832"
+  },
+  "venice-the-bridge-of-sighs": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 73,
+   "sortYear": 1840,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Joseph_Mallord_William_Turner_-_Venice%2C_the_Bridge_of_Sighs_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Venice%2C_the_Bridge_of_Sighs_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/venice-the-bridge-of-sighs/thumb.webp",
+    "w": 500,
+    "h": 334
+   },
+   "title": "Venice, the Bridge of Sighs",
+   "year": "1840"
+  },
+  "frosty-morning": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 74,
+   "sortYear": 1813,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00492_10.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/N00492",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "title": "Frosty Morning",
+   "year": "1813"
+  },
+  "the-wreck-buoy": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 75,
+   "sortYear": 1849,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Turner_-_The_Wreck_Buoy%2C_c.1849%2C_WAG_310.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_The_Wreck_Buoy%2C_c.1849%2C_WAG_310.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/the-wreck-buoy/thumb.webp",
+    "w": 500,
+    "h": 433
+   },
+   "title": "The Wreck Buoy",
+   "year": "c. 1807, reworked 1849"
+  },
+  "rockets-and-blue-lights-close-at-hand-to-warn-steam-boats-of-shoal-water": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 76,
+   "sortYear": 1840,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/J.M.W._Turner%27s_Rockets_and_Blue_Lights_%28Close_at_Hand%29_to_Warn_Steamboats_of_Shoal_Water.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:J.M.W._Turner%27s_Rockets_and_Blue_Lights_%28Close_at_Hand%29_to_Warn_Steamboats_of_Shoal_Water.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/rockets-and-blue-lights-close-at-hand-to-warn-steam-boats-of-shoal-water/thumb.webp",
+    "w": 500,
+    "h": 373
+   },
+   "title": "Rockets and Blue Lights (Close at Hand) to Warn Steam-Boats of Shoal-Water",
+   "year": "1840"
+  },
+  "port-ruysdael": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 77,
+   "sortYear": 1827,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Turner_-_Port_Rusdael.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner_-_Port_Rusdael.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/port-ruysdael/thumb.webp",
+    "w": 500,
+    "h": 370
+   },
+   "title": "Port Ruysdael",
+   "year": "1827"
+  },
+  "saltash-with-the-water-ferry-cornwall": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 78,
+   "sortYear": 1811,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ab/Saltash_with_the_Water_Ferry%2C_Cornwall_MET_DP169566.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Saltash_with_the_Water_Ferry%2C_Cornwall_MET_DP169566.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC0"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/saltash-with-the-water-ferry-cornwall/thumb.webp",
+    "w": 500,
+    "h": 378
+   },
+   "title": "Saltash with the Water Ferry, Cornwall",
+   "year": "1811"
+  },
+  "queen-mabs-cave": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 79,
+   "sortYear": 1846,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Turner%2C_Joseph_Mallord_William_-_Queen_Mab%27s_Cave_-_%C8%9Aa%C8%9Be_N00548_10.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner%2C_Joseph_Mallord_William_-_Queen_Mab%27s_Cave_-_%C8%9Aa%C8%9Be_N00548_10.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/queen-mabs-cave/thumb.webp",
+    "w": 500,
+    "h": 369
+   },
+   "title": "Queen Mab's Cave",
+   "year": "1846"
+  },
+  "the-fall-of-an-avalanche-in-the-grisons": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 80,
+   "sortYear": 1810,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/%28Barcelona%29_The_Fall_of_an_Avalanche_in_the_Grisons_-_William_Turner_-_Tate_Britain.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%28Barcelona%29_The_Fall_of_an_Avalanche_in_the_Grisons_-_William_Turner_-_Tate_Britain.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "j-m-w-turner/the-fall-of-an-avalanche-in-the-grisons/thumb.webp",
+    "w": 500,
+    "h": 371
+   },
+   "title": "The Fall of an Avalanche in the Grisons",
+   "year": "1810"
+  },
+  "the-fish-market-at-hastings-beach": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 81,
+   "sortYear": 1810,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Joseph_Mallord_William_Turner_-_The_Fish_Market_at_Hastings_Beach_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Fish_Market_at_Hastings_Beach_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/the-fish-market-at-hastings-beach/thumb.webp",
+    "w": 500,
+    "h": 371
+   },
+   "title": "The Fish Market at Hastings Beach",
+   "year": "1810"
+  },
+  "the-fountain-of-indolence": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 82,
+   "sortYear": 1834,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/Fountain_of_Indolence_by_J._M._W._Turner.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fountain_of_Indolence_by_J._M._W._Turner.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/the-fountain-of-indolence/thumb.webp",
+    "w": 500,
+    "h": 317
+   },
+   "title": "The Fountain of Indolence",
+   "year": "1834"
+  },
+  "the-sun-of-venice-going-to-sea": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 83,
+   "sortYear": 1843,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Joseph_Mallord_William_Turner_-_The_Sun_of_Venice_Going_to_Sea_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_The_Sun_of_Venice_Going_to_Sea_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/the-sun-of-venice-going-to-sea/thumb.webp",
+    "w": 500,
+    "h": 334
+   },
+   "title": "The Sun of Venice Going to Sea",
+   "year": "1843"
+  },
+  "the-angel-standing-in-the-sun": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 84,
+   "sortYear": 1846,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1d/William_Turner-_The_Angel%2C_Standing_in_the_Sun.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:William_Turner-_The_Angel%2C_Standing_in_the_Sun.JPG",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "biblical/apocalyptic",
+   "thumb": {
+    "path": "j-m-w-turner/the-angel-standing-in-the-sun/thumb.webp",
+    "w": 500,
+    "h": 500
+   },
+   "title": "The Angel Standing in the Sun",
+   "year": "1846"
+  },
+  "caligulas-palace-and-bridge": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 85,
+   "sortYear": 1831,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Joseph_Mallord_William_Turner_-_Caligula%27s_Palace_and_Bridge_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Caligula%27s_Palace_and_Bridge_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "j-m-w-turner/caligulas-palace-and-bridge/thumb.webp",
+    "w": 500,
+    "h": 278
+   },
+   "title": "Caligula's Palace and Bridge",
+   "year": "1831"
+  },
+  "glaucus-and-scylla": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 86,
+   "sortYear": 1841,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Joseph_Mallord_William_Turner_-_Glaucus_and_Scylla_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Glaucus_and_Scylla_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/glaucus-and-scylla/thumb.webp",
+    "w": 493,
+    "h": 500
+   },
+   "title": "Glaucus and Scylla",
+   "year": "1841"
+  },
+  "ostend": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 87,
+   "sortYear": 1844,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Joseph_Mallord_William_Turner_Ostende_1844.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_Ostende_1844.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/ostend/thumb.webp",
+    "w": 500,
+    "h": 376
+   },
+   "title": "Ostend",
+   "year": "1844"
+  },
+  "wreckers-coast-of-northumberland-with-a-steam-boat-assisting-a-ship-off-shore": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 88,
+   "sortYear": 1834,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Joseph_Mallord_William_Turner_-_Wreckers_--_Coast_of_Northumberland%2C_with_a_Steam-Boat_Assisting_a_Ship_off_Shore_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Wreckers_--_Coast_of_Northumberland%2C_with_a_Steam-Boat_Assisting_a_Ship_off_Shore_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/wreckers-coast-of-northumberland-with-a-steam-boat-assisting-a-ship-off-shore/thumb.webp",
+    "w": 500,
+    "h": 370
+   },
+   "title": "Wreckers – Coast of Northumberland, with a Steam-Boat Assisting a Ship off Shore",
+   "year": "1834"
+  },
+  "a-disaster-at-sea": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 89,
+   "sortYear": 1835,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Joseph_Mallord_William_Turner_-_A_Disaster_at_Sea_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_A_Disaster_at_Sea_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/a-disaster-at-sea/thumb.webp",
+    "w": 500,
+    "h": 381
+   },
+   "title": "A Disaster at Sea",
+   "year": "c. 1835"
+  },
+  "rough-sea-with-wreckage": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 90,
+   "sortYear": 1842,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/ff/William_Turner_-_Rough_Sea_with_Wreckage.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:William_Turner_-_Rough_Sea_with_Wreckage.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/rough-sea-with-wreckage/thumb.webp",
+    "w": 500,
+    "h": 368
+   },
+   "title": "Rough Sea with Wreckage",
+   "year": "c. 1840–45"
+  },
+  "yacht-approaching-the-coast": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 91,
+   "sortYear": 1842,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Joseph_Mallord_William_Turner_-_Yacht_Approaching_the_Coast.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Yacht_Approaching_the_Coast.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "j-m-w-turner/yacht-approaching-the-coast/thumb.webp",
+    "w": 500,
+    "h": 357
+   },
+   "title": "Yacht Approaching the Coast",
+   "year": "c. 1840–45"
+  },
+  "the-lake-petworth-sunset-fighting-bucks": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 92,
+   "sortYear": 1829,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/T/T03/T03883_10.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/T03883",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "title": "The Lake, Petworth: Sunset, Fighting Bucks",
+   "year": "c. 1829"
+  },
+  "petworth-park-tillington-church-in-the-distance": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 93,
+   "sortYear": 1828,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00559_10.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/N00559",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "title": "Petworth Park: Tillington Church in the Distance",
+   "year": "c. 1828"
+  },
+  "lake-avernus-aeneas-and-the-cumaean-sibyl": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 94,
+   "sortYear": 1814,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/68/Joseph_Mallord_William_Turner_-_Lake_Avernus-_Aeneas_and_the_Cumaean_Sybil_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Lake_Avernus-_Aeneas_and_the_Cumaean_Sybil_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/lake-avernus-aeneas-and-the-cumaean-sibyl/thumb.webp",
+    "w": 500,
+    "h": 367
+   },
+   "title": "Lake Avernus: Aeneas and the Cumaean Sibyl",
+   "year": "1814–15"
+  },
+  "landscape-with-a-river-and-a-bay-in-the-distance": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 95,
+   "sortYear": 1837,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Fran%C3%A7oise_Foliot_-_Turner_-_Paysage_avec_une_rivi%C3%A8re_et_une_baie_dans_le_lointain.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fran%C3%A7oise_Foliot_-_Turner_-_Paysage_avec_une_rivi%C3%A8re_et_une_baie_dans_le_lointain.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC BY-SA 4.0",
+    "credit": "Françoise Foliot",
+    "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0/"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/landscape-with-a-river-and-a-bay-in-the-distance/thumb.webp",
+    "w": 500,
+    "h": 372
+   },
+   "title": "Landscape with a River and a Bay in the Distance",
+   "year": "c. 1835–40"
+  },
+  "high-street-oxford": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 96,
+   "sortYear": 1810,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/High_Street%2C_Oxford_%28painting%29%2C_by_Turner_%281810%29_crop.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:High_Street%2C_Oxford_%28painting%29%2C_by_Turner_%281810%29_crop.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "j-m-w-turner/high-street-oxford/thumb.webp",
+    "w": 500,
+    "h": 338
+   },
+   "title": "High Street, Oxford",
+   "year": "1810"
+  },
+  "raby-castle-the-seat-of-the-earl-of-darlington": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 97,
+   "sortYear": 1817,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Joseph_Mallord_William_Turner_-_Raby_Castle%2C_the_Seat_of_the_Earl_of_Darlington_-_Walters_3741.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Raby_Castle%2C_the_Seat_of_the_Earl_of_Darlington_-_Walters_3741.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/raby-castle-the-seat-of-the-earl-of-darlington/thumb.webp",
+    "w": 500,
+    "h": 333
+   },
+   "title": "Raby Castle, the Seat of the Earl of Darlington",
+   "year": "1817"
+  },
+  "the-goddess-of-discord-choosing-the-apple-of-contention-in-the-garden-of-the-hesperides": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 98,
+   "sortYear": 1806,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Turner%2C_Joseph_Mallord_William_-_The_Goddess_of_Discord_Choosing_the_Apple_of_Contention_in_the_Garden_of_the_Hesperides_-_c._1806.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Turner%2C_Joseph_Mallord_William_-_The_Goddess_of_Discord_Choosing_the_Apple_of_Contention_in_the_Garden_of_the_Hesperides_-_c._1806.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "literary/mythological",
+   "thumb": {
+    "path": "j-m-w-turner/the-goddess-of-discord-choosing-the-apple-of-contention-in-the-garden-of-the-hesperides/thumb.webp",
+    "w": 500,
+    "h": 354
+   },
+   "title": "The Goddess of Discord Choosing the Apple of Contention in the Garden of the Hesperides",
+   "year": "1806"
+  },
+  "the-fall-of-the-rhine-at-schaffhausen": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 99,
+   "sortYear": 1806,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Joseph_Mallord_William_Turner_-_Fall_of_the_Rhine_at_Schaffhausen_-_13.2723_-_Museum_of_Fine_Arts.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Joseph_Mallord_William_Turner_-_Fall_of_the_Rhine_at_Schaffhausen_-_13.2723_-_Museum_of_Fine_Arts.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "j-m-w-turner/the-fall-of-the-rhine-at-schaffhausen/thumb.webp",
+    "w": 500,
+    "h": 308
+   },
+   "title": "The Fall of the Rhine at Schaffhausen",
+   "year": "1806"
+  },
+  "whalers-boiling-blubber-entangled-in-flaw-ice-endeavouring-to-extricate-themselves": {
+   "addedAt": "2026-12-15",
+   "attribution": "by",
+   "rank": 100,
+   "sortYear": 1846,
+   "source": {
+    "imageUrl": "https://media.tate.org.uk/art/images/work/N/N00/N00547_10.jpg",
+    "pageUrl": "https://www.tate.org.uk/art/artworks/N00547",
+    "site": "Tate",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "title": "Whalers (Boiling Blubber) Entangled in Flaw Ice, Endeavouring to Extricate Themselves",
+   "year": "1846"
+  }
+ }
+}

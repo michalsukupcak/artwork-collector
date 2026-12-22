@@ -1,0 +1,334 @@
+{
+ "artist": {
+  "born": 1829,
+  "cover": "venice-the-grand-canal-in-the-moonlight",
+  "died": 1908,
+  "factsChecked": true,
+  "links": [
+   {
+    "label": "Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Karl_Heilmayer"
+   },
+   {
+    "label": "RKD",
+    "url": "https://rkd.nl/artists/37094"
+   },
+   {
+    "label": "Munich Academy register",
+    "url": "https://matrikel.adbk.de/matrikel/mb_1841-1884/jahr_1843/matrikel-00171"
+   }
+  ],
+  "movements": [
+   "Munich School"
+  ],
+  "name": "Karl Heilmayer",
+  "nationality": "German",
+  "sortName": "Heilmayer",
+  "status": "browsing",
+  "summary": {
+   "life": "Karl Heilmayer was born in Munich on 5 March 1829, the son of Emil Heilmayr, an actor at the Bavarian court theatre who also painted landscapes. He enrolled at the Munich Academy of Fine Arts in November 1843 but soon left and taught himself, learning mostly outdoors on study trips through Upper Bavaria, South Tyrol and Italy, and later through Belgium, France and northern Germany. He spent his working life in Munich and showed his pictures at exhibitions there and in Berlin, Dresden and Vienna; reference books list works by him in museums in Munich, Dresden and Vienna. He died in his home city on 18 May 1908, aged 79.",
+   "style": "Heilmayer was a painter of mood rather than topography: lakes and coasts veiled in mist, rivers under a full moon, and above all Venice at night, with gondolas and sailing barges silhouetted against moonlit water and the domes of the lagoon city on the horizon. He bathed Rome, Florence and Lake Garda in the same soft, glowing light, and painted Bavarian views such as the Inn valley below the Wendelstein in clear daylight. His output ranges from small oils on panel to canvases nearly a metre wide. Little studied today, he is known mainly through the art market, where his best pictures now fetch high prices; his record, at Dorotheum in 2019, was over €20,000."
+  }
+ },
+ "works": {
+  "venice-the-grand-canal-in-the-moonlight": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 1,
+   "sortYear": 1892,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Karl_Heilmayer_-_Venice%2C_the_Grand_Canal_in_the_Moonlight.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Venice,_the_Grand_Canal_in_the_Moonlight.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "karl-heilmayer/venice-the-grand-canal-in-the-moonlight/thumb.webp",
+    "w": 500,
+    "h": 348
+   },
+   "title": "Venice, the Grand Canal in the Moonlight",
+   "year": "1892"
+  },
+  "venice-a-moonlit-night-in-the-bacino": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Venedig, eine Mondnacht im Bacino",
+   "rank": 2,
+   "sortYear": 1900,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/32/Karl_Heilmayer_Eine_Mondnacht_im_Bacino.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_Eine_Mondnacht_im_Bacino.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "karl-heilmayer/venice-a-moonlit-night-in-the-bacino/thumb.webp",
+    "w": 500,
+    "h": 367
+   },
+   "title": "Venice, a Moonlit Night in the Bacino",
+   "year": "1900"
+  },
+  "venice-by-moonlight-1873": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Venedig bei Mondschein",
+   "rank": 3,
+   "sortYear": 1873,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Karl_Heilmayer_Venedig_bei_Mondschein_1873.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_Venedig_bei_Mondschein_1873.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "karl-heilmayer/venice-by-moonlight-1873/thumb.webp",
+    "w": 500,
+    "h": 282
+   },
+   "title": "Venice by Moonlight",
+   "year": "1873"
+  },
+  "view-across-the-inn-valley-to-the-wendelstein": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Blick übers Innthal auf Wendelstein",
+   "rank": 4,
+   "sortYear": 1892,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Karl_Heilmayer_Blick_%C3%BCbers_Innthal_auf_Wendelstein_1892.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_Blick_%C3%BCbers_Innthal_auf_Wendelstein_1892.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "karl-heilmayer/view-across-the-inn-valley-to-the-wendelstein/thumb.webp",
+    "w": 500,
+    "h": 354
+   },
+   "title": "View across the Inn Valley to the Wendelstein",
+   "year": "1892"
+  },
+  "roman-scene": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 5,
+   "sortYear": 1891,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Karl_Heilmayer_-_Roman_Scene.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Roman_Scene.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "karl-heilmayer/roman-scene/thumb.webp",
+    "w": 500,
+    "h": 365
+   },
+   "title": "Roman Scene",
+   "year": "1891"
+  },
+  "a-morning-in-florence": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Ein Morgen in Florenz",
+   "rank": 6,
+   "sortYear": 1856,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Karl_Heilmayer_Ein_Morgen_in_Florenz_1856.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_Ein_Morgen_in_Florenz_1856.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "karl-heilmayer/a-morning-in-florence/thumb.webp",
+    "w": 500,
+    "h": 326
+   },
+   "title": "A Morning in Florence",
+   "year": "1856"
+  },
+  "gathering-mussels-in-the-venetian-lagoon": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 7,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/49/Karl_Heilmayer_-_Gathering_Mussels_in_the_Venetian_Lagoon.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Gathering_Mussels_in_the_Venetian_Lagoon.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "karl-heilmayer/gathering-mussels-in-the-venetian-lagoon/thumb.webp",
+    "w": 500,
+    "h": 310
+   },
+   "title": "Gathering Mussels in the Venetian Lagoon",
+   "year": "unknown"
+  },
+  "scene-with-gondola-and-fishing-boats": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "rank": 8,
+   "sortYear": 1877,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0f/Karl_Heilmayer_-_Scene_with_gondola_and_fishing_boats_-_1877.png",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Scene_with_gondola_and_fishing_boats_-_1877.png",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "karl-heilmayer/scene-with-gondola-and-fishing-boats/thumb.webp",
+    "w": 500,
+    "h": 309
+   },
+   "title": "Scene with Gondola and Fishing Boats",
+   "year": "1877"
+  },
+  "coastal-landscape-by-full-moon": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Küstenlandschaft bei Vollmond",
+   "rank": 9,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/28/Karl_Heilmayer_K%C3%BCstenlandschaft_bei_Vollmond.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_K%C3%BCstenlandschaft_bei_Vollmond.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "karl-heilmayer/coastal-landscape-by-full-moon/thumb.webp",
+    "w": 500,
+    "h": 359
+   },
+   "title": "Coastal Landscape by Full Moon",
+   "year": "unknown"
+  },
+  "full-moon-over-the-coast": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Vollmond über der Küste",
+   "rank": 10,
+   "sortYear": 1868,
+   "source": {
+    "imageUrl": "https://www.auktionshaus-stahl.de/ressourcen/auktionen_bilder/368/111158_0_karl-heilmayer-vollmond-ueber-der-kueste.jpg",
+    "pageUrl": "https://www.auktionshaus-stahl.de/en/article/111158-karl-heilmayer-vollmond-ueber-der-kueste",
+    "site": "Auktionshaus Stahl",
+    "licence": "unconfirmed"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "title": "Full Moon over the Coast",
+   "year": "1868"
+  },
+  "romantic-river-landscape-by-full-moon": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Romantische Flusslandschaft bei Vollmond",
+   "rank": 11,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Karl_Heilmayer_-_Romantische_Flusslandschaft_bei_Vollmond.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Romantische_Flusslandschaft_bei_Vollmond.JPG",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "karl-heilmayer/romantic-river-landscape-by-full-moon/thumb.webp",
+    "w": 500,
+    "h": 394
+   },
+   "title": "Romantic River Landscape by Full Moon",
+   "year": "unknown"
+  },
+  "zenoburg-near-merano": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Zenoburg bei Meran",
+   "rank": 12,
+   "sortYear": 1900,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a7/Heilmayer_Zenoburg_bei_Meran.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heilmayer_Zenoburg_bei_Meran.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "karl-heilmayer/zenoburg-near-merano/thumb.webp",
+    "w": 500,
+    "h": 384
+   },
+   "title": "Zenoburg near Merano",
+   "year": "c. 1900"
+  },
+  "mountain-lake-in-mist": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Bergsee im Nebel",
+   "rank": 13,
+   "sortYear": 1880,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Karl_Heilmayer_-_Bergsee_im_Nebel.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Karl_Heilmayer_-_Bergsee_im_Nebel.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "karl-heilmayer/mountain-lake-in-mist/thumb.webp",
+    "w": 500,
+    "h": 295
+   },
+   "title": "Mountain Lake in Mist",
+   "year": "unknown"
+  },
+  "lake-garda-near-torbole": {
+   "addedAt": "2026-12-16",
+   "attribution": "by",
+   "originalTitle": "Gardasee bei Torbole",
+   "rank": 14,
+   "sortYear": 1900,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/54/Heilmayer_Gardasee_bei_Torbole_1900.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Heilmayer_Gardasee_bei_Torbole_1900.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "karl-heilmayer/lake-garda-near-torbole/thumb.webp",
+    "w": 500,
+    "h": 387
+   },
+   "title": "Lake Garda near Torbole",
+   "year": "1900"
+  }
+ }
+}

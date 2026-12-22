@@ -1,0 +1,2143 @@
+{
+ "artist": {
+  "born": 1826,
+  "cover": "the-heart-of-the-andes",
+  "died": 1900,
+  "factsChecked": true,
+  "links": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Frederic_Edwin_Church"
+   },
+   {
+    "label": "The Met",
+    "url": "https://www.metmuseum.org/en/essays/frederic-edwin-church-1826-1900"
+   },
+   {
+    "label": "Olana",
+    "url": "https://olana.org/about-frederic-church/"
+   },
+   {
+    "label": "List of paintings (Wikipedia)",
+    "url": "https://en.wikipedia.org/wiki/List_of_paintings_by_Frederic_Edwin_Church"
+   }
+  ],
+  "movements": [
+   "Hudson River School",
+   "Romanticism"
+  ],
+  "name": "Frederic Edwin Church",
+  "nationality": "American",
+  "sortName": "Church",
+  "status": "browsing",
+  "summary": {
+   "life": "Frederic Edwin Church was born in Hartford, Connecticut, on 4 May 1826, into a prosperous family. At eighteen he became a pupil of Thomas Cole in Catskill, and by 1849 he was a full member of the National Academy of Design. Inspired by the writings of Alexander von Humboldt, he travelled to Colombia and Ecuador in 1853 and again to Ecuador in 1857, then to the icebergs off Newfoundland and Labrador in 1859. Crowds paid to see his largest canvases shown singly. After two of his children died of diphtheria in 1865 he went to Jamaica, and later toured Europe and the Near East. From the 1870s he put much of his energy into Olana, his Persian-style house above the Hudson, as arthritis slowed his painting. He died in New York on 7 April 1900.",
+   "style": "Church painted nature on a grand scale and in minute detail. He made quick pencil and oil sketches outdoors, then combined them in the studio into wide panoramas where every leaf and rock seems observed, yet the whole view is invented. Volcanoes, waterfalls, icebergs, auroras and blazing sunsets were his great subjects, and light carries the feeling. Unlike his teacher Cole he seldom spelled out a moral, though crosses, rainbows and glowing skies hint at faith and at national hopes, most openly during the Civil War. He was among the most celebrated American painters of the 1850s and 1860s, but was nearly forgotten by the time he died. Interest returned in the 1960s, and he is now seen as a central figure of the Hudson River School."
+  }
+ },
+ "works": {
+  "the-heart-of-the-andes": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 1,
+   "sortYear": 1859,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/78/Church_Heart_of_the_Andes.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Church_Heart_of_the_Andes.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/the-heart-of-the-andes/thumb.webp",
+    "w": 500,
+    "h": 273
+   },
+   "title": "The Heart of the Andes",
+   "year": "1859"
+  },
+  "niagara": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 2,
+   "sortYear": 1857,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Frederic_church_-_niagara_falls.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_church_-_niagara_falls.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/niagara/thumb.webp",
+    "w": 500,
+    "h": 233
+   },
+   "title": "Niagara",
+   "year": "1857"
+  },
+  "the-icebergs": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 3,
+   "sortYear": 1861,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/The_Icebergs_%28Frederic_Edwin_Church%29%2C_1861_%28color%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Icebergs_(Frederic_Edwin_Church),_1861_(color).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "frederic-edwin-church/the-icebergs/thumb.webp",
+    "w": 500,
+    "h": 283
+   },
+   "title": "The Icebergs",
+   "year": "1861"
+  },
+  "twilight-in-the-wilderness": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 4,
+   "sortYear": 1860,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/Twilight_in_the_Wilderness_by_Frederic_Edwin_Church_%283%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Twilight_in_the_Wilderness_by_Frederic_Edwin_Church_(3).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/twilight-in-the-wilderness/thumb.webp",
+    "w": 500,
+    "h": 311
+   },
+   "title": "Twilight in the Wilderness",
+   "year": "1860"
+  },
+  "cotopaxi-1862": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 5,
+   "sortYear": 1862,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/60/Cotopaxi_church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cotopaxi_church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "volcano",
+   "thumb": {
+    "path": "frederic-edwin-church/cotopaxi-1862/thumb.webp",
+    "w": 500,
+    "h": 283
+   },
+   "title": "Cotopaxi",
+   "year": "1862"
+  },
+  "aurora-borealis": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 6,
+   "sortYear": 1865,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Frederic_Edwin_Church_-_Aurora_Borealis_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Aurora_Borealis_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "frederic-edwin-church/aurora-borealis/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "Aurora Borealis",
+   "year": "1865"
+  },
+  "rainy-season-in-the-tropics": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 7,
+   "sortYear": 1866,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8f/Frederic_Edwin_Church_-_Rainy_Season_in_the_Tropics_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Rainy_Season_in_the_Tropics_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/rainy-season-in-the-tropics/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Rainy Season in the Tropics",
+   "year": "1866"
+  },
+  "the-parthenon": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 8,
+   "sortYear": 1871,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b3/The_Parthenon_MET_DT1540.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Parthenon_MET_DT1540.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC0"
+   },
+   "status": "browsing",
+   "subject": "architecture",
+   "thumb": {
+    "path": "frederic-edwin-church/the-parthenon/thumb.webp",
+    "w": 500,
+    "h": 305
+   },
+   "title": "The Parthenon",
+   "year": "1871"
+  },
+  "niagara-falls-from-the-american-side": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 9,
+   "sortYear": 1867,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Frederic_Edwin_Church_-_Niagara_Falls%2C_from_the_American_Side_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Niagara_Falls,_from_the_American_Side_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/niagara-falls-from-the-american-side/thumb.webp",
+    "w": 440,
+    "h": 500
+   },
+   "title": "Niagara Falls, from the American Side",
+   "year": "1867"
+  },
+  "el-rio-de-luz": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 10,
+   "sortYear": 1877,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/39/El_Rio_de_Luz_%28The_River_of_Light%29_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:El_Rio_de_Luz_(The_River_of_Light)_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/el-rio-de-luz/thumb.webp",
+    "w": 500,
+    "h": 320
+   },
+   "title": "El Rio de Luz (The River of Light)",
+   "year": "1877"
+  },
+  "our-banner-in-the-sky": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 11,
+   "sortYear": 1861,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/Our_Banner_in_the_Sky_by_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Our_Banner_in_the_Sky_by_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/our-banner-in-the-sky/thumb.webp",
+    "w": 500,
+    "h": 327
+   },
+   "title": "Our Banner in the Sky",
+   "year": "1861"
+  },
+  "the-andes-of-ecuador": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 12,
+   "sortYear": 1855,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Frederic_Edwin_Church%2C_The_Andes_of_Ecuador%2C_c._1855%2C_HAA.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church,_The_Andes_of_Ecuador,_c._1855,_HAA.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/the-andes-of-ecuador/thumb.webp",
+    "w": 500,
+    "h": 314
+   },
+   "title": "The Andes of Ecuador",
+   "year": "1855"
+  },
+  "jerusalem-from-the-mount-of-olives": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 13,
+   "sortYear": 1870,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/90/Frederic_Edwin_Church_-_Jerusalem_from_the_Mount_of_Olives_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Jerusalem_from_the_Mount_of_Olives_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "city view",
+   "thumb": {
+    "path": "frederic-edwin-church/jerusalem-from-the-mount-of-olives/thumb.webp",
+    "w": 500,
+    "h": 321
+   },
+   "title": "Jerusalem from the Mount of Olives",
+   "year": "1870"
+  },
+  "el-khasne-petra": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 14,
+   "sortYear": 1874,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/eb/El_Khasne_Petra.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:El_Khasne_Petra.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "architecture",
+   "thumb": {
+    "path": "frederic-edwin-church/el-khasne-petra/thumb.webp",
+    "w": 397,
+    "h": 500
+   },
+   "title": "El Khasné, Petra",
+   "year": "1874"
+  },
+  "the-aegean-sea": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 15,
+   "sortYear": 1877,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/The_Aegean_Sea_MET_DT331219.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Aegean_Sea_MET_DT331219.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC0"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/the-aegean-sea/thumb.webp",
+    "w": 500,
+    "h": 326
+   },
+   "title": "The Aegean Sea",
+   "year": "c. 1877"
+  },
+  "chimborazo": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 16,
+   "sortYear": 1864,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1c/Frederic_Church_Chimborazo.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Church_Chimborazo.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/chimborazo/thumb.webp",
+    "w": 500,
+    "h": 280
+   },
+   "title": "Chimborazo",
+   "year": "1864"
+  },
+  "vale-of-st-thomas-jamaica": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 17,
+   "sortYear": 1867,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ec/Frederic_Edwin_Church_-_Vale_of_St_Thomas%2C_Jamaica.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Vale_of_St_Thomas,_Jamaica.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/vale-of-st-thomas-jamaica/thumb.webp",
+    "w": 500,
+    "h": 285
+   },
+   "title": "Vale of St. Thomas, Jamaica",
+   "year": "1867"
+  },
+  "the-meteor-of-1860": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 18,
+   "sortYear": 1860,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/The_Meteor_of_1860.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Meteor_of_1860.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC0"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "frederic-edwin-church/the-meteor-of-1860/thumb.webp",
+    "w": 500,
+    "h": 284
+   },
+   "title": "The Meteor of 1860",
+   "year": "c. 1860–61"
+  },
+  "hooker-and-company": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 19,
+   "sortYear": 1846,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Hooker_and_Company_Frederic_Edwin_Church.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hooker_and_Company_Frederic_Edwin_Church.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "history",
+   "thumb": {
+    "path": "frederic-edwin-church/hooker-and-company/thumb.webp",
+    "w": 500,
+    "h": 333
+   },
+   "title": "Hooker and Company Journeying through the Wilderness from Plymouth to Hartford, in 1636",
+   "year": "1846"
+  },
+  "new-england-scenery": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 20,
+   "sortYear": 1851,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Frederick_Edwin_Church%2C_New_England_Scenery_%281851%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederick_Edwin_Church,_New_England_Scenery_(1851).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/new-england-scenery/thumb.webp",
+    "w": 500,
+    "h": 338
+   },
+   "title": "New England Scenery",
+   "year": "1851"
+  },
+  "west-rock-new-haven": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 21,
+   "sortYear": 1849,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/West_Rock%2C_New_Haven_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:West_Rock,_New_Haven_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/west-rock-new-haven/thumb.webp",
+    "w": 500,
+    "h": 337
+   },
+   "title": "West Rock, New Haven",
+   "year": "1849"
+  },
+  "tamaca-palms": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 22,
+   "sortYear": 1854,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/57/Tamaca_Palms_by_Frederic_Edwin_Church%2C_1854_-_Corcoran_Gallery_of_Art_-_DSC01132.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Tamaca_Palms_by_Frederic_Edwin_Church,_1854_-_Corcoran_Gallery_of_Art_-_DSC01132.JPG",
+    "site": "Wikimedia Commons",
+    "licence": "CC0"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/tamaca-palms/thumb.webp",
+    "w": 500,
+    "h": 367
+   },
+   "title": "Tamaca Palms",
+   "year": "1854"
+  },
+  "syria-by-the-sea": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 23,
+   "sortYear": 1873,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Syria_by_the_Sea_Frederic_Edwin_Church_1873.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Syria_by_the_Sea_Frederic_Edwin_Church_1873.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/syria-by-the-sea/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Syria by the Sea",
+   "year": "1873"
+  },
+  "mount-ktaadn": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 24,
+   "sortYear": 1853,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/86/Mt_Ktaadn_by_Frederic_Edwin_Church_1853.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Mt_Ktaadn_by_Frederic_Edwin_Church_1853.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/mount-ktaadn/thumb.webp",
+    "w": 500,
+    "h": 328
+   },
+   "title": "Mount Ktaadn",
+   "year": "1853"
+  },
+  "the-falls-of-the-tequendama": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 25,
+   "sortYear": 1854,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Frederic_Edwin_Church_-_The_Falls_of_the_Tequendama_near_Bogota%2C_New_Granada_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_The_Falls_of_the_Tequendama_near_Bogota,_New_Granada_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/the-falls-of-the-tequendama/thumb.webp",
+    "w": 402,
+    "h": 500
+   },
+   "title": "The Falls of the Tequendama near Bogotá, New Granada",
+   "year": "1854"
+  },
+  "the-natural-bridge-virginia": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 26,
+   "sortYear": 1852,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/Frederic_Edwin_Church_-_The_Natural_Bridge%2C_Virginia.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_The_Natural_Bridge,_Virginia.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/the-natural-bridge-virginia/thumb.webp",
+    "w": 408,
+    "h": 500
+   },
+   "title": "The Natural Bridge, Virginia",
+   "year": "1852"
+  },
+  "to-the-memory-of-cole": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 27,
+   "sortYear": 1848,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Frederic_Edwin_Church_-_To_the_Memory_of_Cole.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_To_the_Memory_of_Cole.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/to-the-memory-of-cole/thumb.webp",
+    "w": 500,
+    "h": 337
+   },
+   "title": "To the Memory of Cole",
+   "year": "1848"
+  },
+  "above-the-clouds-at-sunrise": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 28,
+   "sortYear": 1849,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Above_the_Clouds_at_Sunrise_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Above_the_Clouds_at_Sunrise_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/above-the-clouds-at-sunrise/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Above the Clouds at Sunrise",
+   "year": "1849"
+  },
+  "beacon-off-mount-desert-island": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 29,
+   "sortYear": 1851,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Beacon%2C_off_Mount_Desert_Island_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Beacon,_off_Mount_Desert_Island_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "frederic-edwin-church/beacon-off-mount-desert-island/thumb.webp",
+    "w": 500,
+    "h": 339
+   },
+   "title": "Beacon, off Mount Desert Island",
+   "year": "1851"
+  },
+  "tropical-scenery": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 30,
+   "sortYear": 1873,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Frederic_Edwin_Church_-_Tropical_Scenery_-_Google_Art_Project.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Tropical_Scenery_-_Google_Art_Project.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/tropical-scenery/thumb.webp",
+    "w": 500,
+    "h": 329
+   },
+   "title": "Tropical Scenery",
+   "year": "1873"
+  },
+  "cayambe-new-york": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 31,
+   "sortYear": 1858,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Cayambe_by_Frederic_Edwin_Church%2C_New_York_Historical_Society.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cayambe_by_Frederic_Edwin_Church,_New_York_Historical_Society.JPG",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/cayambe-new-york/thumb.webp",
+    "w": 500,
+    "h": 307
+   },
+   "title": "Cayambe",
+   "year": "1858"
+  },
+  "cayambe-boston": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 32,
+   "sortYear": 1858,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Frederic_Edwin_Church_-_Cayambe_-_47.1237_-_Museum_of_Fine_Arts.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Cayambe_-_47.1237_-_Museum_of_Fine_Arts.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/cayambe-boston/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "Cayambe",
+   "year": "1858"
+  },
+  "cotopaxi-1855-washington": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 33,
+   "sortYear": 1855,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Cotopaxi_%281855_with_house%29_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Cotopaxi_(1855_with_house)_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/cotopaxi-1855-washington/thumb.webp",
+    "w": 500,
+    "h": 330
+   },
+   "title": "Cotopaxi",
+   "year": "1855"
+  },
+  "cotopaxi-1855-houston": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 34,
+   "sortYear": 1855,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/99/Frederic_Edwin_Church_-_Cotopaxi_-_74.58_-_Museum_of_Fine_Arts.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Cotopaxi_-_74.58_-_Museum_of_Fine_Arts.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/cotopaxi-1855-houston/thumb.webp",
+    "w": 500,
+    "h": 322
+   },
+   "title": "Cotopaxi",
+   "year": "1855"
+  },
+  "view-of-cotopaxi-1857": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 35,
+   "sortYear": 1857,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Frederic_Edwin_Church_-_View_of_Cotopaxi_-_1919.753_-_Art_Institute_of_Chicago.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_View_of_Cotopaxi_-_1919.753_-_Art_Institute_of_Chicago.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/view-of-cotopaxi-1857/thumb.webp",
+    "w": 500,
+    "h": 335
+   },
+   "title": "View of Cotopaxi",
+   "year": "1857"
+  },
+  "view-of-cotopaxi-1867": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 36,
+   "sortYear": 1867,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/81/View_of_Cotopaxi_by_Frederic_Edwin_Church_1867.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:View_of_Cotopaxi_by_Frederic_Edwin_Church_1867.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/view-of-cotopaxi-1867/thumb.webp",
+    "w": 500,
+    "h": 297
+   },
+   "title": "View of Cotopaxi",
+   "year": "1867"
+  },
+  "home-by-the-lake": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 37,
+   "sortYear": 1852,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Frederic_Edwin_Church_-_Home_by_the_Lake_%281852%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Home_by_the_Lake_(1852).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/home-by-the-lake/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Home by the Lake",
+   "year": "1852"
+  },
+  "a-country-home": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 38,
+   "sortYear": 1854,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/A_Country_Home_Frederic_Edwin_Church_HQ.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:A_Country_Home_Frederic_Edwin_Church_HQ.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/a-country-home/thumb.webp",
+    "w": 500,
+    "h": 314
+   },
+   "title": "A Country Home",
+   "year": "1854"
+  },
+  "grand-manan-island-bay-of-fundy": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 39,
+   "sortYear": 1852,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Grand_Manan_Island%2C_Bay_of_Fundy.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Grand_Manan_Island,_Bay_of_Fundy.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "frederic-edwin-church/grand-manan-island-bay-of-fundy/thumb.webp",
+    "w": 500,
+    "h": 335
+   },
+   "title": "Grand Manan Island, Bay of Fundy",
+   "year": "1852"
+  },
+  "storm-in-the-mountains": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 40,
+   "sortYear": 1847,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bd/Frederic_Edwin_Church_-_Storm_in_the_Mountains_2.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Storm_in_the_Mountains_2.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/storm-in-the-mountains/thumb.webp",
+    "w": 413,
+    "h": 500
+   },
+   "title": "Storm in the Mountains",
+   "year": "1847"
+  },
+  "the-iceberg-1891": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 41,
+   "sortYear": 1891,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Frederic_Edwin_Church_-_Der_Eisberg_-_1891.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Der_Eisberg_-_1891.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "frederic-edwin-church/the-iceberg-1891/thumb.webp",
+    "w": 500,
+    "h": 327
+   },
+   "title": "The Iceberg",
+   "year": "1891"
+  },
+  "the-iceberg-1875": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 42,
+   "sortYear": 1875,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/The_Iceberg.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Iceberg.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "frederic-edwin-church/the-iceberg-1875/thumb.webp",
+    "w": 500,
+    "h": 407
+   },
+   "title": "The Iceberg",
+   "year": "c. 1875"
+  },
+  "twilight-short-arbiter": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 43,
+   "sortYear": 1850,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/48/Frederic_Edwin_Church_-_Twilight%2C_Short_Arbiter_%27Twixt_Day_and_Night_%28Sunset%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Twilight,_Short_Arbiter_%27Twixt_Day_and_Night_(Sunset).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/twilight-short-arbiter/thumb.webp",
+    "w": 500,
+    "h": 325
+   },
+   "title": "Twilight, \"Short Arbiter 'Twixt Day and Night\"",
+   "year": "1850"
+  },
+  "cross-in-the-wilderness": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 44,
+   "sortYear": 1857,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Frederic_Edwin_Church_-_Cross_in_the_Wilderness.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Cross_in_the_Wilderness.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/cross-in-the-wilderness/thumb.webp",
+    "w": 500,
+    "h": 334
+   },
+   "title": "Cross in the Wilderness",
+   "year": "1857"
+  },
+  "pichincha": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 45,
+   "sortYear": 1867,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Pichincha_%281867%29_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pichincha_(1867)_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/pichincha/thumb.webp",
+    "w": 500,
+    "h": 319
+   },
+   "title": "Pichincha",
+   "year": "1867"
+  },
+  "morning-in-the-tropics": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 46,
+   "sortYear": 1858,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Frederick_Edwin_Church_-_Morning_in_the_Tropics_-_Walters_37147.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederick_Edwin_Church_-_Morning_in_the_Tropics_-_Walters_37147.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/morning-in-the-tropics/thumb.webp",
+    "w": 500,
+    "h": 285
+   },
+   "title": "Morning in the Tropics",
+   "year": "c. 1858"
+  },
+  "the-monastery-of-san-pedro": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 47,
+   "sortYear": 1879,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/Frederic_Edwin_Church_-_The_Monastery_of_San_Pedro.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_The_Monastery_of_San_Pedro.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/the-monastery-of-san-pedro/thumb.webp",
+    "w": 500,
+    "h": 321
+   },
+   "title": "The Monastery of San Pedro",
+   "year": "1879"
+  },
+  "the-wreck": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 48,
+   "sortYear": 1852,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/The_Wreck_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Wreck_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "frederic-edwin-church/the-wreck/thumb.webp",
+    "w": 500,
+    "h": 324
+   },
+   "title": "The Wreck",
+   "year": "1852"
+  },
+  "mount-katahdin-from-millinocket-camp": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 49,
+   "sortYear": 1895,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c0/Frederic_Edwin_Church_-_Mount_Katahdin_from_Millinocket_Camp.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Mount_Katahdin_from_Millinocket_Camp.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/mount-katahdin-from-millinocket-camp/thumb.webp",
+    "w": 500,
+    "h": 311
+   },
+   "title": "Mount Katahdin from Millinocket Camp",
+   "year": "1895"
+  },
+  "south-american-landscape-1856": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 50,
+   "sortYear": 1856,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Frederic_Edwin_Church_-_South_American_landscape.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_South_American_landscape.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/south-american-landscape-1856/thumb.webp",
+    "w": 500,
+    "h": 330
+   },
+   "title": "South American Landscape",
+   "year": "1856"
+  },
+  "otter-creek-mount-desert": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 51,
+   "sortYear": 1850,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Otter_Creek_Mt_Desert_by_Frederic_Edwin_Church_1850.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Otter_Creek_Mt_Desert_by_Frederic_Edwin_Church_1850.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/otter-creek-mount-desert/thumb.webp",
+    "w": 492,
+    "h": 349
+   },
+   "title": "Otter Creek, Mount Desert",
+   "year": "1850"
+  },
+  "twilight-mount-desert-island-maine": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 52,
+   "sortYear": 1865,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Frederic_Edwin_Church_-_Twilight%2C_Mount_Desert_Island%2C_Maine.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Twilight,_Mount_Desert_Island,_Maine.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/twilight-mount-desert-island-maine/thumb.webp",
+    "w": 500,
+    "h": 319
+   },
+   "title": "Twilight, Mount Desert Island, Maine",
+   "year": "1865"
+  },
+  "sierra-nevada-de-santa-marta": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 53,
+   "sortYear": 1883,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Frederic_Edwin_Church_-_Sierra_Nevada_de_Santa_Marta.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Sierra_Nevada_de_Santa_Marta.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/sierra-nevada-de-santa-marta/thumb.webp",
+    "w": 500,
+    "h": 335
+   },
+   "title": "Sierra Nevada de Santa Marta",
+   "year": "1883"
+  },
+  "view-of-quebec": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 54,
+   "sortYear": 1846,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/1846_Church_View_of_Quebec.png",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1846_Church_View_of_Quebec.png",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/view-of-quebec/thumb.webp",
+    "w": 500,
+    "h": 364
+   },
+   "title": "View of Quebec",
+   "year": "1846"
+  },
+  "the-charter-oak-at-hartford": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 55,
+   "sortYear": 1846,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2b/Charter_Oak_FEChurch.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Charter_Oak_FEChurch.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/the-charter-oak-at-hartford/thumb.webp",
+    "w": 500,
+    "h": 357
+   },
+   "title": "The Charter Oak at Hartford",
+   "year": "c. 1846"
+  },
+  "passing-shower-in-the-tropics": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 56,
+   "sortYear": 1872,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c9/1872%2C_Church%2C_Frederic_Edwin%2C_Passing_Shower_in_the_Tropics.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1872,_Church,_Frederic_Edwin,_Passing_Shower_in_the_Tropics.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/passing-shower-in-the-tropics/thumb.webp",
+    "w": 500,
+    "h": 299
+   },
+   "title": "Passing Shower in the Tropics",
+   "year": "1872"
+  },
+  "morning-in-the-tropics-1872": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "originalTitle": "Amanecer en el trópico",
+   "rank": 57,
+   "sortYear": 1872,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Frederic_Edwin_Church_-_Amanecer_en_el_tr%C3%B3pico.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Amanecer_en_el_tr%C3%B3pico.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/morning-in-the-tropics-1872/thumb.webp",
+    "w": 500,
+    "h": 308
+   },
+   "title": "Morning in the Tropics",
+   "year": "1872"
+  },
+  "newport-mountain-mount-desert": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 58,
+   "sortYear": 1851,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/27/ChurchFredericEdwinNewportMountain.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:ChurchFredericEdwinNewportMountain.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "frederic-edwin-church/newport-mountain-mount-desert/thumb.webp",
+    "w": 500,
+    "h": 335
+   },
+   "title": "Newport Mountain, Mount Desert",
+   "year": "1851"
+  },
+  "fog-off-mount-desert": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 59,
+   "sortYear": 1850,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Fog_off_Mount_Desert_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Fog_off_Mount_Desert_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "frederic-edwin-church/fog-off-mount-desert/thumb.webp",
+    "w": 500,
+    "h": 381
+   },
+   "title": "Fog off Mount Desert",
+   "year": "1850"
+  },
+  "cotopaxi-reading": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 60,
+   "sortYear": 1862,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Frederic_Edwin_Church_-_Cotopaxi_-_1929.32.1_-_Reading_Public_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Cotopaxi_-_1929.32.1_-_Reading_Public_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "volcano",
+   "thumb": {
+    "path": "frederic-edwin-church/cotopaxi-reading/thumb.webp",
+    "w": 500,
+    "h": 290
+   },
+   "title": "Cotopaxi",
+   "year": "1862"
+  },
+  "autumn-1875": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 61,
+   "sortYear": 1875,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Frederic_Edwin_Church_-_Autumn.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Autumn.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/autumn-1875/thumb.webp",
+    "w": 500,
+    "h": 310
+   },
+   "title": "Autumn",
+   "year": "1875"
+  },
+  "sunset": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 62,
+   "sortYear": 1856,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Frederic_Edwin_Church_-_Sunset_1856.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Sunset_1856.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/sunset/thumb.webp",
+    "w": 500,
+    "h": 334
+   },
+   "title": "Sunset",
+   "year": "1856"
+  },
+  "niagara-falls-horseshoe-falls": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 63,
+   "sortYear": 1844,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Frederic_Edwin_Church_-_Niagara_Falls_%28Horseshoe_Falls%29_%28c_1844%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Niagara_Falls_(Horseshoe_Falls)_(c_1844).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/niagara-falls-horseshoe-falls/thumb.webp",
+    "w": 500,
+    "h": 463
+   },
+   "title": "Niagara Falls (Horseshoe Falls)",
+   "year": "c. 1844"
+  },
+  "view-from-olana-in-the-snow": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 64,
+   "sortYear": 1873,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9b/Frederic_Edwin_Church_-_View_from_Olana_in_the_Snow.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_View_from_Olana_in_the_Snow.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "winter",
+   "thumb": {
+    "path": "frederic-edwin-church/view-from-olana-in-the-snow/thumb.webp",
+    "w": 500,
+    "h": 316
+   },
+   "title": "View from Olana in the Snow",
+   "year": "c. 1870–75"
+  },
+  "clouds-over-olana": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 65,
+   "sortYear": 1872,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f2/Clouds_over_Olana_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Clouds_over_Olana_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/clouds-over-olana/thumb.webp",
+    "w": 500,
+    "h": 358
+   },
+   "title": "Clouds over Olana",
+   "year": "1872"
+  },
+  "abandoned-skiff": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 66,
+   "sortYear": 1850,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/Frederic_Edwin_Church%2C_Abandoned_boat.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church,_Abandoned_boat.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "frederic-edwin-church/abandoned-skiff/thumb.webp",
+    "w": 500,
+    "h": 314
+   },
+   "title": "Abandoned Skiff",
+   "year": "1850"
+  },
+  "chimborazo-volcano": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 67,
+   "sortYear": 1884,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Chimborazo_Volcano_by_Frederic_Edwin_Church_1884.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Chimborazo_Volcano_by_Frederic_Edwin_Church_1884.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/chimborazo-volcano/thumb.webp",
+    "w": 500,
+    "h": 349
+   },
+   "title": "Chimborazo Volcano",
+   "year": "1884"
+  },
+  "moonrise": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 68,
+   "sortYear": 1889,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ea/Moonrise_Frederic_Edwin_Church_1889.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Moonrise_Frederic_Edwin_Church_1889.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "nocturne",
+   "thumb": {
+    "path": "frederic-edwin-church/moonrise/thumb.webp",
+    "w": 500,
+    "h": 354
+   },
+   "title": "Moonrise",
+   "year": "1889"
+  },
+  "al-ayn-the-fountain": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 69,
+   "sortYear": 1882,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/Al_Ayn_Frederic_Edwin_Church_1882.jpeg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Al_Ayn_Frederic_Edwin_Church_1882.jpeg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/al-ayn-the-fountain/thumb.webp",
+    "w": 500,
+    "h": 333
+   },
+   "title": "Al Ayn (The Fountain)",
+   "year": "1882"
+  },
+  "morning-looking-east-over-the-hudson-valley": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 70,
+   "sortYear": 1848,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/42/Morning%2C_Looking_East_over_the_Hudson_Valley_from_Catskill_Mountains.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Morning,_Looking_East_over_the_Hudson_Valley_from_Catskill_Mountains.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/morning-looking-east-over-the-hudson-valley/thumb.webp",
+    "w": 500,
+    "h": 378
+   },
+   "title": "Morning, Looking East over the Hudson Valley from the Catskill Mountains",
+   "year": "1848"
+  },
+  "moses-viewing-the-promised-land": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 71,
+   "sortYear": 1846,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Moses_Viewing_the_Promised_Land_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Moses_Viewing_the_Promised_Land_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "biblical/apocalyptic",
+   "thumb": {
+    "path": "frederic-edwin-church/moses-viewing-the-promised-land/thumb.webp",
+    "w": 500,
+    "h": 394
+   },
+   "title": "Moses Viewing the Promised Land",
+   "year": "1846"
+  },
+  "in-the-tropics": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 72,
+   "sortYear": 1856,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Frederic_Edwin_Church_-_In_the_Tropics.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_In_the_Tropics.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/in-the-tropics/thumb.webp",
+    "w": 500,
+    "h": 318
+   },
+   "title": "In the Tropics",
+   "year": "1856"
+  },
+  "view-on-the-magdalena-river": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 73,
+   "sortYear": 1857,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Frederic_Edwin_Church_-_View_on_the_Magdalena_River_%281857%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_View_on_the_Magdalena_River_(1857).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/view-on-the-magdalena-river/thumb.webp",
+    "w": 500,
+    "h": 332
+   },
+   "title": "View on the Magdalena River",
+   "year": "1857"
+  },
+  "la-magdalena": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 74,
+   "sortYear": 1854,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/La_Magdalena_aka_Scene_on_the_Magdalena_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:La_Magdalena_aka_Scene_on_the_Magdalena_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/la-magdalena/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "La Magdalena (Scene on the Magdalena)",
+   "year": "1854"
+  },
+  "the-cordilleras-sunrise": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 75,
+   "sortYear": 1854,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Frederic_Church_-_The_Cordilleras%2C_Sunrise.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Church_-_The_Cordilleras,_Sunrise.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/the-cordilleras-sunrise/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "The Cordilleras: Sunrise",
+   "year": "1854"
+  },
+  "twilight-in-the-catskills": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 76,
+   "sortYear": 1849,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c5/%27Twilight_in_the_Catskills%27_by_Frederic_Edwin_Church%2C_High_Museum.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%27Twilight_in_the_Catskills%27_by_Frederic_Edwin_Church,_High_Museum.JPG",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/twilight-in-the-catskills/thumb.webp",
+    "w": 500,
+    "h": 293
+   },
+   "title": "Twilight in the Catskills",
+   "year": "1849"
+  },
+  "a-passing-storm": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 77,
+   "sortYear": 1849,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Frederic_Edwin_Church_-_A_Passing_Storm_-_48.415_-_Museum_of_Fine_Arts.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_A_Passing_Storm_-_48.415_-_Museum_of_Fine_Arts.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/a-passing-storm/thumb.webp",
+    "w": 431,
+    "h": 500
+   },
+   "title": "A Passing Storm",
+   "year": "1849"
+  },
+  "lower-falls-rochester": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 78,
+   "sortYear": 1849,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Frederick_Edwin_Church%2C_Lower_Falls%2C_Rochester_%281849%29.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederick_Edwin_Church,_Lower_Falls,_Rochester_(1849).jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/lower-falls-rochester/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Lower Falls, Rochester",
+   "year": "1849"
+  },
+  "mountain-landscape": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 79,
+   "sortYear": 1849,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/75/Mountain_Landscape_by_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Mountain_Landscape_by_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "mountain",
+   "thumb": {
+    "path": "frederic-edwin-church/mountain-landscape/thumb.webp",
+    "w": 500,
+    "h": 351
+   },
+   "title": "Mountain Landscape",
+   "year": "c. 1849"
+  },
+  "rutland-falls-vermont": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 80,
+   "sortYear": 1848,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b2/Rutland_Falls%2C_VT_by_Frederic_Edwin_Church%2C_1848.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Rutland_Falls,_VT_by_Frederic_Edwin_Church,_1848.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/rutland-falls-vermont/thumb.webp",
+    "w": 500,
+    "h": 333
+   },
+   "title": "Rutland Falls, Vermont",
+   "year": "1848"
+  },
+  "july-sunset": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 81,
+   "sortYear": 1847,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f7/July_Sunset%2C_Berkshire_County%2C_Massachusetts.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:July_Sunset,_Berkshire_County,_Massachusetts.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/july-sunset/thumb.webp",
+    "w": 500,
+    "h": 355
+   },
+   "title": "July Sunset, Berkshire County, Massachusetts",
+   "year": "1847"
+  },
+  "autumn-in-north-america": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 82,
+   "sortYear": 1856,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/92/Autumn_in_North_America_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Autumn_in_North_America_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/autumn-in-north-america/thumb.webp",
+    "w": 500,
+    "h": 334
+   },
+   "title": "Autumn in North America",
+   "year": "1856"
+  },
+  "tropical-landscape": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 83,
+   "sortYear": 1855,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/97/Frederic_Edwin_Church_-_Tropical_Landscape.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Tropical_Landscape.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/tropical-landscape/thumb.webp",
+    "w": 500,
+    "h": 337
+   },
+   "title": "Tropical Landscape",
+   "year": "c. 1855"
+  },
+  "syria-ruins-by-the-sea": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 84,
+   "sortYear": 1873,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ca/Frederic_Edwin_Church_-_Syria%2C_Ruins_by_the_Sea_-_1922.157.1_-_Reading_Public_Museum.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederic_Edwin_Church_-_Syria,_Ruins_by_the_Sea_-_1922.157.1_-_Reading_Public_Museum.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/syria-ruins-by-the-sea/thumb.webp",
+    "w": 500,
+    "h": 302
+   },
+   "title": "Syria: Ruins by the Sea",
+   "year": "1873–74"
+  },
+  "springtime-in-the-levant": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 85,
+   "sortYear": 1879,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Springtime_in_the_Levant_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Springtime_in_the_Levant_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/springtime-in-the-levant/thumb.webp",
+    "w": 500,
+    "h": 311
+   },
+   "title": "Springtime in the Levant",
+   "year": "1879"
+  },
+  "syrian-landscape": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 86,
+   "sortYear": 1873,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b4/Syrian_Landscape_%281873%29_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Syrian_Landscape_(1873)_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/syrian-landscape/thumb.webp",
+    "w": 500,
+    "h": 349
+   },
+   "title": "Syrian Landscape",
+   "year": "1873"
+  },
+  "camp-fire-in-the-maine-wilderness": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 87,
+   "sortYear": 1855,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/33/Camp_Fire_in_the_Maine_Wilderness_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Camp_Fire_in_the_Maine_Wilderness_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/camp-fire-in-the-maine-wilderness/thumb.webp",
+    "w": 500,
+    "h": 339
+   },
+   "title": "Camp Fire in the Maine Wilderness",
+   "year": "1851–59"
+  },
+  "coast-scene": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 88,
+   "sortYear": 1852,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/09/Coast_Scene_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Coast_Scene_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "frederic-edwin-church/coast-scene/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "Coast Scene",
+   "year": "1852"
+  },
+  "landscape-in-the-adirondacks": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 89,
+   "sortYear": 1878,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ae/Landscape_in_the_Adirondacks_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Landscape_in_the_Adirondacks_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/landscape-in-the-adirondacks/thumb.webp",
+    "w": 500,
+    "h": 299
+   },
+   "title": "Landscape in the Adirondacks",
+   "year": "1878"
+  },
+  "oosisoak": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 90,
+   "sortYear": 1861,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/73/Oosisoak_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Oosisoak_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "portrait",
+   "thumb": {
+    "path": "frederic-edwin-church/oosisoak/thumb.webp",
+    "w": 368,
+    "h": 500
+   },
+   "title": "Oosisoak",
+   "year": "c. 1861"
+  },
+  "marine-sunset": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 91,
+   "sortYear": 1881,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Marine%E2%80%94Sunset_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Marine%E2%80%94Sunset_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "marine",
+   "thumb": {
+    "path": "frederic-edwin-church/marine-sunset/thumb.webp",
+    "w": 500,
+    "h": 356
+   },
+   "title": "Marine: Sunset",
+   "year": "1881–82"
+  },
+  "the-urn-tomb-petra": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 92,
+   "sortYear": 1868,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ac/The_Urn_Tomb%2C_Silk_Tomb._and_Corinthian_Tomb%2C_Petra_by_Frederic_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:The_Urn_Tomb,_Silk_Tomb._and_Corinthian_Tomb,_Petra_by_Frederic_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "architecture",
+   "thumb": {
+    "path": "frederic-edwin-church/the-urn-tomb-petra/thumb.webp",
+    "w": 500,
+    "h": 335
+   },
+   "title": "The Urn Tomb, Silk Tomb and Corinthian Tomb, Petra",
+   "year": "1868"
+  },
+  "twilight-sunset": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 93,
+   "sortYear": 1856,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/db/Twilight_%28Sunset%29_by_Frederic_E._Church%2C_1856%2C_oil_on_canvas_-_Albany_Institute_of_History_and_Art_-_DSC08132.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Twilight_(Sunset)_by_Frederic_E._Church,_1856,_oil_on_canvas_-_Albany_Institute_of_History_and_Art_-_DSC08132.JPG",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/twilight-sunset/thumb.webp",
+    "w": 500,
+    "h": 336
+   },
+   "title": "Twilight (Sunset)",
+   "year": "1856"
+  },
+  "twilight-1858": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 94,
+   "sortYear": 1858,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2d/Twilight_by_Frederick_Edwin_Church%2C_1858%2C_oil_on_canvas_mounted_on_hardboard_panel_-_De_Young_Museum_-_DSC00930.JPG",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Twilight_by_Frederick_Edwin_Church,_1858,_oil_on_canvas_mounted_on_hardboard_panel_-_De_Young_Museum_-_DSC00930.JPG",
+    "site": "Wikimedia Commons",
+    "licence": "CC0"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/twilight-1858/thumb.webp",
+    "w": 500,
+    "h": 330
+   },
+   "title": "Twilight",
+   "year": "1858"
+  },
+  "view-of-the-hudson-river-valley-from-olana": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 95,
+   "sortYear": 1867,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/%27View_of_the_Hudson_River_Valley_from_Olana%27_by_Frederic_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%27View_of_the_Hudson_River_Valley_from_Olana%27_by_Frederic_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/view-of-the-hudson-river-valley-from-olana/thumb.webp",
+    "w": 500,
+    "h": 305
+   },
+   "title": "View of the Hudson River Valley from Olana",
+   "year": "1867"
+  },
+  "autumn-1853": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 96,
+   "sortYear": 1853,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/Autumn_on_the_Hudson_Frederic_Edwin_Church.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Autumn_on_the_Hudson_Frederic_Edwin_Church.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/autumn-1853/thumb.webp",
+    "w": 500,
+    "h": 330
+   },
+   "title": "Autumn (Autumn on the Hudson)",
+   "year": "1853"
+  },
+  "a-passing-shower": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 97,
+   "sortYear": 1860,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Frederick_edwin_church%2C_tempesta_che_passa%2C_1860.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Frederick_edwin_church,_tempesta_che_passa,_1860.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "CC BY 3.0",
+    "credit": "Sailko",
+    "licenceUrl": "https://creativecommons.org/licenses/by/3.0/"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/a-passing-shower/thumb.webp",
+    "w": 500,
+    "h": 284
+   },
+   "title": "A Passing Shower",
+   "year": "1860"
+  },
+  "home-by-the-lake-new-york": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 98,
+   "sortYear": 1852,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Home_by_the_Lake_by_Frederic_Edwin_Church%2C_1852.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Home_by_the_Lake_by_Frederic_Edwin_Church,_1852.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/home-by-the-lake-new-york/thumb.webp",
+    "w": 500,
+    "h": 335
+   },
+   "title": "Home by the Lake",
+   "year": "1852"
+  },
+  "south-american-landscape-1857": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 99,
+   "sortYear": 1857,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/SOUTH_AMERICAN_LANDSCAPE.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:SOUTH_AMERICAN_LANDSCAPE.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/south-american-landscape-1857/thumb.webp",
+    "w": 500,
+    "h": 333
+   },
+   "title": "South American Landscape",
+   "year": "1857"
+  },
+  "south-american-landscape-currier": {
+   "addedAt": "2026-12-21",
+   "attribution": "by",
+   "rank": 100,
+   "sortYear": 1856,
+   "source": {
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/South_American_Landscape%2C_by_Frederic_Edwin_Church%2C_1856%2C_oil_on_canvas_-_Currier_Museum_of_Art_-_Manchester%2C_NH_-_DSC07493.jpg",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:South_American_Landscape,_by_Frederic_Edwin_Church,_1856,_oil_on_canvas_-_Currier_Museum_of_Art_-_Manchester,_NH_-_DSC07493.jpg",
+    "site": "Wikimedia Commons",
+    "licence": "Public domain"
+   },
+   "status": "browsing",
+   "subject": "landscape",
+   "thumb": {
+    "path": "frederic-edwin-church/south-american-landscape-currier/thumb.webp",
+    "w": 500,
+    "h": 331
+   },
+   "title": "South American Landscape",
+   "year": "1856"
+  }
+ }
+}

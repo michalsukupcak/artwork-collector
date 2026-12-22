@@ -1,0 +1,547 @@
+{
+ "artist": {
+  "slug": "ernst-ferdinand-oehme",
+  "name": "Ernst Ferdinand Oehme",
+  "sortName": "Oehme",
+  "born": 1797,
+  "died": 1855,
+  "nationality": "German",
+  "movements": [
+   "Romanticism"
+  ],
+  "summary": {
+   "life": "Ernst Ferdinand Oehme was born in Dresden on 23 April 1797, the son of an excise collector. He trained as a teacher and worked as a clerk's assistant at a city gate while teaching himself to paint. In 1819 he entered the Dresden Academy as a pupil of Johan Christian Dahl, who brought him into the circle of Caspar David Friedrich. His Cathedral in Winter made his name there in 1821. The Saxon crown prince then paid for three years in Italy, where he became a lifelong friend of Ludwig Richter. Back home from 1825, he painted Saxon castles and landscapes for the prince and for private collectors, taught drawing from 1842 and became court painter in 1846. He died in Dresden on 10 April 1855.",
+   "style": "Oehme's early pictures are close to Friedrich: monks in fog, snowbound churches, lone figures under a moonlit sky, all still and faintly religious. What sets him apart is a taste for real places. Scharfenberg, Colditz, Hohnstein and Meissen are recognisable buildings, given their mood by weather, dusk or a lit window. From the 1830s the symbolism fades. The light grows warmer, the brushwork more descriptive, and mills, oaks and villagers take over from ruins and pilgrims, partly under the influence of Richter. Snow scenes, though, run through his whole career, from the cathedral of 1821 to Meissen in 1854. Only 124 of his paintings and oil studies are recorded, along with some 200 drawings and watercolours."
+  },
+  "links": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Ernst_Ferdinand_Oehme"
+   },
+   {
+    "label": "Wikipedia (German)",
+    "url": "https://de.wikipedia.org/wiki/Ernst_Ferdinand_Oehme"
+   },
+   {
+    "label": "Deutsche Biographie",
+    "url": "https://www.deutsche-biographie.de/sfz72904.html"
+   },
+   {
+    "label": "Milwaukee Art Museum",
+    "url": "https://blog.mam.org/2012/12/19/from-the-collection-meissen-in-winter-by-ernst-ferdinand-oehme/"
+   }
+  ],
+  "factsChecked": true,
+  "birthPlace": "Dresden",
+  "deathPlace": "Dresden",
+  "factNotes": [
+   "Death: 10 April 1855 per NDB, lex.dk and Wikipedia; the older ADB says 10 September 1855.",
+   "NDB counts 124 paintings and oil studies and about 200 drawings and watercolours."
+  ],
+  "leftOut": [
+   "Watercolours and drawings: Mountain Chapel in Winter (1850, Dresden), Children on the Ice, the ink versions of Cathedral/Cloister in Winter, cloud study (Basel).",
+   "Mill in the Plauen Ground (1830, auctioned): no fetchable picture. Autumn Evening in the Great Enclosure, Dresden: black-and-white photo only.",
+   "Sketch of a Small Stream (oil sketch)."
+  ],
+  "workNotes": [
+   "The Gulf of Naples (Weimar): only photo has a reflection at upper left; undated.",
+   "The Entrance to Scharfenberg Castle is oil on paper (Dresden Kupferstich-Kabinett); undated. The Bastei Bridge (Christie's) is undated.",
+   "sortYear is an estimate for the three undated works.",
+   "Frames cropped off in the thumbnails of Meissen in Winter, The Greifensteine and Naudersberg Castle; the source files show them framed."
+  ]
+ },
+ "works": [
+  {
+   "id": "ernst-ferdinand-oehme/cathedral-in-winter",
+   "title": "Cathedral in Winter",
+   "originalTitle": "Dom im Winter",
+   "attribution": "by",
+   "rank": 1,
+   "year": "1821",
+   "sortYear": 1821,
+   "subject": "winter",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Cathedral_in_Winter_-_WGA16631.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c8/Ernst_Ferdinand_Oehme_-_Cathedral_in_Winter_-_WGA16631.jpg",
+    "width": 1000,
+    "height": 1294
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/procession-in-the-fog",
+   "title": "Procession in the Fog",
+   "originalTitle": "Prozession im Nebel",
+   "attribution": "by",
+   "rank": 2,
+   "year": "1828",
+   "sortYear": 1828,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Procession_in_the_Fog,_1828_by_Ernst_Ferdinand_Oehme.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/87/Procession_in_the_Fog%2C_1828_by_Ernst_Ferdinand_Oehme.jpg",
+    "width": 3071,
+    "height": 2356
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/moonlit-night-on-the-gulf-of-salerno",
+   "title": "Moonlit Night on the Gulf of Salerno",
+   "originalTitle": "Mondnacht auf dem Golf von Salerno",
+   "attribution": "by",
+   "rank": 3,
+   "year": "1827",
+   "sortYear": 1827,
+   "subject": "nocturne",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Mondnacht_auf_dem_Golf_von_Salerno.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Ernst_Ferdinand_Oehme_-_Mondnacht_auf_dem_Golf_von_Salerno.jpg",
+    "width": 1000,
+    "height": 733
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/scharfenberg-castle-by-night",
+   "title": "Scharfenberg Castle by Night",
+   "originalTitle": "Burg Scharfenberg bei Nacht",
+   "attribution": "by",
+   "rank": 4,
+   "year": "1827",
+   "sortYear": 1827,
+   "subject": "nocturne",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1827_Oehme_Burg_Scharfenberg_bei_Nacht_anagoria.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/1827_Oehme_Burg_Scharfenberg_bei_Nacht_anagoria.JPG",
+    "width": 4013,
+    "height": 2736
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/silent-christmas",
+   "title": "Silent Christmas (Meissen in Winter)",
+   "originalTitle": "Stille Weihnacht",
+   "attribution": "by",
+   "rank": 5,
+   "year": "between 1832 and 1840",
+   "sortYear": 1836,
+   "subject": "winter",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Stille_Weihnacht.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1f/Ernst_Ferdinand_Oehme_-_Stille_Weihnacht.jpg",
+    "width": 824,
+    "height": 1000
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/colditz-castle",
+   "title": "Colditz Castle",
+   "originalTitle": "Schloss Colditz",
+   "attribution": "by",
+   "rank": 6,
+   "year": "1828",
+   "sortYear": 1828,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Schloss_Colditz.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f9/Ernst_Ferdinand_Oehme_-_Schloss_Colditz.jpg",
+    "width": 1694,
+    "height": 2000
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/hohnstein-castle",
+   "title": "Hohnstein Castle in Saxon Switzerland",
+   "originalTitle": "Burg Hohnstein in der Sächsischen Schweiz",
+   "attribution": "by",
+   "rank": 7,
+   "year": "1827",
+   "sortYear": 1827,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Burg_Hohnstein_in_der_S%C3%A4chsischen_Schweiz_(1827).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/82/Ernst_Ferdinand_Oehme_-_Burg_Hohnstein_in_der_S%C3%A4chsischen_Schweiz_%281827%29.jpg",
+    "width": 4155,
+    "height": 2951
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/meissen-in-winter",
+   "title": "Meissen in Winter",
+   "originalTitle": "Meißen im Winter",
+   "attribution": "by",
+   "rank": 8,
+   "year": "1854",
+   "sortYear": 1854,
+   "subject": "winter",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_ferdinand_oehme,_meissen_d%27inverno,_1854.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/Ernst_ferdinand_oehme%2C_meissen_d%27inverno%2C_1854.jpg",
+    "width": 2052,
+    "height": 2292
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/chapel-by-the-lake",
+   "title": "Chapel by the Lake",
+   "originalTitle": "Kapelle am See",
+   "attribution": "by",
+   "rank": 9,
+   "year": "1837",
+   "sortYear": 1837,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Dresden,_Albertinum,_Ernst_Ferdinand_Oehme,_Kapelle_am_See.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/69/Dresden%2C_Albertinum%2C_Ernst_Ferdinand_Oehme%2C_Kapelle_am_See.JPG",
+    "width": 4250,
+    "height": 2890
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/villa-deste-in-tivoli",
+   "title": "Villa d'Este in Tivoli",
+   "attribution": "by",
+   "rank": 10,
+   "year": "1833",
+   "sortYear": 1833,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Villa_d%27Este_in_Tivoli.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e0/Ernst_Ferdinand_Oehme_-_Villa_d%27Este_in_Tivoli.jpg",
+    "width": 2000,
+    "height": 1319
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/view-from-st-afra-towards-meissen-cathedral",
+   "title": "View from St Afra towards Meissen Cathedral",
+   "originalTitle": "Blick von St. Afra zum Meißner Dom",
+   "attribution": "by",
+   "rank": 11,
+   "year": "c. 1828–29",
+   "sortYear": 1828,
+   "subject": "city view",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Blick_von_St._Afra_zum_Mei%C3%9Fner_Dom.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/Ernst_Ferdinand_Oehme_-_Blick_von_St._Afra_zum_Mei%C3%9Fner_Dom.jpg",
+    "width": 804,
+    "height": 1000
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/landscape-with-sleeping-girl",
+   "title": "Landscape with Sleeping Girl",
+   "originalTitle": "Landschaft mit schlafendem Mädchen",
+   "attribution": "by",
+   "rank": 12,
+   "year": "1853",
+   "sortYear": 1853,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Landschaft_mit_schlafendem_M%C3%A4dchen.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/22/Ernst_Ferdinand_Oehme_-_Landschaft_mit_schlafendem_M%C3%A4dchen.jpg",
+    "width": 5000,
+    "height": 3426
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/view-of-stolpen",
+   "title": "View of Stolpen",
+   "originalTitle": "Stolpen, Gesamtansicht",
+   "attribution": "by",
+   "rank": 13,
+   "year": "c. 1840",
+   "sortYear": 1840,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Stolpen_-_Gesamtansicht.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ef/Ernst_Ferdinand_Oehme_-_Stolpen_-_Gesamtansicht.jpg",
+    "width": 1750,
+    "height": 1148
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/the-wetterhorn",
+   "title": "The Wetterhorn",
+   "originalTitle": "Das Wetterhorn",
+   "attribution": "by",
+   "rank": 14,
+   "year": "1829",
+   "sortYear": 1829,
+   "subject": "mountain",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Das_Wetterhorn_(1829).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ernst_Ferdinand_Oehme_-_Das_Wetterhorn_%281829%29.jpg",
+    "width": 3203,
+    "height": 2431
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/thunderstorm-near-the-village-of-kaditz",
+   "title": "Thunderstorm near the Village of Kaditz",
+   "originalTitle": "Gewittersturm in der Gegend des Dorfes Kaditz",
+   "attribution": "by",
+   "rank": 15,
+   "year": "1838",
+   "sortYear": 1838,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Gewittersturm_in_der_Gegend_des_Dorfes_Kaditz.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Ernst_Ferdinand_Oehme_-_Gewittersturm_in_der_Gegend_des_Dorfes_Kaditz.jpg",
+    "width": 2000,
+    "height": 1392
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/the-greifensteine",
+   "title": "The Greifensteine in the Saxon Ore Mountains",
+   "originalTitle": "Die Greifensteine im sächsischen Erzgebirge",
+   "attribution": "by",
+   "rank": 16,
+   "year": "1840",
+   "sortYear": 1840,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Gotha_Die_Greifensteine_im_S%C3%A4chsischen_Erzgebirge-Ernst_Ferdinand_Oehme_1840-6953.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/08/Gotha_Die_Greifensteine_im_S%C3%A4chsischen_Erzgebirge-Ernst_Ferdinand_Oehme_1840-6953.jpg",
+    "width": 6609,
+    "height": 4874
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/miners-at-prayer",
+   "title": "Ore Mountains Landscape with Miners at Prayer",
+   "originalTitle": "Bergleute betend vor der Einfahrt zum Schacht",
+   "attribution": "by",
+   "rank": 17,
+   "year": "1826",
+   "sortYear": 1826,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:OEHME_-_Paysage_du_Erzgebirge-_IMG_20240508_144726.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5a/OEHME_-_Paysage_du_Erzgebirge-_IMG_20240508_144726.jpg",
+    "width": 2551,
+    "height": 1786
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/forest-interior",
+   "title": "Forest Interior",
+   "originalTitle": "Waldinneres",
+   "attribution": "by",
+   "rank": 18,
+   "year": "1821–22",
+   "sortYear": 1822,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Waldinneres.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Ernst_Ferdinand_Oehme_-_Waldinneres.jpg",
+    "width": 1000,
+    "height": 824
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/mountain-chapel-in-winter",
+   "title": "Mountain Chapel in Winter",
+   "originalTitle": "Bergkapelle im Winter",
+   "attribution": "by",
+   "rank": 19,
+   "year": "1842",
+   "sortYear": 1842,
+   "subject": "winter",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Bergkapelle_im_Winter_(1842).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/dc/Ernst_Ferdinand_Oehme_-_Bergkapelle_im_Winter_%281842%29.jpg",
+    "width": 3500,
+    "height": 2467
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/the-watermill",
+   "title": "The Watermill",
+   "originalTitle": "Die Wassermühle",
+   "attribution": "by",
+   "rank": 20,
+   "year": "1844",
+   "sortYear": 1844,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Die_Wasserm%C3%BChle.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Ernst_Ferdinand_Oehme_-_Die_Wasserm%C3%BChle.jpg",
+    "width": 1000,
+    "height": 709
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/mountainous-landscape-with-trees-and-a-chapel",
+   "title": "Mountainous Landscape with Trees and a Chapel",
+   "originalTitle": "Gebirgige Landschaft mit Baumgruppe und Kapelle",
+   "attribution": "by",
+   "rank": 21,
+   "year": "1842",
+   "sortYear": 1842,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Gebirgige_Landschaft_mit_Baumgruppe_und_Kapelle.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Ernst_Ferdinand_Oehme_-_Gebirgige_Landschaft_mit_Baumgruppe_und_Kapelle.jpg",
+    "width": 800,
+    "height": 570
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/naudersberg-castle-in-tyrol",
+   "title": "Naudersberg Castle in Tyrol",
+   "originalTitle": "Schloss Naudersberg in Tirol",
+   "attribution": "by",
+   "rank": 22,
+   "year": "1828",
+   "sortYear": 1828,
+   "subject": "mountain",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Hamburg,_Kunsthalle,_Ernst_Ferdinand_Oehme,_Schloss_Naudersberg_in_Tirol.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Hamburg%2C_Kunsthalle%2C_Ernst_Ferdinand_Oehme%2C_Schloss_Naudersberg_in_Tirol.jpg",
+    "width": 2596,
+    "height": 2015
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/landscape-near-maxen",
+   "title": "Landscape near Maxen",
+   "originalTitle": "Landschaft bei Maxen mit Blick auf das Elbsandsteingebirge",
+   "attribution": "by",
+   "rank": 23,
+   "year": "1838",
+   "sortYear": 1838,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Landschaft_bei_Maxen_mit_Blick_auf_das_Elbsandsteingebirge_(1838).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/41/Ernst_Ferdinand_Oehme_-_Landschaft_bei_Maxen_mit_Blick_auf_das_Elbsandsteingebirge_%281838%29.jpg",
+    "width": 5565,
+    "height": 4085
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/tyrolean-landscape-with-naudersberg-castle",
+   "title": "Tyrolean Landscape with Naudersberg Castle",
+   "originalTitle": "Tiroler Landschaft mit Burg Naudersberg",
+   "attribution": "by",
+   "rank": 24,
+   "year": "1847",
+   "sortYear": 1847,
+   "subject": "mountain",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Tiroler_Landschaft_mit_Burg_Naudersberg_(1847).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/72/Ernst_Ferdinand_Oehme_-_Tiroler_Landschaft_mit_Burg_Naudersberg_%281847%29.jpg",
+    "width": 1619,
+    "height": 1110
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/the-mill-in-the-eichtal",
+   "title": "The Mill in the Eichtal",
+   "originalTitle": "Die Mühle im Eichtal",
+   "attribution": "by",
+   "rank": 25,
+   "year": "1839",
+   "sortYear": 1839,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_Die_M%C3%BChle_im_Eichtal.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Ernst_Ferdinand_Oehme_Die_M%C3%BChle_im_Eichtal.jpg",
+    "width": 4000,
+    "height": 2815
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/the-ruins-of-kamaik-in-bohemia",
+   "title": "The Ruins of Kamaik in Bohemia",
+   "originalTitle": "Die Ruine von Kamaik in Böhmen",
+   "attribution": "by",
+   "rank": 26,
+   "year": "c. 1852",
+   "sortYear": 1852,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Die_Ruine_von_Kamaik_in_B%C3%B6hmen_(ca.1852).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Ernst_Ferdinand_Oehme_-_Die_Ruine_von_Kamaik_in_B%C3%B6hmen_%28ca.1852%29.jpg",
+    "width": 1741,
+    "height": 1166
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/the-entrance-to-scharfenberg-castle",
+   "title": "The Entrance to Scharfenberg Castle",
+   "originalTitle": "Einfahrt zum Schloss Scharfenberg",
+   "attribution": "by",
+   "rank": 27,
+   "year": "unknown",
+   "sortYear": 1828,
+   "subject": "architecture",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Einfahrt_zum_Schloss_Scharfenberg.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4b/Ernst_Ferdinand_Oehme_-_Einfahrt_zum_Schloss_Scharfenberg.jpg",
+    "width": 1000,
+    "height": 784
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/the-bastei-bridge-in-saxon-switzerland",
+   "title": "The Bastei Bridge in Saxon Switzerland",
+   "originalTitle": "Eine Brücke in der Sächsischen Schweiz",
+   "attribution": "by",
+   "rank": 28,
+   "year": "unknown",
+   "sortYear": 1828,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ernst_Ferdinand_Oehme_-_Eine_Br%C3%BCcke_in_der_S%C3%A4chsischen_Schweiz.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/61/Ernst_Ferdinand_Oehme_-_Eine_Br%C3%BCcke_in_der_S%C3%A4chsischen_Schweiz.jpg",
+    "width": 816,
+    "height": 1241
+   }
+  },
+  {
+   "id": "ernst-ferdinand-oehme/the-gulf-of-naples",
+   "title": "The Gulf of Naples",
+   "originalTitle": "Der Golf von Neapel",
+   "attribution": "by",
+   "rank": 29,
+   "year": "unknown",
+   "sortYear": 1826,
+   "subject": "landscape",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Weimar,_Schlossmuseum,_Ernst_Ferdinand_Oehme,_der_Golf_von_Neapel.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Weimar%2C_Schlossmuseum%2C_Ernst_Ferdinand_Oehme%2C_der_Golf_von_Neapel.JPG",
+    "width": 2255,
+    "height": 1637
+   }
+  }
+ ]
+}

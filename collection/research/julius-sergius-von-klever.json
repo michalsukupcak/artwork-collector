@@ -1,0 +1,1956 @@
+{
+ "artist": {
+  "slug": "julius-sergius-von-klever",
+  "name": "Julius Sergius von Klever",
+  "sortName": "Klever",
+  "born": 1850,
+  "died": 1924,
+  "nameVariants": [
+   "Юлий Юльевич Клевер",
+   "Yuly Yulyevich Klever",
+   "Julius von Klever"
+  ],
+  "birthPlace": "Dorpat (now Tartu, Estonia)",
+  "deathPlace": "Leningrad (St Petersburg)",
+  "nationality": "Russian",
+  "movements": [
+   "Romanticism",
+   "Academic art"
+  ],
+  "summary": {
+   "life": "Julius von Klever (in Russian, Yuly Yulyevich Klever) was born in Dorpat, now Tartu in Estonia, on 31 January 1850 (19 January Old Style) into a Baltic German family; his father taught chemistry at the town's veterinary institute. He entered the Imperial Academy of Arts in St Petersburg to study architecture, switched to landscape under Sokrat Vorobiev and Mikhail Klodt, and left without finishing the course. Success came quickly: members of the imperial family bought his pictures, and he became an academician in 1878 and a professor in 1881. Drawn into a scandal at the Academy in the 1890s, he suffered a breakdown and spent years in Germany, returning in 1915. He died in Leningrad on 24 December 1924.",
+   "style": "Klever was the great showman of Russian landscape painting. His favourite theme was the forest at a turning point of the year: snowbound spruce woods and village huts lit by a blazing winter sunset, gold and crimson autumn birches, moonlit nights and gathering storms. He painted with rich, decorative colour and a free hand, valuing mood over topographical accuracy, and his Baltic shores and Estonian villages recall his home region. Hugely popular with collectors, he ran a busy studio in which assistants laid in many canvases, so quality varies and studio pieces circulate under his name. His pictures hang in the Tretyakov Gallery, the Russian Museum and many regional museums."
+  },
+  "links": [
+   {
+    "label": "Wikipedia",
+    "url": "https://en.wikipedia.org/wiki/Julius_von_Klever"
+   },
+   {
+    "label": "Wikipedia (Russian)",
+    "url": "https://ru.wikipedia.org/wiki/%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80,_%D0%AE%D0%BB%D0%B8%D0%B9_%D0%AE%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87"
+   },
+   {
+    "label": "Wikimedia Commons",
+    "url": "https://commons.wikimedia.org/wiki/Category:Julius_von_Klever"
+   }
+  ],
+  "sources": [
+   "Russian and English Wikipedia",
+   "ARTinvestment.ru biography",
+   "Artnet biography",
+   "Wikidata Q89421",
+   "Museum records on Commons (Art Museum of Estonia, Tartu Art Museum, Narva Museum, Komi National Gallery, National Art Museum of Belarus)"
+  ],
+  "factNotes": [
+   "Dates: born 19 January 1850 Old Style (31 January New Style), died 24 December 1924; all sources agree.",
+   "Movements: English Wikipedia classes him with Romanticism; 'Academic art' reflects his career as academician and professor of the Imperial Academy. The placeholder was 'Realism'.",
+   "Attribution: many pictures were laid in by studio assistants ('Klever and studio'); his son Julius Klever Jr (1882–1942) also painted. Studio and 'after' works were left out.",
+   "Most of his Russian museum pictures are on Commons only as older uploads without museum details, so their locations are marked unknown."
+  ]
+ },
+ "works": [
+  {
+   "id": "julius-sergius-von-klever/winter-sunset-in-a-spruce-forest",
+   "title": "Winter Sunset in a Spruce Forest",
+   "originalTitle": "Зимний закат в еловом лесу",
+   "year": "1889",
+   "sortYear": 1889,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 1,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%B2_%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%BC_%D0%BB%D0%B5%D1%81%D1%83.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9e/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%B2_%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%BC_%D0%BB%D0%B5%D1%81%D1%83.jpg",
+    "width": 1300,
+    "height": 1767
+   }
+  },
+  {
+   "id": "julius-sergius-von-klever/virgin-forest",
+   "title": "Virgin Forest",
+   "originalTitle": "Девственный лес",
+   "year": "1880",
+   "sortYear": 1880,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 2,
+   "location": "State Tretyakov Gallery, Moscow",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1880._%D0%94%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/af/1880._%D0%94%D0%B5%D0%B2%D1%81%D1%82%D0%B2%D0%B5%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+    "width": 900,
+    "height": 779
+   },
+   "note": "Bought by Pavel Tretyakov. From his Nargen island campaign of 1879; bought by Pavel Tretyakov. No copy of 1500 px or more found (900×779 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/forgotten-cemetery",
+   "title": "Forgotten Cemetery",
+   "originalTitle": "Забытое кладбище",
+   "year": "1890",
+   "sortYear": 1890,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 3,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1890._%D0%97%D0%B0%D0%B1%D1%8B%D1%82%D0%BE%D0%B5_%D0%BA%D0%BB%D0%B0%D0%B4%D0%B1%D0%B8%D1%89%D0%B5.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/1890._%D0%97%D0%B0%D0%B1%D1%8B%D1%82%D0%BE%D0%B5_%D0%BA%D0%BB%D0%B0%D0%B4%D0%B1%D0%B8%D1%89%D0%B5.jpg",
+    "width": 614,
+    "height": 800
+   },
+   "note": "No copy of 1500 px or more found (614×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-1876",
+   "title": "Winter",
+   "originalTitle": "Зима",
+   "year": "1876",
+   "sortYear": 1876,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 4,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1876._%D0%97%D0%B8%D0%BC%D0%B0.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/15/1876._%D0%97%D0%B8%D0%BC%D0%B0.jpg",
+    "width": 1635,
+    "height": 1300
+   },
+   "note": "Named among his notable works on English Wikipedia."
+  },
+  {
+   "id": "julius-sergius-von-klever/little-red-riding-hood-1887",
+   "title": "Little Red Riding Hood",
+   "originalTitle": "Красная шапочка",
+   "year": "1887",
+   "sortYear": 1887,
+   "subject": "literary/mythological",
+   "attribution": "by",
+   "rank": 5,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1887._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D1%88%D0%B0%D0%BF%D0%BE%D1%87%D0%BA%D0%B0.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/1887._%D0%9A%D1%80%D0%B0%D1%81%D0%BD%D0%B0%D1%8F_%D1%88%D0%B0%D0%BF%D0%BE%D1%87%D0%BA%D0%B0.jpg",
+    "width": 662,
+    "height": 800
+   },
+   "note": "No copy of 1500 px or more found (662×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/sunset-in-winter-1891",
+   "title": "Sunset in Winter",
+   "originalTitle": "Закат солнца зимой",
+   "year": "1891",
+   "sortYear": 1891,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 6,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1891._%D0%97%D0%B0%D0%BA%D0%B0%D1%82_%D1%81%D0%BE%D0%BB%D0%BD%D1%86%D0%B0_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/1891._%D0%97%D0%B0%D0%BA%D0%B0%D1%82_%D1%81%D0%BE%D0%BB%D0%BD%D1%86%D0%B0_%D0%B7%D0%B8%D0%BC%D0%BE%D0%B9.jpg",
+    "width": 2008,
+    "height": 1300
+   }
+  },
+  {
+   "id": "julius-sergius-von-klever/village-on-nargen-island",
+   "title": "Village on Nargen Island",
+   "originalTitle": "Деревня на острове Нарген",
+   "year": "1881",
+   "sortYear": 1881,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 7,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1881._%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F_%D0%BD%D0%B0_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5_%D0%9D%D0%B0%D1%80%D0%B3%D0%B5%D0%BD.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/1881._%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D1%8F_%D0%BD%D0%B0_%D0%BE%D1%81%D1%82%D1%80%D0%BE%D0%B2%D0%B5_%D0%9D%D0%B0%D1%80%D0%B3%D0%B5%D0%BD.jpg",
+    "width": 1200,
+    "height": 659
+   },
+   "note": "No copy of 1500 px or more found (1200×659 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/abandoned-mill",
+   "title": "Abandoned Mill",
+   "year": "1890",
+   "sortYear": 1890,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 8,
+   "location": "State Tretyakov Gallery, Moscow",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1890_Klever_verlassene_Muehle_anagoria.JPG",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/1890_Klever_verlassene_Muehle_anagoria.JPG",
+    "width": 3340,
+    "height": 2256
+   },
+   "note": "Photographed in the gallery: check for frame edges at download."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-1883",
+   "title": "Winter Landscape",
+   "originalTitle": "Зимний пейзаж",
+   "year": "1883",
+   "sortYear": 1883,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 9,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julus_von_Klever-Winterlandschaft-1883.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/83/Julus_von_Klever-Winterlandschaft-1883.jpg",
+    "width": 1000,
+    "height": 482
+   },
+   "note": "Koller, Zürich; 58.3 × 120 cm. Named among his notable works on English Wikipedia. Compare 'Village on Nargen Island' (1881), a related composition. No copy of 1500 px or more found (1000×482 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/moonlit-night-1879",
+   "title": "Moonlit Night",
+   "originalTitle": "Лунная ночь",
+   "year": "1879",
+   "sortYear": 1879,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 10,
+   "location": "National Art Museum of Belarus, Minsk",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%AE._%D0%AE._%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80._%D0%9B%D1%83%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BD%D0%BE%D1%87%D1%8C.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/%D0%AE._%D0%AE._%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80._%D0%9B%D1%83%D0%BD%D0%BD%D0%B0%D1%8F_%D0%BD%D0%BE%D1%87%D1%8C.jpg",
+    "width": 741,
+    "height": 1062
+   },
+   "note": "No copy of 1500 px or more found (741×1062 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/before-the-storm",
+   "title": "Before the Storm",
+   "originalTitle": "Перед грозой",
+   "year": "1899",
+   "sortYear": 1899,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 11,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1899._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%B3%D1%80%D0%BE%D0%B7%D0%BE%D0%B9.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/1899._%D0%9F%D0%B5%D1%80%D0%B5%D0%B4_%D0%B3%D1%80%D0%BE%D0%B7%D0%BE%D0%B9.jpg",
+    "width": 900,
+    "height": 581
+   },
+   "note": "Dated 1899 in the file name but 1893 in its description. No copy of 1500 px or more found (900×581 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/pond-with-white-lilies",
+   "title": "Pond with White Lilies",
+   "originalTitle": "Пруд с белыми лилиями",
+   "year": "1893",
+   "sortYear": 1893,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 12,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1893._%D0%9F%D1%80%D1%83%D0%B4_%D1%81_%D0%B1%D0%B5%D0%BB%D1%8B%D0%BC%D0%B8_%D0%BB%D0%B8%D0%BB%D0%B8%D1%8F%D0%BC%D0%B8.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/14/1893._%D0%9F%D1%80%D1%83%D0%B4_%D1%81_%D0%B1%D0%B5%D0%BB%D1%8B%D0%BC%D0%B8_%D0%BB%D0%B8%D0%BB%D0%B8%D1%8F%D0%BC%D0%B8.jpg",
+    "width": 746,
+    "height": 491
+   },
+   "note": "No copy of 1500 px or more found (746×491 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/approaching-blizzard",
+   "title": "Approaching Blizzard",
+   "originalTitle": "Пурга надвигается",
+   "year": "1910",
+   "sortYear": 1910,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 13,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1910._%D0%9F%D1%83%D1%80%D0%B3%D0%B0_%D0%BD%D0%B0%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D0%B5%D1%82%D1%81%D1%8F.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b8/1910._%D0%9F%D1%83%D1%80%D0%B3%D0%B0_%D0%BD%D0%B0%D0%B4%D0%B2%D0%B8%D0%B3%D0%B0%D0%B5%D1%82%D1%81%D1%8F.jpg",
+    "width": 900,
+    "height": 565
+   },
+   "note": "No copy of 1500 px or more found (900×565 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/evening-1894",
+   "title": "Evening",
+   "originalTitle": "Вечер",
+   "year": "1894",
+   "sortYear": 1894,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 14,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1894._%D0%92%D0%B5%D1%87%D0%B5%D1%80.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7f/1894._%D0%92%D0%B5%D1%87%D0%B5%D1%80.jpg",
+    "width": 900,
+    "height": 751
+   },
+   "note": "No copy of 1500 px or more found (900×751 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/christ-walking-on-the-waters",
+   "title": "Christ Walking on the Waters",
+   "year": "c. 1880",
+   "sortYear": 1880,
+   "subject": "biblical/apocalyptic",
+   "attribution": "by",
+   "rank": 15,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Christ_Walking_on_the_Waters,_Julius_Sergius_Von_Klever.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/46/Christ_Walking_on_the_Waters%2C_Julius_Sergius_Von_Klever.jpg",
+    "width": 1024,
+    "height": 512
+   },
+   "note": "No copy of 1500 px or more found (1024×512 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/belarusian-landscape-drecheluki-estate",
+   "title": "Belarusian Landscape. Drecheluki Estate",
+   "originalTitle": "Белорусский пейзаж. Усадьба Дречелуки",
+   "year": "1901",
+   "sortYear": 1901,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 16,
+   "location": "National Art Museum of Belarus, Minsk",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Drecheluki_Country_Estate_by_Julius_von_Klever_(1901).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d8/Drecheluki_Country_Estate_by_Julius_von_Klever_%281901%29.jpg",
+    "width": 4320,
+    "height": 3240
+   },
+   "note": "Photographed in the gallery: check for frame edges and glare at download."
+  },
+  {
+   "id": "julius-sergius-von-klever/autumn-1881",
+   "title": "Autumn",
+   "originalTitle": "Осень",
+   "year": "1881",
+   "sortYear": 1881,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 17,
+   "location": "Komi National Gallery, Syktyvkar",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Autumn_by_Julius_von_Klever_(1881).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/56/Autumn_by_Julius_von_Klever_%281881%29.jpg",
+    "width": 900,
+    "height": 597
+   },
+   "note": "No copy of 1500 px or more found (900×597 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/towards-evening",
+   "title": "Towards Evening",
+   "originalTitle": "К вечеру",
+   "year": "1876",
+   "sortYear": 1876,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 18,
+   "location": "National Art Museum of Belarus, Minsk",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%AE._%D0%AE._%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80._%D0%9A_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D1%83.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/%D0%AE._%D0%AE._%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80._%D0%9A_%D0%B2%D0%B5%D1%87%D0%B5%D1%80%D1%83.jpg",
+    "width": 900,
+    "height": 626
+   },
+   "note": "No copy of 1500 px or more found (900×626 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/little-red-riding-hood-1895",
+   "title": "Little Red Riding Hood",
+   "year": "1895",
+   "sortYear": 1895,
+   "subject": "literary/mythological",
+   "attribution": "by",
+   "rank": 19,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Little_Red_Riding_Hood.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/Julius_von_Klever_-_Little_Red_Riding_Hood.jpg",
+    "width": 3589,
+    "height": 4720
+   },
+   "details": "https://www.dorotheum.com/en/l/5087564/",
+   "note": "Sold at Dorotheum, Vienna; 175 × 138.5 cm."
+  },
+  {
+   "id": "julius-sergius-von-klever/thaw-on-the-road",
+   "title": "Thaw on the Road",
+   "originalTitle": "Оттепель на дороге",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 20,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%9E%D1%82%D1%82%D0%B5%D0%BF%D0%B5%D0%BB%D1%8C_%D0%BD%D0%B0_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B5.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/98/%D0%9E%D1%82%D1%82%D0%B5%D0%BF%D0%B5%D0%BB%D1%8C_%D0%BD%D0%B0_%D0%B4%D0%BE%D1%80%D0%BE%D0%B3%D0%B5.jpg",
+    "width": 1300,
+    "height": 1862
+   }
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-evening-1898",
+   "title": "Winter Evening",
+   "originalTitle": "Зимний вечер",
+   "year": "1898",
+   "sortYear": 1898,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 21,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1898._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/31/1898._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80.jpg",
+    "width": 655,
+    "height": 800
+   },
+   "note": "No copy of 1500 px or more found (655×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-with-pines",
+   "title": "Winter Landscape with Pines",
+   "originalTitle": "Зимний пейзаж с соснами",
+   "year": "1896",
+   "sortYear": 1896,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 22,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1896._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D1%81%D0%BE%D1%81%D0%BD%D0%B0%D0%BC%D0%B8.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c3/1896._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D1%81%D0%BE%D1%81%D0%BD%D0%B0%D0%BC%D0%B8.jpg",
+    "width": 629,
+    "height": 800
+   },
+   "note": "No copy of 1500 px or more found (629×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-evening-hamlet",
+   "title": "Winter Evening. A Hamlet",
+   "originalTitle": "Зимний вечер. Деревушка",
+   "year": "1897",
+   "sortYear": 1897,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 23,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1897._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80._%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/1897._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80._%D0%94%D0%B5%D1%80%D0%B5%D0%B2%D1%83%D1%88%D0%BA%D0%B0.jpg",
+    "width": 900,
+    "height": 574
+   },
+   "note": "No copy of 1500 px or more found (900×574 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-sunset-kostroma",
+   "title": "Winter Sunset",
+   "originalTitle": "Зимний закат",
+   "year": "unknown",
+   "sortYear": 1890,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 24,
+   "location": "Kostroma Museum-Reserve",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80_%D0%AE_%D0%AE.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/53/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80_%D0%AE_%D0%AE.jpg",
+    "width": 2799,
+    "height": 3706
+   }
+  },
+  {
+   "id": "julius-sergius-von-klever/old-park",
+   "title": "Old Park",
+   "originalTitle": "Старый парк",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 25,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/4a/%D0%A1%D1%82%D0%B0%D1%80%D1%8B%D0%B9_%D0%BF%D0%B0%D1%80%D0%BA.jpg",
+    "width": 638,
+    "height": 800
+   },
+   "note": "No copy of 1500 px or more found (638×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/in-the-park-of-gatchina-palace",
+   "title": "In the Park of Gatchina Palace",
+   "originalTitle": "В парке Гатчинского дворца",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 26,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%92_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B4%D0%B2%D0%BE%D1%80%D1%86%D0%B0.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/%D0%92_%D0%BF%D0%B0%D1%80%D0%BA%D0%B5_%D0%93%D0%B0%D1%82%D1%87%D0%B8%D0%BD%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_%D0%B4%D0%B2%D0%BE%D1%80%D1%86%D0%B0.jpg",
+    "width": 646,
+    "height": 800
+   },
+   "note": "No copy of 1500 px or more found (646×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/wilderness",
+   "title": "Wilderness",
+   "originalTitle": "Дебри",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 27,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%94%D0%B5%D0%B1%D1%80%D0%B8.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/%D0%94%D0%B5%D0%B1%D1%80%D0%B8.jpg",
+    "width": 624,
+    "height": 800
+   },
+   "note": "No copy of 1500 px or more found (624×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/it-is-going-to-rain",
+   "title": "It Is Going to Rain",
+   "originalTitle": "Будет дождь",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 28,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%91%D1%83%D0%B4%D0%B5%D1%82_%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/%D0%91%D1%83%D0%B4%D0%B5%D1%82_%D0%B4%D0%BE%D0%B6%D0%B4%D1%8C.jpg",
+    "width": 687,
+    "height": 800
+   },
+   "note": "No copy of 1500 px or more found (687×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/sunset",
+   "title": "Sunset",
+   "originalTitle": "Закат",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 29,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B0%D0%BA%D0%B0%D1%82_(%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e2/%D0%97%D0%B0%D0%BA%D0%B0%D1%82_%28%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80%29.jpg",
+    "width": 900,
+    "height": 761
+   },
+   "note": "No copy of 1500 px or more found (900×761 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-evening-in-the-village",
+   "title": "Winter Evening in the Village",
+   "originalTitle": "Зимний вечер в деревне",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 30,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80_%D0%B2_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D0%B5.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/1a/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B2%D0%B5%D1%87%D0%B5%D1%80_%D0%B2_%D0%B4%D0%B5%D1%80%D0%B5%D0%B2%D0%BD%D0%B5.jpg",
+    "width": 900,
+    "height": 618
+   },
+   "note": "No copy of 1500 px or more found (900×618 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/forest",
+   "title": "Forest",
+   "originalTitle": "Лес",
+   "year": "unknown",
+   "sortYear": 1895,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 31,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%9B%D0%B5%D1%81_(%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/%D0%9B%D0%B5%D1%81_%28%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80%29.jpg",
+    "width": 713,
+    "height": 800
+   },
+   "note": "No copy of 1500 px or more found (713×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/landscape-with-a-hut",
+   "title": "Landscape with a Hut",
+   "originalTitle": "Пейзаж с избушкой",
+   "year": "1913",
+   "sortYear": 1913,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 32,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1913._%D0%9F%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D0%B8%D0%B7%D0%B1%D1%83%D1%88%D0%BA%D0%BE%D0%B9.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f1/1913._%D0%9F%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D0%B8%D0%B7%D0%B1%D1%83%D1%88%D0%BA%D0%BE%D0%B9.jpg",
+    "width": 900,
+    "height": 708
+   },
+   "note": "No copy of 1500 px or more found (900×708 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-with-river-and-houses",
+   "title": "Winter Landscape with a River and Houses",
+   "originalTitle": "Зимний пейзаж с рекой и домами",
+   "year": "1914",
+   "sortYear": 1914,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 33,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:1914._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D1%80%D0%B5%D0%BA%D0%BE%D0%B9_%D0%B8_%D0%B4%D0%BE%D0%BC%D0%B0%D0%BC%D0%B8.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5c/1914._%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BF%D0%B5%D0%B9%D0%B7%D0%B0%D0%B6_%D1%81_%D1%80%D0%B5%D0%BA%D0%BE%D0%B9_%D0%B8_%D0%B4%D0%BE%D0%BC%D0%B0%D0%BC%D0%B8.jpg",
+    "width": 959,
+    "height": 1200
+   },
+   "note": "No copy of 1500 px or more found (959×1200 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/ambrosovichi-estate-vitebsk",
+   "title": "Ambrosovichi Estate",
+   "year": "1899",
+   "sortYear": 1899,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 34,
+   "location": "Vitebsk Regional Museum of Local History",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_(J._von_Klever,_1899).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_%28J._von_Klever%2C_1899%29.jpg",
+    "width": 1000,
+    "height": 836
+   },
+   "note": "No copy of 1500 px or more found (1000×836 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/ambrosovichi-estate-simferopol",
+   "title": "Ambrosovichi Estate",
+   "year": "1899",
+   "sortYear": 1899,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 35,
+   "location": "Simferopol Art Museum",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_(J._von_Klever,_06.1899).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_%28J._von_Klever%2C_06.1899%29.jpg",
+    "width": 770,
+    "height": 380
+   },
+   "note": "No copy of 1500 px or more found (770×380 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/night-landscape-1897",
+   "title": "Night Landscape",
+   "year": "1897",
+   "sortYear": 1897,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 36,
+   "location": "Museum of Rescued Artistic Treasures, Brest",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:N%C3%A4chtliche-Landschaft_1897_Julius-von-Klever_imMusBeschlKunst-Brest_20250108_5900px-301dpi.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/ce/N%C3%A4chtliche-Landschaft_1897_Julius-von-Klever_imMusBeschlKunst-Brest_20250108_5900px-301dpi.jpg",
+    "width": 5900,
+    "height": 4816
+   },
+   "note": "Photographed in the gallery: check for frame edges at download."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-brest",
+   "title": "Winter Landscape",
+   "year": "unknown",
+   "sortYear": 1900,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 37,
+   "location": "Museum of Rescued Artistic Treasures, Brest",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Winterliche-Landschaft_Julius-von-Klever_imMusBeschlKunst-Brest_20250108_3840px-301dpi.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/29/Winterliche-Landschaft_Julius-von-Klever_imMusBeschlKunst-Brest_20250108_3840px-301dpi.jpg",
+    "width": 3840,
+    "height": 7846
+   },
+   "note": "Photographed in the gallery: check for frame edges at download."
+  },
+  {
+   "id": "julius-sergius-von-klever/sunset-1920",
+   "title": "Sunset",
+   "originalTitle": "Закат",
+   "year": "1920",
+   "sortYear": 1920,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 38,
+   "location": "National Art Museum of Belarus, Minsk",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Sunset_(1920)_-_National_Art_Museum_of_Belarus.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/71/Julius_von_Klever_-_Sunset_%281920%29_-_National_Art_Museum_of_Belarus.jpg",
+    "width": 400,
+    "height": 535
+   },
+   "note": "80.8 × 61 cm. No copy of 1500 px or more found (400×535 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/sunset-over-a-ukrainian-hamlet",
+   "title": "Sunset over a Ukrainian Hamlet",
+   "year": "1915",
+   "sortYear": 1915,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 39,
+   "location": "unknown",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Sunset_over_a_Ukrainian_Hamlet._1915._Julius_Klever.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5b/Sunset_over_a_Ukrainian_Hamlet._1915._Julius_Klever.jpg",
+    "width": 2500,
+    "height": 1380
+   }
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-sunset-in-a-spruce-forest-1896",
+   "title": "Winter Sunset in a Spruce Forest",
+   "originalTitle": "Зимний закат в еловом лесу",
+   "year": "1896",
+   "sortYear": 1896,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 40,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%B2_%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%BC_%D0%BB%D0%B5%D1%81%D1%83_-_Julius_von_Klever_(1896).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/be/%D0%97%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%B7%D0%B0%D0%BA%D0%B0%D1%82_%D0%B2_%D0%B5%D0%BB%D0%BE%D0%B2%D0%BE%D0%BC_%D0%BB%D0%B5%D1%81%D1%83_-_Julius_von_Klever_%281896%29.jpg",
+    "width": 497,
+    "height": 640
+   },
+   "note": "auction.de. No copy of 1500 px or more found (497×640 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-sunset-1878",
+   "title": "Winter Sunset",
+   "year": "1878",
+   "sortYear": 1878,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 41,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Winter_sunset_Klever.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Winter_sunset_Klever.jpg",
+    "width": 800,
+    "height": 622
+   },
+   "note": "Sotheby's 2026. No copy of 1500 px or more found (800×622 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/dusk-on-the-baltic-coast",
+   "title": "Scene at Dusk on the Baltic Coast",
+   "year": "1907",
+   "sortYear": 1907,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 42,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Scene_at_dusk_on_the_Baltic_coast.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8c/Julius_von_Klever_-_Scene_at_dusk_on_the_Baltic_coast.jpg",
+    "width": 5614,
+    "height": 3781
+   },
+   "details": "https://www.dorotheum.com/en/l/5087507/",
+   "note": "Sold at Dorotheum, Vienna; 76 × 110.5 cm."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-with-a-bridge",
+   "title": "Winter Landscape with a Bridge",
+   "year": "unknown",
+   "sortYear": 1905,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 43,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Sergius_Klever_Winterlandschaft_mit_Br%C3%BCcke.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/03/Julius_Sergius_Klever_Winterlandschaft_mit_Br%C3%BCcke.jpg",
+    "width": 8212,
+    "height": 5834
+   },
+   "details": "https://www.dorotheum.com/en/l/9793559/",
+   "note": "Sold at Dorotheum, Vienna."
+  },
+  {
+   "id": "julius-sergius-von-klever/returning-home-at-sunset",
+   "title": "Returning Home at Sunset",
+   "year": "1902",
+   "sortYear": 1902,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 44,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Returning_home_at_sunset.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7c/Julius_von_Klever_-_Returning_home_at_sunset.jpg",
+    "width": 4990,
+    "height": 3624
+   },
+   "details": "https://www.dorotheum.com/en/l/6003993/",
+   "note": "Sold at Dorotheum, Vienna; 67 × 93 cm."
+  },
+  {
+   "id": "julius-sergius-von-klever/woodcutters-returning-home",
+   "title": "Woodcutters Returning Home",
+   "year": "1917",
+   "sortYear": 1917,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 45,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Woodcutters_returning_home.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/18/Julius_von_Klever_-_Woodcutters_returning_home.jpg",
+    "width": 4225,
+    "height": 3591
+   },
+   "details": "https://www.dorotheum.com/en/l/6004002/",
+   "note": "Sold at Dorotheum, Vienna; 85.5 × 102 cm."
+  },
+  {
+   "id": "julius-sergius-von-klever/castle-park-by-moonlight",
+   "title": "Castle Park by Moonlight",
+   "year": "1909",
+   "sortYear": 1909,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 46,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Schlosspark_bei_Mondschein.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/89/Julius_von_Klever_Schlosspark_bei_Mondschein.jpg",
+    "width": 5103,
+    "height": 3378
+   },
+   "details": "https://www.dorotheum.com/en/l/7515832/",
+   "note": "Sold at Dorotheum, Vienna."
+  },
+  {
+   "id": "julius-sergius-von-klever/little-red-riding-hood-1908",
+   "title": "Little Red Riding Hood",
+   "year": "1908",
+   "sortYear": 1908,
+   "subject": "literary/mythological",
+   "attribution": "by",
+   "rank": 47,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Sergius_Klever_Rotk%C3%A4ppchen_1908.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/f6/Julius_Sergius_Klever_Rotk%C3%A4ppchen_1908.jpg",
+    "width": 3292,
+    "height": 5010
+   },
+   "note": "Sold at Dorotheum, Vienna."
+  },
+  {
+   "id": "julius-sergius-von-klever/homeward-bound-through-a-wintry-forest-1905",
+   "title": "Homeward Bound through a Wintry Forest",
+   "originalTitle": "Дорога домой через зимний лес",
+   "year": "1905",
+   "sortYear": 1905,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 48,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%D0%AE%D0%BB%D0%B8%D0%B9_%D0%AE%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80_-_%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%B4%D0%BE%D0%BC%D0%BE%D0%B9_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%B7%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/40/%D0%AE%D0%BB%D0%B8%D0%B9_%D0%AE%D0%BB%D1%8C%D0%B5%D0%B2%D0%B8%D1%87_%D0%9A%D0%BB%D0%B5%D0%B2%D0%B5%D1%80_-_%D0%94%D0%BE%D1%80%D0%BE%D0%B3%D0%B0_%D0%B4%D0%BE%D0%BC%D0%BE%D0%B9_%D1%87%D0%B5%D1%80%D0%B5%D0%B7_%D0%B7%D0%B8%D0%BC%D0%BD%D0%B8%D0%B9_%D0%BB%D0%B5%D1%81.jpg",
+    "width": 2084,
+    "height": 3000
+   },
+   "note": "Heritage Auctions; 108 × 75.6 cm."
+  },
+  {
+   "id": "julius-sergius-von-klever/homeward-bound-through-a-wintry-forest-1903",
+   "title": "Homeward Bound through a Wintry Forest",
+   "originalTitle": "Дорога домой через зимний лес",
+   "year": "1903",
+   "sortYear": 1903,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 49,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Klever_Heimkehr_im_Winter_1903.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b9/Klever_Heimkehr_im_Winter_1903.jpg",
+    "width": 937,
+    "height": 1500
+   },
+   "note": "Bassenge; 98 × 63 cm."
+  },
+  {
+   "id": "julius-sergius-von-klever/fishermens-village-in-haapsalu",
+   "title": "Fishermen's Village in Haapsalu",
+   "year": "1897",
+   "sortYear": 1897,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 50,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Von_Klever_Fishermen%27s_village_in_Haapsalu.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Von_Klever_Fishermen%27s_village_in_Haapsalu.jpg",
+    "width": 3511,
+    "height": 2149
+   },
+   "note": "Bukowskis."
+  },
+  {
+   "id": "julius-sergius-von-klever/fishing-village-on-the-baltic-coast",
+   "title": "A Fishing Village on the Baltic Coast",
+   "year": "1909",
+   "sortYear": 1909,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 51,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_A_fishing_village_on_the_Baltic_coast.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Julius_von_Klever_-_A_fishing_village_on_the_Baltic_coast.jpg",
+    "width": 4605,
+    "height": 2241
+   },
+   "details": "https://www.dorotheum.com/en/l/1092208/",
+   "note": "Sold at Dorotheum, Vienna; 30.5 × 60 cm."
+  },
+  {
+   "id": "julius-sergius-von-klever/seaside-village",
+   "title": "Seaside Village",
+   "year": "unknown",
+   "sortYear": 1900,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 52,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Yuli_Klever._Seaside_Village.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/Yuli_Klever._Seaside_Village.jpg",
+    "width": 794,
+    "height": 476
+   },
+   "note": "MacDougall's; 103.5 × 170 cm. A similar composition on Commons, 'Рыбацкая деревня', is probably the same painting and was left out. No copy of 1500 px or more found (794×476 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-mood-with-rooks",
+   "title": "Winter Mood with Rooks",
+   "year": "1914",
+   "sortYear": 1914,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 53,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Winterstimmung_mit_Saatkr%C3%A4hen.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/19/Julius_von_Klever_Winterstimmung_mit_Saatkr%C3%A4hen.jpg",
+    "width": 3809,
+    "height": 5738
+   },
+   "details": "https://www.dorotheum.com/en/l/1858955/",
+   "note": "Sold at Dorotheum, Vienna."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-at-sunset",
+   "title": "Winter Landscape at Sunset",
+   "year": "unknown",
+   "sortYear": 1905,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 54,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Sergius_Klever_Winterlandschaft_bei_untergehender_Sonne.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e5/Julius_Sergius_Klever_Winterlandschaft_bei_untergehender_Sonne.jpg",
+    "width": 3076,
+    "height": 4695
+   },
+   "note": "Sold at Dorotheum, Vienna."
+  },
+  {
+   "id": "julius-sergius-von-klever/river-landscape-near-riga-with-boat",
+   "title": "River Landscape near Riga with a Boat",
+   "year": "1912",
+   "sortYear": 1912,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 55,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Klever_Flusslandschaft_bei_Riga_mit_Boot_1912.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/5e/Julius_Klever_Flusslandschaft_bei_Riga_mit_Boot_1912.jpg",
+    "width": 5000,
+    "height": 3688
+   },
+   "details": "https://www.dorotheum.com/en/l/9477545/",
+   "note": "Sold at Dorotheum, Vienna. The Commons photo has a white mat around the painting: crop it at download."
+  },
+  {
+   "id": "julius-sergius-von-klever/on-a-hunt",
+   "title": "On a Hunt",
+   "year": "1911",
+   "sortYear": 1911,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 56,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_On_a_hunt.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Julius_von_Klever_-_On_a_hunt.jpg",
+    "width": 4379,
+    "height": 3344
+   },
+   "details": "https://www.dorotheum.com/en/l/6148587/",
+   "note": "Sold at Dorotheum, Vienna; 66 × 86 cm."
+  },
+  {
+   "id": "julius-sergius-von-klever/forest-with-a-brushwood-gatherer-1906",
+   "title": "Forest Landscape with a Brushwood Gatherer",
+   "year": "1906",
+   "sortYear": 1906,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 57,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Waldlandschaft_mit_Reisigsammlerin_-_1906.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e3/Julius_von_Klever_-_Waldlandschaft_mit_Reisigsammlerin_-_1906.jpg",
+    "width": 588,
+    "height": 479
+   },
+   "note": "Koller, Zürich; 180 × 156.7 cm. No copy of 1500 px or more found (588×479 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/rain-and-wind",
+   "title": "Rain and Wind",
+   "year": "1924",
+   "sortYear": 1924,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 58,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Regen_und_Wind.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Julius_von_Klever_Regen_und_Wind.jpg",
+    "width": 3464,
+    "height": 4712
+   },
+   "details": "https://www.dorotheum.com/en/l/9887060/",
+   "note": "Sold at Dorotheum, Vienna."
+  },
+  {
+   "id": "julius-sergius-von-klever/moonlit-night-in-the-forest",
+   "title": "A Moonlit Night in the Forest",
+   "year": "1923",
+   "sortYear": 1923,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 59,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_A_moonlit_night_in_the_forest.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2c/Julius_von_Klever_-_A_moonlit_night_in_the_forest.jpg",
+    "width": 3225,
+    "height": 3089
+   },
+   "details": "https://www.dorotheum.com/en/l/1386430/",
+   "note": "Sold at Dorotheum, Vienna; 39 × 41 cm."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-1895",
+   "title": "Winter Landscape",
+   "year": "1895",
+   "sortYear": 1895,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 60,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Klever_Winterlandschaft_1895.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/24/Julius_Klever_Winterlandschaft_1895.jpg",
+    "width": 2244,
+    "height": 5000
+   },
+   "details": "https://www.dorotheum.com/en/l/9477581/",
+   "note": "Sold at Dorotheum, Vienna."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-with-birch-in-evening-light",
+   "title": "Winter Landscape with a Birch in the Evening Light",
+   "year": "unknown",
+   "sortYear": 1905,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 61,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_-_Winter_landscape_with_birch_in_the_evening_light.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Julius_von_Klever_-_Winter_landscape_with_birch_in_the_evening_light.jpg",
+    "width": 4199,
+    "height": 3458
+   },
+   "details": "https://www.dorotheum.com/en/l/1092223/",
+   "note": "Sold at Dorotheum, Vienna; 34 × 43 cm."
+  },
+  {
+   "id": "julius-sergius-von-klever/huts-at-the-forest-edge-at-sunset",
+   "title": "Huts at the Edge of a Forest at Sunset",
+   "year": "unknown",
+   "sortYear": 1905,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 62,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_H%C3%BCtten_am_Waldrand_bei_Sonnenuntergang.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/65/Julius_von_Klever_H%C3%BCtten_am_Waldrand_bei_Sonnenuntergang.jpg",
+    "width": 3367,
+    "height": 2970
+   },
+   "details": "https://www.dorotheum.com/en/l/9581306/",
+   "note": "Sold at Dorotheum, Vienna."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-1886",
+   "title": "Winter Landscape",
+   "originalTitle": "Зимний пейзаж",
+   "year": "1886",
+   "sortYear": 1886,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 63,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever-Winterlandschaft-1886.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Julius_von_Klever-Winterlandschaft-1886.jpg",
+    "width": 640,
+    "height": 575
+   },
+   "note": "111 × 125 cm. No copy of 1500 px or more found (640×575 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-1903",
+   "title": "Winter Landscape",
+   "year": "1903",
+   "sortYear": 1903,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 64,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Winterlandschaft_1903.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Julius_von_Klever_Winterlandschaft_1903.jpg",
+    "width": 2400,
+    "height": 1744
+   },
+   "note": "Düsseldorfer Auktionshaus."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-with-peasants-returning-home",
+   "title": "Winter Landscape with Peasants Returning Home",
+   "year": "1909",
+   "sortYear": 1909,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 65,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Winterlandschaft_mit_heimkehrenden_Bauern_1909.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8e/Julius_von_Klever_Winterlandschaft_mit_heimkehrenden_Bauern_1909.jpg",
+    "width": 1600,
+    "height": 877
+   },
+   "note": "Van Ham."
+  },
+  {
+   "id": "julius-sergius-von-klever/brushwood-gatherer-1911",
+   "title": "Brushwood Gatherer",
+   "year": "1911",
+   "sortYear": 1911,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 66,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Reisigsammler_1911.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Julius_von_Klever_Reisigsammler_1911.jpg",
+    "width": 1594,
+    "height": 1200
+   },
+   "note": "Van Ham."
+  },
+  {
+   "id": "julius-sergius-von-klever/forest-in-autumn-1905",
+   "title": "Forest in Autumn",
+   "year": "1905",
+   "sortYear": 1905,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 67,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Foresta_in_Autunno.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/58/Foresta_in_Autunno.jpg",
+    "width": 2832,
+    "height": 3840
+   }
+  },
+  {
+   "id": "julius-sergius-von-klever/calm-of-the-evening",
+   "title": "Calm of the Evening",
+   "year": "1894",
+   "sortYear": 1894,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 68,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_Sergius_von_Klever_%E2%80%94_Calm_of_the_Evening_(1894).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/45/Julius_Sergius_von_Klever_%E2%80%94_Calm_of_the_Evening_%281894%29.jpg",
+    "width": 1200,
+    "height": 768
+   },
+   "note": "arthive. No copy of 1500 px or more found (1200×768 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/ambrosovichi-estate-private",
+   "title": "Ambrosovichi Estate",
+   "year": "1899",
+   "sortYear": 1899,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 69,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_(J._von_Klever,_1899)_(2).jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Ambrosavi%C4%8Dy._%D0%90%D0%BC%D0%B1%D1%80%D0%BE%D1%81%D0%B0%D0%B2%D1%96%D1%87%D1%8B_%28J._von_Klever%2C_1899%29_%282%29.jpg",
+    "width": 880,
+    "height": 758
+   },
+   "note": "No copy of 1500 px or more found (880×758 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/still-life-with-fish",
+   "title": "Still Life with Fish",
+   "year": "1916",
+   "sortYear": 1916,
+   "subject": "still life",
+   "attribution": "by",
+   "rank": 70,
+   "location": "private collection",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Julius_von_Klever_Fischstillleben_1916.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Julius_von_Klever_Fischstillleben_1916.jpg",
+    "width": 1200,
+    "height": 824
+   },
+   "note": "Düsseldorfer Auktionshaus. No copy of 1500 px or more found (1200×824 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/pine-forest-motif-1878",
+   "title": "Pine Forest Motif",
+   "year": "1878",
+   "sortYear": 1878,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 71,
+   "location": "Tartu Art Museum",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:M%C3%A4nnimetsa_motiiv,_Julius_Sergius_von_Klever,_TKM_TR_8085_M_1419.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/38/M%C3%A4nnimetsa_motiiv%2C_Julius_Sergius_von_Klever%2C_TKM_TR_8085_M_1419.jpg",
+    "width": 1027,
+    "height": 1400
+   },
+   "note": "Title translated from the museum's Estonian title. Museum photo includes a grey-scale card: crop it at download. No copy of 1500 px or more found (1027×1400 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/evening-landscape-1887",
+   "title": "Evening Landscape",
+   "year": "1887",
+   "sortYear": 1887,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 72,
+   "location": "Tartu Art Museum",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%C3%95htune_maastik,_Julius_Sergius_von_Klever,_TKM_TR_828_M_252.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/%C3%95htune_maastik%2C_Julius_Sergius_von_Klever%2C_TKM_TR_828_M_252.jpg",
+    "width": 1400,
+    "height": 933
+   },
+   "note": "Title translated from the museum's Estonian title. Museum photo includes a grey-scale card: crop it at download. No copy of 1500 px or more found (1400×933 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/autumn-landscape-1873",
+   "title": "Autumn Landscape",
+   "year": "1873",
+   "sortYear": 1873,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 73,
+   "location": "Tartu Art Museum",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:S%C3%BCgismaastik,_Julius_Sergius_von_Klever,_TKM_TR_820_M_244.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/21/S%C3%BCgismaastik%2C_Julius_Sergius_von_Klever%2C_TKM_TR_820_M_244.jpg",
+    "width": 933,
+    "height": 1400
+   },
+   "note": "Title translated from the museum's Estonian title. Museum photo includes a grey-scale card: crop it at download. No copy of 1500 px or more found (933×1400 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/sea-motif-1872",
+   "title": "Sea Motif",
+   "year": "1872",
+   "sortYear": 1872,
+   "subject": "marine",
+   "attribution": "by",
+   "rank": 74,
+   "location": "Tartu Art Museum",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Meremotiiv,_Julius_Sergius_von_Klever,_TKM_TR_2650_M_432.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/da/Meremotiiv%2C_Julius_Sergius_von_Klever%2C_TKM_TR_2650_M_432.jpg",
+    "width": 1400,
+    "height": 933
+   },
+   "note": "Title translated from the museum's Estonian title. Museum photo includes a grey-scale card: crop it at download. No copy of 1500 px or more found (1400×933 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/sunset-in-the-forest-1901",
+   "title": "Sunset in the Forest",
+   "year": "1901",
+   "sortYear": 1901,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 75,
+   "location": "Narva Museum",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Loojang_metsas,_Julius_Sergius_von_Klever,_NLM_139-48_K_5-48.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/ba/Loojang_metsas%2C_Julius_Sergius_von_Klever%2C_NLM_139-48_K_5-48.jpg",
+    "width": 943,
+    "height": 623
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (943×623 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/night-sea-1890",
+   "title": "Night Sea",
+   "year": "1890",
+   "sortYear": 1890,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 76,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%C3%96ine_meri,_Julius_Sergius_von_Klever,_EKM_j_275-109_M_1235.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/80/%C3%96ine_meri%2C_Julius_Sergius_von_Klever%2C_EKM_j_275-109_M_1235.jpg",
+    "width": 600,
+    "height": 464
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (600×464 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/house-in-a-park-1910",
+   "title": "House in a Park",
+   "year": "1910",
+   "sortYear": 1910,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 77,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maja_pargis,_Julius_Sergius_von_Klever,_EKM_j_37488_M_6265.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/16/Maja_pargis%2C_Julius_Sergius_von_Klever%2C_EKM_j_37488_M_6265.jpg",
+    "width": 420,
+    "height": 600
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (420×600 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/lake-in-the-mountains",
+   "title": "Lake in the Mountains",
+   "year": "1869",
+   "sortYear": 1869,
+   "subject": "mountain",
+   "attribution": "by",
+   "rank": 78,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:J%C3%A4rv_m%C3%A4gedes,_Julius_Sergius_von_Klever,_EKM_j_4028_M_2670.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/26/J%C3%A4rv_m%C3%A4gedes%2C_Julius_Sergius_von_Klever%2C_EKM_j_4028_M_2670.jpg",
+    "width": 600,
+    "height": 417
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (600×417 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-in-the-afterglow-1898",
+   "title": "Winter Landscape in the Afterglow",
+   "year": "1898",
+   "sortYear": 1898,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 79,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Talvemaastik_ehapunas,_Julius_Sergius_von_Klever,_EKM_j_4885_M_2777.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Talvemaastik_ehapunas%2C_Julius_Sergius_von_Klever%2C_EKM_j_4885_M_2777.jpg",
+    "width": 600,
+    "height": 457
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (600×457 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/dandelions-1912",
+   "title": "Dandelions",
+   "year": "1912",
+   "sortYear": 1912,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 80,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:V%C3%B5ililled,_Julius_Sergius_von_Klever,_EKM_j_8350_M_3509.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d9/V%C3%B5ililled%2C_Julius_Sergius_von_Klever%2C_EKM_j_8350_M_3509.jpg",
+    "width": 458,
+    "height": 553
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (458×553 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/cemetery-1876",
+   "title": "Cemetery",
+   "year": "1876",
+   "sortYear": 1876,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 81,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kalmistu,_Julius_Sergius_von_Klever,_EKM_j_283-656_M_1507.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/7e/Kalmistu%2C_Julius_Sergius_von_Klever%2C_EKM_j_283-656_M_1507.jpg",
+    "width": 462,
+    "height": 549
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (462×549 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/golden-autumn-1916",
+   "title": "Golden Autumn",
+   "year": "1916",
+   "sortYear": 1916,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 82,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kuldne_s%C3%BCgis,_Julius_Sergius_von_Klever,_EKM_j_190-9_M_495.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/88/Kuldne_s%C3%BCgis%2C_Julius_Sergius_von_Klever%2C_EKM_j_190-9_M_495.jpg",
+    "width": 446,
+    "height": 600
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (446×600 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/sauna-1916",
+   "title": "Country Sauna",
+   "year": "1916",
+   "sortYear": 1916,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 83,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maasaun,_Julius_Sergius_von_Klever,_EKM_j_190-318_M_666.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/d/d5/Maasaun%2C_Julius_Sergius_von_Klever%2C_EKM_j_190-318_M_666.jpg",
+    "width": 600,
+    "height": 465
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (600×465 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/plyussa-river-landscape-1898",
+   "title": "Plyussa River Landscape",
+   "year": "1898",
+   "sortYear": 1898,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 84,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Pljussa_j%C3%B5e_maastik,_Julius_Sergius_von_Klever,_EKM_j_2165_M_2052.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Pljussa_j%C3%B5e_maastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_2165_M_2052.jpg",
+    "width": 600,
+    "height": 512
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (600×512 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/landscape-on-the-plyussa-1919",
+   "title": "Landscape on the Plyussa River",
+   "year": "1919",
+   "sortYear": 1919,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 85,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maastik_j%C3%B5ega._Maastik_Pljussa,_Julius_Sergius_von_Klever,_EKM_j_190-775_M_963.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/8/84/Maastik_j%C3%B5ega._Maastik_Pljussa%2C_Julius_Sergius_von_Klever%2C_EKM_j_190-775_M_963.jpg",
+    "width": 600,
+    "height": 499
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (600×499 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-with-sunset",
+   "title": "Winter Landscape with Sunset",
+   "year": "unknown",
+   "sortYear": 1890,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 86,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Talvemaastik_p%C3%A4ikeseloojanguga,_Julius_Sergius_von_Klever,_EKM_j_58873_M_7638.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bb/Talvemaastik_p%C3%A4ikeseloojanguga%2C_Julius_Sergius_von_Klever%2C_EKM_j_58873_M_7638.jpg",
+    "width": 800,
+    "height": 564
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (800×564 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-1915-ekm",
+   "title": "Winter Landscape",
+   "year": "1915",
+   "sortYear": 1915,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 87,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Talvemaastik,_Julius_Sergius_von_Klever,_EKM_j_5777_M_2962.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e8/Talvemaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_5777_M_2962.jpg",
+    "width": 800,
+    "height": 592
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (800×592 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-1909-ekm",
+   "title": "Winter Landscape",
+   "year": "1909",
+   "sortYear": 1909,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 88,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Talvemaastik,_Julius_Sergius_von_Klever,_EKM_j_4999_M_2824.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ed/Talvemaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_4999_M_2824.jpg",
+    "width": 538,
+    "height": 800
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (538×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/winter-landscape-1903-ekm",
+   "title": "Winter Landscape",
+   "year": "1903",
+   "sortYear": 1903,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 89,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Talvemaastik,_Julius_Sergius_von_Klever,_EKM_j_3918_M_2560.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Talvemaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_3918_M_2560.jpg",
+    "width": 445,
+    "height": 600
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (445×600 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/forest-in-winter",
+   "title": "Forest in Winter",
+   "year": "unknown",
+   "sortYear": 1890,
+   "subject": "winter",
+   "attribution": "by",
+   "rank": 90,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Mets_talvel,_Julius_Sergius_von_Klever,_EKM_j_237-131_M_1092.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9f/Mets_talvel%2C_Julius_Sergius_von_Klever%2C_EKM_j_237-131_M_1092.jpg",
+    "width": 800,
+    "height": 530
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (800×530 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/sea-at-night",
+   "title": "Sea at Night",
+   "year": "unknown",
+   "sortYear": 1890,
+   "subject": "nocturne",
+   "attribution": "by",
+   "rank": 91,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Meri_%C3%B6%C3%B6sel,_Julius_Sergius_von_Klever,_EKM_j_4073_M_2715.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/5/55/Meri_%C3%B6%C3%B6sel%2C_Julius_Sergius_von_Klever%2C_EKM_j_4073_M_2715.jpg",
+    "width": 800,
+    "height": 439
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (800×439 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/fishing",
+   "title": "Fishing",
+   "year": "unknown",
+   "sortYear": 1890,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 92,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kalastamas,_Julius_Sergius_von_Klever,_EKM_j_190-743_M_938.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/93/Kalastamas%2C_Julius_Sergius_von_Klever%2C_EKM_j_190-743_M_938.jpg",
+    "width": 573,
+    "height": 800
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (573×800 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/evening-in-the-village",
+   "title": "Evening in the Village",
+   "year": "unknown",
+   "sortYear": 1890,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 93,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:%C3%95htu_k%C3%BClas,_Julius_Sergius_von_Klever,_EKM_j_687_M_1934.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/4/44/%C3%95htu_k%C3%BClas%2C_Julius_Sergius_von_Klever%2C_EKM_j_687_M_1934.jpg",
+    "width": 800,
+    "height": 533
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (800×533 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/landscape-at-sunset-1911",
+   "title": "Landscape at Sunset",
+   "year": "1911",
+   "sortYear": 1911,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 94,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maastik_p%C3%A4ikese_loojangul,_Julius_Sergius_von_Klever,_EKM_j_283-665_M_1506.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/c/cd/Maastik_p%C3%A4ikese_loojangul%2C_Julius_Sergius_von_Klever%2C_EKM_j_283-665_M_1506.jpg",
+    "width": 800,
+    "height": 435
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (800×435 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/forest-landscape-1901",
+   "title": "Forest Landscape",
+   "year": "1901",
+   "sortYear": 1901,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 95,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Metsamaastik,_Julius_Sergius_von_Klever,_EKM_j_190-735_M_932.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Metsamaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_190-735_M_932.jpg",
+    "width": 522,
+    "height": 577
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (522×577 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/forest-landscape-1902",
+   "title": "Forest Landscape",
+   "year": "1902",
+   "sortYear": 1902,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 96,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Metsamaastik,_Julius_Sergius_von_Klever,_EKM_j_4026_M_2668.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/17/Metsamaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_4026_M_2668.jpg",
+    "width": 425,
+    "height": 599
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (425×599 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/forest-landscape-1887",
+   "title": "Forest Landscape",
+   "year": "1887",
+   "sortYear": 1887,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 97,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Metsamaastik,_Julius_Sergius_von_Klever,_EKM_j_559_M_1848.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Metsamaastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_559_M_1848.jpg",
+    "width": 434,
+    "height": 600
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (434×600 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/landscape-1886",
+   "title": "Landscape",
+   "year": "1886",
+   "sortYear": 1886,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 98,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maastik,_Julius_Sergius_von_Klever,_EKM_j_557_M_1846.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/aa/Maastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_557_M_1846.jpg",
+    "width": 600,
+    "height": 422
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (600×422 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/landscape-1897",
+   "title": "Landscape",
+   "year": "1897",
+   "sortYear": 1897,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 99,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Maastik,_Julius_Sergius_von_Klever,_EKM_j_6172_M_3069.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/07/Maastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_6172_M_3069.jpg",
+    "width": 510,
+    "height": 577
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (510×577 px); fine for Browsing, soft in Gallery."
+  },
+  {
+   "id": "julius-sergius-von-klever/spring-landscape",
+   "title": "Spring Landscape",
+   "year": "unknown",
+   "sortYear": 1890,
+   "subject": "landscape",
+   "attribution": "by",
+   "rank": 100,
+   "location": "Art Museum of Estonia, Tallinn",
+   "image": {
+    "site": "Wikimedia Commons",
+    "pageUrl": "https://commons.wikimedia.org/wiki/File:Kevadine_maastik,_Julius_Sergius_von_Klever,_EKM_j_561_M_1850.jpg",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/01/Kevadine_maastik%2C_Julius_Sergius_von_Klever%2C_EKM_j_561_M_1850.jpg",
+    "width": 800,
+    "height": 518
+   },
+   "note": "Title translated from the museum's Estonian title. No copy of 1500 px or more found (800×518 px); fine for Browsing, soft in Gallery."
+  }
+ ],
+ "excluded": [
+  {
+   "title": "Yuliy Klever. Belurussian lanscape. Drecheluki country estate.JPG",
+   "reason": "a second photographed view of the Drecheluki estate, not documented"
+  },
+  {
+   "title": "Golden Autumn",
+   "reason": "only a blog copy, no collection or sale record"
+  },
+  {
+   "title": "Sunset in the Marshes",
+   "reason": "only a Facebook copy, no collection or sale record"
+  },
+  {
+   "title": "Winter Sunset",
+   "reason": "only an imgur copy, no collection or sale record"
+  },
+  {
+   "title": "Рыбацкая деревня (Fishing Village)",
+   "reason": "probably the same painting as 'Seaside Village'"
+  },
+  {
+   "title": "Winterlandschaft mit Haus und zwei Raben (Dorotheum)",
+   "reason": "catalogued as Klever's studio (Werkstatt)"
+  },
+  {
+   "title": "A Look into the Forest at Dawn (Heritage Auctions)",
+   "reason": "catalogued as 'after' Klever"
+  },
+  {
+   "title": "Landscape, 1911 (Yekaterinburg Museum of Fine Arts)",
+   "reason": "a joint work with Alexei Denisov-Uralsky"
+  },
+  {
+   "title": "В парке осенью / In the Park in Autumn (1896, Ivanovo Regional Art Museum)",
+   "reason": "the museum source lists it under Konstantin Makovsky, so the attribution is doubtful"
+  },
+  {
+   "title": "Шляхецкая сядзіба (fragment)",
+   "reason": "a detail crop"
+  },
+  {
+   "title": "Julius von Klever - Landscape (own photo, 2017); Натюрморт (Flickr)",
+   "reason": "no title, date or collection given"
+  },
+  {
+   "title": "Works by Julius Klever Jr (1882–1942) in Estonian museums",
+   "reason": "by his son"
+  },
+  {
+   "title": "Six minor Art Museum of Estonia landscapes (Maastik M 1844 and M 1847, Metsamaastik M 2576, Metsamaastik. Sügisene mets, Talvine õhtu)",
+   "reason": "left out to stay within 100; can be added in a later batch"
+  },
+  {
+   "title": "Russian museum works without images on Commons (e.g. Birch Forest, 1876; Old Park in Marienburg, 1878; Forest on Nargen Island, 1879)",
+   "reason": "no image found in reach"
+  }
+ ]
+}
