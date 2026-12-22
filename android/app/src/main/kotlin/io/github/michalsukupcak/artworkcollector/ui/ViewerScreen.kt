@@ -89,7 +89,7 @@ fun ViewerScreen(
 
     val stage = @Composable { modifier: Modifier ->
         Box(modifier) {
-            Glow(work.thumb, strength = .3f)
+            Glow(work.thumb, strength = .3f, background = Color.Black)
             HorizontalPager(pager, Modifier.fillMaxSize(), key = { works[it].id }, userScrollEnabled = !zoomed, beyondViewportPageCount = 1) { page ->
                 ZoomablePicture(
                     works[page], active = page == pager.currentPage,

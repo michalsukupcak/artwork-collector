@@ -11,11 +11,14 @@ import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.WindowInsets
+import androidx.compose.foundation.layout.asPaddingValues
 import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.navigationBars
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBars
 import androidx.compose.foundation.layout.windowInsetsPadding
 import androidx.compose.foundation.selection.selectable
 import androidx.compose.foundation.shape.CircleShape
@@ -33,9 +36,12 @@ import androidx.compose.runtime.getValue
 import androidx.compose.ui.Alignment
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Brush
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.dp
 import androidx.navigation.NavDestination.Companion.hasRoute
 import androidx.navigation.NavGraph.Companion.findStartDestination
@@ -47,7 +53,6 @@ import androidx.navigation.compose.rememberNavController
 import androidx.navigation.toRoute
 import io.github.michalsukupcak.artworkcollector.AppViewModel
 import io.github.michalsukupcak.artworkcollector.data.ArtCollection
-
 import io.github.michalsukupcak.artworkcollector.data.Work
 import io.github.michalsukupcak.artworkcollector.data.WorkOrder
 import io.github.michalsukupcak.artworkcollector.data.sorted
@@ -91,6 +96,16 @@ fun CollectorApp(model: AppViewModel) = Surface(Modifier.fillMaxSize(), color = 
             PillBar(tab) { nav.open(it) }
         }
     }
+    // The box is needed because a Surface stretches its direct children to fill it.
+    if (!viewing) Box { StatusBarShade() }
+}
+
+/** Keeps the clock and icons readable while pictures scroll under them. */
+@Composable
+private fun StatusBarShade() {
+    val background = MaterialTheme.colorScheme.background
+    val height = WindowInsets.statusBars.asPaddingValues().calculateTopPadding()
+    Box(Modifier.fillMaxWidth().height(height + 8.dp).background(Brush.verticalGradient(0f to background.copy(alpha = .9f), .7f to background.copy(alpha = .7f), 1f to Color.Transparent)))
 }
 
 private fun NavHostController.open(tab: Tab) = navigate(tab.route) {
@@ -166,17 +181,19 @@ private fun PillBar(current: Tab?, onTab: (Tab) -> Unit) = Surface(
     Modifier.windowInsetsPadding(WindowInsets.navigationBars).padding(12.dp),
     shape = CircleShape, color = MaterialTheme.colorScheme.surfaceContainerHigh.copy(alpha = .97f), shadowElevation = 12.dp,
 ) {
+    // Three icons and labels don't fit side by side in large text, and the labels say more.
+    val icons = LocalDensity.current.fontScale < 1.25f
     Row(Modifier.padding(6.dp), Arrangement.spacedBy(2.dp)) {
         for (tab in Tab.entries) {
             val on = tab == current
             val fill by animateColorAsState(if (on) MaterialTheme.colorScheme.primary else Color.Transparent, label = "tab")
             val ink = if (on) MaterialTheme.colorScheme.onPrimary else MaterialTheme.colorScheme.onSurface
             Row(
-                Modifier.clip(CircleShape).background(fill).selectable(on, role = Role.Tab) { onTab(tab) }.height(48.dp).padding(horizontal = 16.dp),
+                Modifier.weight(1f, fill = false).clip(CircleShape).background(fill).selectable(on, role = Role.Tab) { onTab(tab) }.height(48.dp).padding(horizontal = 16.dp),
                 Arrangement.spacedBy(8.dp), Alignment.CenterVertically,
             ) {
-                Icon(tab.icon, null, Modifier.size(20.dp), ink)
-                Text(tab.label, color = ink, style = MaterialTheme.typography.labelLarge, maxLines = 1)
+                if (icons) Icon(tab.icon, null, Modifier.size(20.dp), ink)
+                Text(tab.label, color = ink, style = MaterialTheme.typography.labelLarge, maxLines = 1, overflow = TextOverflow.Ellipsis)
             }
         }
     }

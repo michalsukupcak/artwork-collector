@@ -108,8 +108,7 @@ fun Thumbnail(picture: Picture?, description: String?, modifier: Modifier = Modi
 
 /** A soft light taken from a painting. It is loaded a few pixels wide, so scaling it up blurs it on every Android version. */
 @Composable
-fun Glow(picture: Picture?, modifier: Modifier = Modifier, strength: Float = .45f) {
-    val background = MaterialTheme.colorScheme.background
+fun Glow(picture: Picture?, modifier: Modifier = Modifier, strength: Float = .45f, background: Color = MaterialTheme.colorScheme.background) {
     Crossfade(picture?.url, modifier.fillMaxSize(), tween(900), label = "glow") { url ->
         Box(Modifier.fillMaxSize()) {
             if (url != null) {
