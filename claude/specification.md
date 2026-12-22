@@ -1,21 +1,23 @@
 # Specification
 
-The Artwork Collector app, agreed 2026-12-14. This doc says what the app does and how it looks. How it's built is in `claude/architecture.md`: the database layout and record fields, page addresses, image files and sizes, downloading, the backup and limits. Each fact lives in only one of the two docs, and the other points to it (tidied 2026-12-15). Step-by-step instructions for Claude are the procedure docs in `claude/procedures/`.
+What the Artwork Collector app does and how it looks (agreed 2026-12-14). How it's built is in `claude/architecture.md`: record fields, page addresses, picture files and sizes, reuse terms and limits. Each fact lives in only one of the two docs, and the other points to it. Why things are as they are, and loose ends per artist, are in `claude/history.md`. Step-by-step instructions for Claude are in `claude/procedures/`.
 
-**The app:** "Artwork Collector", https://michalsukupcak.github.io/artwork-collector/ (built 2026-12-14 as a Claude artifact, moved to this repository on 2026-12-22).
+**The app:** "Artwork Collector", https://michalsukupcak.github.io/artwork-collector/ (a public website since 2026-12-22; before that, a Claude artifact).
 
 ## Principles
 - A personal app for browsing artworks by favorite artists. Painters for now; more artists and kinds of art may come later.
 - **The app is read-only.** Claude makes every change (adding artists, adding works, moving works to Gallery) when the owner asks in chat.
-- **Proof of concept: John Martin first.** All 14 artists appear on the home page with their basic details, but images are downloaded only for artists the owner has started: John Martin, then J. M. W. Turner, Heinrich Gogarten, John Atkinson Grimshaw and James Francis Danby (all started 2026-12-15), Sebastian Pether, Karl Heilmayer and Julius Sergius von Klever (all started 2026-12-16), Ludwig Munthe (started 2026-12-17), Eduard Stiegel (started 2026-12-18), Joseph Rebell, Pierre-Jacques Volaire, Ernst Ferdinand Oehme and Frederic Edwin Church (all started 2026-12-21). Every artist on the list has now been started.
+- **Only artists the owner has started get paintings.** An artist can be on the home page with only basic details until then. All 14 artists have been started (the Artists table below).
+- **The design canvas matches the app.** It shows every screen, and is updated whenever what the app does or shows changes. See "Design" below.
 - **Work happens in separate chats.** Building the app, design, adding each new artist and each Gallery request get their own chats. See "Working across chats" below.
 - **Every page can be bookmarked.** Each page has its own address (the list is in `claude/architecture.md`).
 
 ## Home page
 - **Artist grid.** Each card shows a cover artwork, name, birth–death years, nationality, one or more movements, and counts of works in Browsing and Gallery.
 - **Sort and group** by birth year (default), surname, movement or nationality.
-- **All Gallery works:** one view of every Gallery work across all artists.
-- **Search** across artist names and artwork titles, in English and in the original language.
+- **All Gallery works:** a separate page with every Gallery work across all artists. Sort by year (default), title or artist, and filter by artist.
+- **Search** across artist names and artwork titles, in English and in the original language. The / key jumps to the search box, and Esc clears it.
+- The chosen sorting, here and in the sort menus, is remembered in the browser.
 - **Timeline** (changed 2026-12-15), in two levels:
   - **All artists:** only lifespans, as bars on a shared axis. Artists with works get a highlighted bar and a work count. Each year with at least one work is lit up inside the bar ("Inlay", chosen 2026-12-15 from three proposals on the design canvas), so the bar shows when the artist was active. Nothing sticks out of the bar. There is one lit year however many works it has, placed by each work's sort year, and back-to-back years join into one block. Hidden works and works without a year are left out, and the marks can't be clicked. Each row opens that artist's timeline.
   - **One artist** (changed 2026-12-15): their works as dots by year inside their lifespan (filled for Gallery, outlined for Browsing only; Hidden works and works without a year are left out). On desktop and tablets the years run across; on phones they run down the page, with dots side by side. Nothing is chosen when the page opens.
@@ -51,7 +53,7 @@ The Artwork Collector app, agreed 2026-12-14. This doc says what the app does an
 ### Gallery
 - The works the owner picked from Browsing.
 - **Image:** a high-resolution display image for the viewer. The Browsing thumbnail is reused in grids. The full-size original opens from the source link.
-- **Full-screen viewer:** zoom, pan, previous/next arrows and keyboard shortcuts.
+- **Full-screen viewer:** zoom (buttons, wheel, pinch, double-tap), pan, and previous/next by arrows or swiping. Keys: ← → to browse, + − to zoom, 0 to fit, I for details, S to select a Browsing work, Esc to close. Browsing works open in the same viewer.
 - **Full details:** English title; original title (if different); year; style (defaults to the artist's movement, set only when it differs); subject; medium; dimensions; current location (museum or collection, or "private collection"); source.
 
 ### Hidden (added 2026-12-15)
@@ -60,6 +62,12 @@ The Artwork Collector app, agreed 2026-12-14. This doc says what the app does an
 - Listed as text cards with links to the source page and original image, with the same subject filter and sort as the other modes.
 - Only Browsing works can be hidden (works in Gallery have no checkbox).
 - Hiding also tells the Artist Research procedure "not this one": a hidden work is never added again.
+
+## When there is nothing to show
+- **Loading:** a loader, and after 10 seconds a note that the collection can't be reached yet. If it fails, the page says to try again later.
+- **Offline:** whatever has been seen before still opens (since 2026-12-22).
+- **Empty:** Gallery, Hidden, artists without works and searches without results each say so. Where a request to Claude would fill the page, they say how.
+- **Unknown address:** "Artist not found" or "Work not found".
 
 ## Subjects
 Every work has one subject. The list can grow: landscape, mountain, volcano (added 2026-12-21 for eruptions: Vesuvius by Volaire and Pether, Cotopaxi by Church; quiet volcanoes are mountain or landscape), marine, nocturne, winter, city view, architecture, biblical/apocalyptic, history, literary/mythological, portrait (added 2026-12-15 for Turner's Self-Portrait), interior, still life (both added 2026-12-15 for Grimshaw's Aesthetic interiors and early still lifes).
@@ -72,7 +80,7 @@ The fields of each artist and artwork record are under "Database layout" in `cla
 | **Pierre-Jacques Volaire** | 1729–1799 | **Browsing ready, 40 works** (2026-12-21). Added at the owner's request. Four works in Richmond (VMFA) and the Huntington left out: their sites refuse the workspace |
 | **J. M. W. Turner** | 1775–1851 | **Browsing ready, 100 works** (2026-12-15) |
 | **Joseph Rebell** | 1787–1828 | **Browsing ready, 39 works** (2026-12-21). *Vesuvius Eruption at Night* and *Wooded Landscape with Sunrise* (Belvedere) left out: no fetchable image |
-| **John Martin** | 1789–1854 | **proof of concept: Browsing ready, 62 works** (2026-12-15) |
+| **John Martin** | 1789–1854 | **Browsing ready, 62 works** (2026-12-15) |
 | **Sebastian Pether** | 1793–1844 | **Browsing ready, 33 works** (2026-12-16). Birth year changed from 1790 after checking parish records |
 | **Ernst Ferdinand Oehme** | 1797–1855 | **Browsing ready, 29 works** (2026-12-21). Watercolours and ink versions left out |
 | **James Francis Danby** | 1816–1875 | **Browsing ready, 23 works** (2026-12-15) |
@@ -84,7 +92,7 @@ The fields of each artist and artwork record are under "Database layout" in `cla
 | **Heinrich Gogarten** | 1850–1911 | **Browsing ready, 59 works** (2026-12-15) |
 | **Julius Sergius von Klever** | 1850–1924 | **Browsing ready, 100 works** (2026-12-16) |
 
-All 14 are in the app with these years. Their nationality and movements were filled in from the design mockups and stay marked unchecked until each artist is researched, when all dates are checked too. Claude updates the Status column as artists are processed (details only → Browsing ready, with the number of works).
+All 14 are researched, with dates, nationality and movements checked: 732 works in Browsing, none in Gallery or Hidden yet (2026-12-22). Claude updates the Status column as artists are processed (details only → Browsing ready, with the number of works).
 
 **Removed:** Willy Kriegel (1901–1966), at the owner's request on 2026-12-17. He had only basic details (no works or images), and his record was deleted. Don't add him back unless the owner asks.
 
@@ -99,7 +107,8 @@ All 14 are in the app with these years. Their nationality and movements were fil
 6. **Downloading:** Claude fetches the images itself, so the owner never has to save anything. A work Claude can't fetch, or whose photo can't be reused, is reported.
 
 ## Design
-**Direction: Lumen** (chosen 2026-12-14). Phone and desktop mockups are on the design canvas "Artwork Collector design proposals" (https://claude.ai/artifact/2ExBRRjy1NWLi7wrasrQaE).
+**Direction: Lumen** (chosen 2026-12-14). The design canvas is "Artwork Collector design proposals" (https://claude.ai/artifact/2ExBRRjy1NWLi7wrasrQaE).
+- **Canvas rule** (the owner's, 2026-12-22): the canvas covers every screen of the app, on phone and desktop, including empty and error states. A change to what the app shows isn't finished until the canvas shows it too. The published app and this document win where an older artboard differs.
 - **Look:** near-black background (#0A0B0E), periwinkle accent (#DDE4FF fills, #B9C8FF lines and links), Figtree font, frosted-glass bars and panels, and a soft blurred glow taken from the painting on screen.
 - **App icon** (changed 2026-12-17 to "Icon 6", chosen from seven options on the design canvas): a near-black rounded tile with a warm red glow and two tilted paintings, in the layout of the selected card on the cover. In front is a John Martin–style apocalyptic sky (fiery break in the clouds, lightning, jagged cliffs, a tiny city), outlined in periwinkle with a check badge. Behind it is a Turner-style golden sun vortex with a small sail. The same icon is used for the browser tab and the home-screen icon. Which files and sizes, and where each applies, is in `claude/architecture.md`.
 - **Navigation:** Artists, Gallery, Timeline. On phones, a floating pill bar at the bottom. On desktop, a left side rail with a short note that the app is read-only.
@@ -119,6 +128,7 @@ All 14 are in the app with these years. Their nationality and movements were fil
 - Themed collections.
 - Uploading from inside the app.
 - Limiting who can change things.
+- An Android app: built and then removed at the owner's request on 2026-12-22. The website can be added to a phone's home screen instead.
 
 ## Working across chats
-Each chat starts with an empty workspace. This repository carries everything between chats: the records and pictures (the source of truth), these docs, and the procedures in `claude/procedures/`.
+Each chat starts with an empty workspace. This repository carries everything between chats: the records and pictures (the source of truth), these docs, and the procedures in `claude/procedures/`. The design canvas is the one part kept elsewhere.
