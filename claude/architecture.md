@@ -46,5 +46,11 @@ The site and this repository are public, so every published picture needs a `sou
 - **Fine with credit:** `CC BY` and `CC BY-SA`. Record `credit` and `licenceUrl`.
 - **Not without the owner's decision:** anything else, such as non-commercial or no-derivatives licences, and museum or auction sites that state no licence. Keep the record with `licence: "unconfirmed"` and no picture, and look for the same painting on Wikimedia Commons. If the owner decides to publish it anyway, add `approved` (the date) to `source`. The owner did so on 2026-12-22 for the 79 pictures the app already had; that covers only those thumbnails, not new works or Gallery pictures.
 
+## Android app
+`android/` is a small app with no libraries: one activity that shows the live site full screen. New works therefore appear without a new version of the app. It opens other sites in the browser, Back moves through the pages, and it reloads after six hours in the background. Offline it shows what the service worker kept.
+- `.github/workflows/android.yml` builds and lints it and keeps an unsigned APK. Raise `versionCode` and `versionName` in `android/app/build.gradle` for every new version.
+- The signing key is not in this repository. The owner's project files hold it (`android-signing/`). Sign with `zipalign -f -p 4` and then `apksigner sign`. An update only installs over the old version if it has the same key.
+- The app needs a new version only when `android/` changes. The app's address is fixed in `MainActivity.java`.
+
 ## Page addresses
 `#artists`, `#artist--john-martin`, `#artist--john-martin--gallery`, `#artist--john-martin--hidden`, `#work--john-martin--the-deluge`, `#gallery`, `#timeline`, `#timeline--john-martin`. The older `#/artist/john-martin` form is rewritten.
