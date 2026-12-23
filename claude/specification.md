@@ -67,6 +67,7 @@ What the Artwork Collector app does and how it looks (agreed 2026-12-14). How it
 - **Loading:** a loader, and after 10 seconds a note that the collection can't be reached yet. If it fails, the page says to try again later.
 - **Slow connection** (added 2026-12-24): on a repeat visit, the saved collection shows first and updates itself when a newer one arrives.
 - **Offline:** whatever has been seen before still opens (since 2026-12-22).
+- **Picture didn't load** (added 2026-12-24): the viewer says so and offers Try again. In a grid, the card says so in place of the picture, and still opens and selects. A Gallery work shows its thumbnail if only the high-resolution picture fails.
 - **Empty:** Gallery, Hidden, artists without works and searches without results each say so. Where a request to Claude would fill the page, they say how.
 - **Unknown address:** "Artist not found" or "Work not found".
 
