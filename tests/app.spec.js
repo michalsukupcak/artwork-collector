@@ -14,10 +14,11 @@ const card = (page, wid) => page.locator(`.wk[data-wid="${wid}"]`);
 const viewer = (page) => page.getByRole('dialog');
 
 let problems;
-test.beforeEach(async ({ context, page }) => {
-  // no test may depend on Google Fonts
-  await context.route(/fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ contentType: 'text/css', body: '' }));
+test.beforeEach(({ context, page, baseURL }) => {
   problems = [];
+  // everything the site needs comes from the site itself
+  context.on('request', (r) => { if (!r.url().startsWith(baseURL)) problems.push(`asked another site for ${r.url()}`); });
+  page.on('console', (m) => { if (/Content Security Policy/.test(m.text())) problems.push(m.text()); });
   // a quick second click cuts the first page's animation short, which is fine
   page.on('pageerror', (e) => { if (!/^Transition was (skipped|aborted)/.test(e.message)) problems.push(e.message); });
 });
@@ -35,6 +36,22 @@ test('the home page shows every artist', async ({ page }) => {
   await page.goto('./');
   await expect(page.locator('#homeBody a.feat, #homeBody a.acard')).toHaveCount(collection.artists.length);
   for (const a of collection.artists) await expect(page.locator('#homeBody')).toContainText(a.artist.name);
+});
+
+test('the page uses its own fonts, and runs no script but its own', async ({ page }) => {
+  await page.goto('./');
+  await expect(page.locator('#homeBody a.feat').first()).toBeVisible();
+  expect(await page.evaluate(async () => { await document.fonts.ready; return document.fonts.check('16px Figtree'); })).toBe(true);
+  expect(await page.evaluate(() => [...document.fonts].filter((f) => f.status === 'loaded').map((f) => f.family))).toContain('Figtree');
+  await page.evaluate(() => {
+    document.body.insertAdjacentHTML('beforeend', '<img src="none.png" onerror="window.intruder = 1">');
+    const s = document.createElement('script');
+    s.textContent = 'window.intruder = 1';
+    document.body.append(s);
+  });
+  await expect.poll(() => problems.length).toBeGreaterThanOrEqual(2); // the browser reported both
+  expect(await page.evaluate(() => window.intruder)).toBeUndefined();
+  problems = [];
 });
 
 test('every artist page opens with all its paintings', async ({ page }) => {

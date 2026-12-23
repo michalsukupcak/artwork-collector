@@ -5,7 +5,7 @@ How the app is built and run. What it does and how it looks is in `claude/specif
 This repository is the only source of truth for the app's code, records, pictures and documents. For how the app looks, it is the design canvas ("Design" in the specification). The app began as a Claude artifact on 2026-12-14 and moved here on 2026-12-22; the artifact was deleted the same day. The design canvas (link in the specification) is a separate Claude artifact and stays.
 
 ## Layout
-- `site/`: what is published as is. `index.html` is the whole app, with no framework and no dependencies except Google Fonts. Next to it are `images/`, `manifest.json` (home-screen app), `cover.png` (1200×630 link preview) and the icons, all drawn from "Icon 6" on the design canvas:
+- `site/`: what is published as is. `index.html` is the whole app, with no framework and no dependencies, and asks nothing of any other site. Next to it are `images/`, `fonts/` (Figtree and JetBrains Mono from Google Fonts, Latin letters only, with their licences), `manifest.json` (home-screen app), `cover.png` (1200×630 link preview) and the icons, all drawn from "Icon 6" on the design canvas:
   - `app-icon.png` (512 px, rounded, transparent corners): browser tab and manifest
   - `app-icon-192.png`: the same at 192 px, for the manifest
   - `app-icon-maskable.png` (512 px, full square, art in the central safe zone): Android crops it to its own shape
@@ -31,6 +31,9 @@ Nothing is published until all three pass:
 - **The app:** the main paths in a real browser, on a phone and a computer: `python3 scripts/build.py && cd tests && npm ci && npm test`. A computer that has never run them first needs `npx playwright install chromium` in `tests/`.
 
 `collection/addresses.txt` makes sure that no painting disappears and no address changes unnoticed: the check fails when a listed one has no record. After adding artists or works, run `python3 scripts/build.py --add-addresses`. Delete a line only when the owner asked for that removal. Hidden works keep their line.
+
+## Security
+`index.html` has a content security policy: only its own script may run, and pictures, fonts and data come only from the site itself. `scripts/build.py` writes the script's hash into the policy, so look at the built `_site`, never at `site/` directly. Anything loaded from another site has to be allowed there first. Text from the records goes through `esc()` and links through `https()`.
 
 ## Speed
 - **Search** draws the first 48 works at once and more before the reader scrolls to the end, because drawing all of them stuttered on phones. The other grids are drawn whole: an artist has at most about 150 works.

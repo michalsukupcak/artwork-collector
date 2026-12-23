@@ -5,6 +5,8 @@ Usage: python3 scripts/build.py [--check | --add-addresses]
 --check only validates. --add-addresses first lists new artists and works in
 collection/addresses.txt; it never takes one off. Uses the standard library only.
 """
+import base64
+import hashlib
 import json
 import re
 import shutil
@@ -176,6 +178,15 @@ def add_addresses(root, artists):
     print(f"{len(new)} new addresses listed")
 
 
+def allow_script(html):
+    """Name the page's only script in its content security policy, by its hash."""
+    scripts = re.findall(r"<script>(.*?)</script>", html, re.S)
+    if len(scripts) != 1 or html.count("SCRIPT_HASH'") != 1:
+        sys.exit("site/index.html should have one script and one SCRIPT_HASH")
+    digest = base64.b64encode(hashlib.sha256(scripts[0].encode()).digest()).decode()
+    return html.replace("SCRIPT_HASH'", f"sha256-{digest}'")
+
+
 def main():
     data, errors = load()
     if "--add-addresses" in sys.argv:
@@ -189,6 +200,8 @@ def main():
         return
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(SITE, OUT)
+    page = OUT / "index.html"
+    page.write_text(allow_script(page.read_text("utf-8")), "utf-8")
     (OUT / "data").mkdir()
     (OUT / "data" / "collection.json").write_text(
         json.dumps(data, ensure_ascii=False, separators=(",", ":")), "utf-8")

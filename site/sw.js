@@ -5,11 +5,11 @@
 const PREFIX = 'artwork-collector-';
 const CACHE = PREFIX + 'v1';
 const HEAD_START = 1000; // ms, so that a normal connection always gets the newest page
-const FONTS = ['https://fonts.googleapis.com', 'https://fonts.gstatic.com'];
+const FONTS = ['figtree-latin', 'figtree-latin-ext', 'jetbrains-mono-latin', 'jetbrains-mono-latin-ext'].map((f) => 'fonts/' + f + '.woff2');
 
 self.addEventListener('install', (e) => {
   self.skipWaiting();
-  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', 'data/collection.json'])));
+  e.waitUntil(caches.open(CACHE).then((c) => c.addAll(['./', 'data/collection.json', ...FONTS])));
 });
 
 self.addEventListener('activate', (e) => {
@@ -35,7 +35,7 @@ const pageWithoutWaiting = async (req, network) => {
 self.addEventListener('fetch', (e) => {
   const req = e.request, url = new URL(req.url), scope = self.registration.scope;
   if (req.method !== 'GET') return;
-  if (FONTS.includes(url.origin) || url.href.startsWith(scope + 'images/')) {
+  if (url.href.startsWith(scope + 'images/') || url.href.startsWith(scope + 'fonts/')) {
     e.respondWith(caches.match(req).then((hit) => hit || fromNetwork(req)));
   } else if (req.mode === 'navigate' && url.href.startsWith(scope)) {
     const network = fromNetwork(req);
