@@ -1,7 +1,10 @@
 // Keeps what has been seen, so the site also opens offline.
-// The page and the collection come from the network first; pictures and fonts from the cache first.
+// Pictures and fonts come from the cache first, everything else from the network first.
+// A page that takes longer than HEAD_START opens from the cache, and its new version is saved for the next visit.
+// index.html itself shows the saved collection while it waits for the new one.
 const PREFIX = 'artwork-collector-';
 const CACHE = PREFIX + 'v1';
+const HEAD_START = 1000; // ms, so that a normal connection always gets the newest page
 const FONTS = ['https://fonts.googleapis.com', 'https://fonts.gstatic.com'];
 
 self.addEventListener('install', (e) => {
@@ -24,11 +27,20 @@ const fromNetwork = async (req) => {
   return res;
 };
 
+const pageWithoutWaiting = async (req, network) => {
+  const quick = await Promise.race([network.catch(() => null), new Promise((r) => setTimeout(r, HEAD_START))]);
+  return quick || (await caches.match(req, { ignoreSearch: true })) || network;
+};
+
 self.addEventListener('fetch', (e) => {
   const req = e.request, url = new URL(req.url), scope = self.registration.scope;
   if (req.method !== 'GET') return;
   if (FONTS.includes(url.origin) || url.href.startsWith(scope + 'images/')) {
     e.respondWith(caches.match(req).then((hit) => hit || fromNetwork(req)));
+  } else if (req.mode === 'navigate' && url.href.startsWith(scope)) {
+    const network = fromNetwork(req);
+    e.waitUntil(network.catch(() => {})); // finish saving the new version after the page has opened
+    e.respondWith(pageWithoutWaiting(req, network));
   } else if (url.href.startsWith(scope)) {
     e.respondWith(fromNetwork(req).catch(async (err) => {
       const hit = await caches.match(req, { ignoreSearch: true });

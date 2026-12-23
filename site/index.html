@@ -843,22 +843,35 @@ let rafPending = false;
 const changed = () => {
   if (rafPending) return;
   rafPending = true;
-  requestAnimationFrame(() => { rafPending = false; reindex(); flip(() => renderBase(false)); if (S.v.open) refreshViewer(); });
+  requestAnimationFrame(() => { rafPending = false; reindex(); const y = scrollY; flip(() => { renderBase(false); scrollTo(0, y); }); if (S.v.open) refreshViewer(); });
 };
 
 // data/collection.json is built from collection/ by scripts/build.py.
+// The copy that sw.js saved on an earlier visit is shown at once, and replaced when the network has a newer one.
 async function connect() {
-  const timer = setTimeout(() => { if (!S.loaded) { S.slow = true; renderBase(false); } }, 10000);
-  try {
-    const res = await fetch('data/collection.json', { cache: 'no-cache' });
-    if (!res.ok) throw new Error('HTTP ' + res.status);
-    const data = await res.json();
+  const url = 'data/collection.json';
+  let shown = '';
+  const show = (text) => {
+    if (text === shown) return;
+    const data = JSON.parse(text);
     S.settings = data.settings || {};
     S.artists = new Map(data.artists.map((a) => [a.id, normArtist(a.id, a.artist)]));
     for (const a of data.artists) S.raw.set(a.id, Object.entries(a.works).map(([slug, w]) => normWork(a.id, slug, w)));
     S.loaded = true; S.slow = false;
+    shown = text;
     changed();
+  };
+  const timer = setTimeout(() => { if (!S.loaded) { S.slow = true; renderBase(false); } }, 10000);
+  try {
+    const saved = await caches.match(url);
+    if (saved) show(await saved.text());
+  } catch (e) {} // no saved copy that can be read: wait for the network
+  try {
+    const res = await fetch(url, { cache: 'no-cache' });
+    if (!res.ok) throw new Error('HTTP ' + res.status);
+    show(await res.text());
   } catch (e) {
+    if (S.loaded) return; // offline: the saved copy stays
     S.err = 'error';
     renderBase(false);
     if (S.v.open) refreshViewer();
