@@ -9,6 +9,7 @@ const byYear = (list) => list.slice().sort(([, x], [, y]) => x.sortYear - y.sort
 const painter = collection.artists.find((a) => inBrowsing(a).length >= 3);
 const [[slug, work], [slug2, work2]] = byYear(inBrowsing(painter));
 const id = `${painter.id}/${slug}`, id2 = `${painter.id}/${slug2}`;
+const withoutAccents = (s) => s.normalize('NFD').replace(/[\u0300-\u036f]/g, '');
 const card = (page, wid) => page.locator(`.wk[data-wid="${wid}"]`);
 const viewer = (page) => page.getByRole('dialog');
 
@@ -68,10 +69,39 @@ test('search finds artists and paintings, also without accents', async ({ page }
   await expect(page.locator('#homeBody a.feat')).toContainText([painter.artist.name]);
   const [a, [accented, w]] = collection.artists.flatMap((x) => inBrowsing(x).map((e) => [x, e]))
     .find(([, [, x]]) => /[éèüöäáí]/.test(x.originalTitle || ''));
-  await search.fill(w.originalTitle.normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
+  await search.fill(withoutAccents(w.originalTitle));
   await expect(card(page, `${a.id}/${accented}`)).toBeVisible();
   await search.fill('no such painting');
   await expect(page.locator('#homeBody')).toContainText('Nothing found');
+});
+
+test('a search with many results draws the first ones, and the rest while scrolling', async ({ page }) => {
+  const found = collection.artists.flatMap(shown).filter(([, w]) => /a/i.test(withoutAccents(w.title + (w.originalTitle || '')))).length;
+  await page.goto('./');
+  const search = page.getByRole('searchbox');
+  // counted right after the key press, before anything can be added
+  const drawn = await search.evaluate((q) => { q.value = 'a'; q.dispatchEvent(new Event('input')); return document.querySelectorAll('.wk').length; });
+  expect(drawn).toBeGreaterThan(0);
+  expect(drawn).toBeLessThan(100);
+  await expect(page.locator('.rhead', { hasText: 'Works' })).toHaveText(`Works${found}`);
+
+  await expect(async () => {
+    await page.evaluate(() => scrollTo(0, document.documentElement.scrollHeight));
+    expect(await page.locator('.wk').count()).toBeGreaterThanOrEqual(found);
+  }).toPass({ intervals: [50] });
+  const ids = await page.locator('.wk').evaluateAll((cards) => cards.map((c) => c.dataset.wid));
+  expect(new Set(ids).size, 'each work once').toBe(found);
+  expect(ids).toHaveLength(found);
+
+  // opening a work far down and closing it leads back to the same place
+  const last = page.locator('.wk a.hit').last();
+  await last.scrollIntoViewIfNeeded();
+  const place = await page.evaluate(() => scrollY);
+  await last.click();
+  await expect(viewer(page)).toBeVisible();
+  await page.keyboard.press('Escape');
+  await expect(viewer(page)).toBeHidden();
+  expect(await page.evaluate(() => scrollY)).toBe(place);
 });
 
 test('selected paintings become a request that can be copied', async ({ page }) => {

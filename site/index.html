@@ -661,7 +661,7 @@ const S = {
   artists: new Map(), raw: new Map(), works: new Map(), byArtist: new Map(), settings: {}, pending: new Set(),
   loaded: false, slow: false, err: '', gated: false, animNext: true,
   sort: pref('sort', 'born'), q: '', wsort: pref('wsort', 'year'), gsort: pref('gsort', 'year'), subj: '', gArtist: '',
-  sel: new Map(), copied: false, tlPick: null, base: null, lists: {}, ctx: null, scroll: {}, expand: {}, heroClick: null, flipFrom: null,
+  found: { q: '', n: 0 }, sel: new Map(), copied: false, tlPick: null, base: null, lists: {}, ctx: null, scroll: {}, expand: {}, heroClick: null, flipFrom: null,
   v: { open: false, closing: false, id: null, z: 1, f: 1, tx: 0, ty: 0, nw: 0, nh: 0, dragX: 0, dir: 0, side: true, inApp: false, opener: null, intro: false, hiddenThumb: null, sideFor: null, loadedSrc: '' }
 };
 
@@ -1130,9 +1130,10 @@ function searchResults(q) {
   const as = [...S.artists.values()].filter((a) => fold(a.name + ' ' + a.sortName).includes(q)).sort((x, y) => (x.born ?? 0) - (y.born ?? 0));
   const ws = sortWorks([...S.works.values()].filter((w) => w.status !== 'hidden' && fold(w.title + ' ' + w.originalTitle).includes(q)), 'artist');
   S.lists.grid = ws.map((w) => w.id);
+  if (S.found.q !== q) S.found = { q, n: FOUND_STEP };
   let h = '';
   if (as.length) h += '<section><h2 class="rhead" data-k="h:artists">Artists<span>' + as.length + '</span></h2><div class="agrid">' + as.map((a, i) => card(a, i, 'a:' + a.id)).join('') + '</div></section>';
-  if (ws.length) h += '<section><h2 class="rhead" data-k="h:works">Works<span>' + ws.length + '</span></h2>' + masonryShell(ws, 'search', 0) + '</section>';
+  if (ws.length) h += '<section><h2 class="rhead" data-k="h:works">Works<span>' + ws.length + '</span></h2>' + masonryShell(ws, 'search', 0) + '<div id="foundEnd"></div></section>';
   return h || '<div class="empty" data-k="empty"><strong>Nothing found</strong>No artist name or artwork title matches “' + esc(S.q.trim()) + '”.</div>';
 }
 
@@ -1146,18 +1147,37 @@ function colCount(el) {
 }
 function layoutMasonry() {
   for (const el of document.querySelectorAll('[data-mas]')) {
-    const kind = el.dataset.mas, { list, i0 } = masonryData[kind] || { list: [], i0: 0 };
     const n = colCount(el);
     el.dataset.cols = n;
-    const cols = Array.from({ length: n }, () => ({ h: 0, html: '' }));
-    list.forEach((w, idx) => {
-      const ar = w.tw && w.th ? w.th / w.tw : 0.75;
-      const c = cols.reduce((m, x) => (x.h < m.h ? x : m), cols[0]);
-      c.h += ar + 0.3;
-      c.html += workCard(w, kind, i0 + idx);
-    });
-    el.innerHTML = cols.map((c) => '<div class="mcol">' + c.html + '</div>').join('');
+    el.innerHTML = '<div class="mcol"></div>'.repeat(n);
+    el.heights = Array(n).fill(0);
+    drawCards(el, 0, el.dataset.mas === 'search' ? S.found.n : Infinity);
   }
+  watchFoundEnd();
+}
+function drawCards(el, from, to) {
+  const kind = el.dataset.mas, { list, i0 } = masonryData[kind], hs = el.heights;
+  const html = hs.map(() => '');
+  list.slice(from, to).forEach((w, k) => {
+    const c = hs.indexOf(Math.min(...hs));
+    hs[c] += (w.tw && w.th ? w.th / w.tw : 0.75) + 0.3;
+    html[c] += workCard(w, kind, i0 + from + k);
+  });
+  [...el.children].forEach((col, c) => col.insertAdjacentHTML('beforeend', html[c]));
+}
+// A search can find hundreds of works, too many to draw at every key press.
+// The first ones come at once, and more before the reader scrolls to the end.
+const FOUND_STEP = 48;
+const foundEnd = new IntersectionObserver((seen) => {
+  const el = main.querySelector('[data-mas=search]');
+  if (!el || !seen.some((s) => s.isIntersecting) || S.found.n >= masonryData.search.list.length) return;
+  drawCards(el, S.found.n, S.found.n += FOUND_STEP);
+  watchFoundEnd();
+}, { rootMargin: '1500px 0px' });
+function watchFoundEnd() {
+  foundEnd.disconnect(); // observing afresh reports again if the end is still near
+  const end = $('#foundEnd');
+  if (end) foundEnd.observe(end);
 }
 function workCard(w, kind, i) {
   const a = S.artists.get(w.artist);

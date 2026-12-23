@@ -32,6 +32,9 @@ Nothing is published until all three pass:
 
 `collection/addresses.txt` makes sure that no painting disappears and no address changes unnoticed: the check fails when a listed one has no record. After adding artists or works, run `python3 scripts/build.py --add-addresses`. Delete a line only when the owner asked for that removal. Hidden works keep their line.
 
+## Speed
+- **Search** draws the first 48 works at once and more before the reader scrolls to the end, because drawing all of them stuttered on phones. The other grids are drawn whole: an artist has at most about 150 works.
+
 ## Records
 **`artist`**
 - `name`, `sortName` (surname for sorting), `born`, `died` (numbers), `nationality`, `movements` (list)
