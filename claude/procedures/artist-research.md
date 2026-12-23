@@ -83,7 +83,7 @@ Use WebSearch and WebFetch for text pages. The workspace reaches only the hosts 
 ## Output
 1. Write `collection/research/<artist-slug>.json`, in the form `{artist: {...}, works: [...]}`.
 2. Write `collection/artists/<artist-slug>.json` with `artist` (fields under "Records" in `claude/architecture.md`, `factsChecked: true`, `status: "details"`, no `cover`) and empty `works`. For an existing details-only artist, update the file.
-3. Add a new artist to the Artists table in `claude/specification.md`. Run `python3 scripts/build.py --check`, commit and push.
+3. Add a new artist to the Artists table in `claude/specification.md`. Run `python3 scripts/build.py --add-addresses`, which also checks everything, commit and push.
 4. Report to the owner:
    - dates, nationality and movements
    - how many works were chosen, and the top 15 titles

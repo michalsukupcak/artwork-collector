@@ -34,5 +34,5 @@ Each work id is the part between `- ` and ` | `. Check that each exists in `coll
    - **Browsing:** all the light details, `status: "browsing"`, `source` with its licence, `thumb` and `addedAt`. Set the artist's `status` to `browsing` and `cover` to the rank 1 work, unless the owner picked another.
    - **Gallery:** research medium, dimensions and location. Add them with `display`, `status: "gallery"` and `galleryAt`, and update `source` if the picture came from elsewhere.
 8. **Update** the Artists table and the totals in `claude/specification.md`, and add works left out or doubtful to `claude/history.md`. The first Gallery works fill screens that were empty: check that the design canvas still matches ("Design" in the specification).
-9. **Publish:** `python3 scripts/build.py --check`, commit, push to `main`, and check that the publishing run succeeded.
+9. **Publish:** `python3 scripts/build.py --add-addresses` (it also checks everything), commit, push to `main`, and check that the publishing run succeeded.
 10. **Report** how many works were added or moved, failures and substitutes, and works with only a small image (under about 1000 px).
