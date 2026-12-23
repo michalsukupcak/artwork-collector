@@ -14,13 +14,23 @@ This repository is the only source of truth for the app's code, records, picture
 - `site/images/<artist>/<work>/thumb.webp` and `display.webp`: the pictures.
 - `collection/settings.json`: `noun` ("painters", used in the home title) and `subjects`.
 - `collection/artists/<artist>.json`: one file per artist, `{artist: {...}, works: {<work-slug>: {...}}}`.
+- `collection/addresses.txt`: every artist and work that has a page, one per line (see "Checks").
 - `collection/research/<artist>.json`: the ranked painting lists from the Artist Research procedure. Not published on the site.
-- `scripts/build.py`: checks every record and picture, then writes `_site/` with all records joined into `data/collection.json`. Standard library only. `--check` only checks.
+- `scripts/build.py`: checks every record and picture, then writes `_site/` with all records joined into `data/collection.json`. Standard library only. `--check` only checks, and `--add-addresses` also lists new works in `collection/addresses.txt`.
 - `scripts/fetch_images.py` and `scripts/process_images.py`: download pictures one at a time, and resize them to WebP (needs Pillow). The Add Artwork To Gallery procedure uses them.
 - `claude/`: these docs, the history and the procedures.
-- `.github/workflows/pages.yml`: checks pull requests, and publishes every push to `main`.
+- `tests/`: the tests (see "Checks"). Playwright is the only package the project uses, and only here.
+- `.github/workflows/pages.yml`: runs all checks on pull requests and on every push to `main`, and publishes `main` only if they pass.
 
 Preview: `python3 scripts/build.py && python3 -m http.server -d _site`.
+
+## Checks
+Nothing is published until all three pass:
+- **Records:** `python3 scripts/build.py --check` refuses wrong years, unsafe links, missing pictures and pictures without a licence.
+- **Those rules themselves:** `python3 -m unittest discover tests`.
+- **The app:** the main paths in a real browser, on a phone and a computer: `python3 scripts/build.py && cd tests && npm ci && npm test`. A computer that has never run them first needs `npx playwright install chromium` in `tests/`.
+
+`collection/addresses.txt` makes sure that no painting disappears and no address changes unnoticed: the check fails when a listed one has no record. After adding artists or works, run `python3 scripts/build.py --add-addresses`. Delete a line only when the owner asked for that removal. Hidden works keep their line.
 
 ## Records
 **`artist`**
@@ -34,7 +44,7 @@ Preview: `python3 scripts/build.py && python3 -m http.server -d _site`.
 - `year` (display text) and `sortYear` (number)
 - `subject`: one value from `collection/settings.json`
 - `status`: `browsing`, `gallery` or `hidden`
-- `source`: `{site, pageUrl, imageUrl, licence}`, https only. For Creative Commons photos also `credit` (the photographer) and `licenceUrl`, which the viewer shows.
+- `source`: `{site, pageUrl, imageUrl, licence}`, https only, with an apostrophe written as `%27`. For Creative Commons photos also `credit` (the photographer) and `licenceUrl`, which the viewer shows.
 - `thumb`: `{path, w, h}`, with `path` as `<artist>/<work-slug>/thumb.webp`. The grid needs the pixel size.
 - Gallery works also: `display` (same shape), `medium`, `dimensions`, `location`, and `style` if it differs from the artist's movement
 - Optional dates: `addedAt`, `galleryAt`, `hiddenAt`

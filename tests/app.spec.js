@@ -1,0 +1,167 @@
+// What people do on the site every day, through the real page.
+// The paintings are looked up in the built collection, so adding or hiding works doesn't break a test.
+const { test, expect } = require('@playwright/test');
+const collection = require('../_site/data/collection.json');
+
+const shown = (a) => Object.entries(a.works).filter(([, w]) => w.status !== 'hidden');
+const inBrowsing = (a) => Object.entries(a.works).filter(([, w]) => w.status === 'browsing' && w.thumb);
+const byYear = (list) => list.slice().sort(([, x], [, y]) => x.sortYear - y.sortYear);
+const painter = collection.artists.find((a) => inBrowsing(a).length >= 3);
+const [[slug, work], [slug2, work2]] = byYear(inBrowsing(painter));
+const id = `${painter.id}/${slug}`, id2 = `${painter.id}/${slug2}`;
+const card = (page, wid) => page.locator(`.wk[data-wid="${wid}"]`);
+const viewer = (page) => page.getByRole('dialog');
+
+let problems;
+test.beforeEach(async ({ context, page }) => {
+  // no test may depend on Google Fonts
+  await context.route(/fonts\.(googleapis|gstatic)\.com/, (r) => r.fulfill({ contentType: 'text/css', body: '' }));
+  problems = [];
+  // a quick second click cuts the first page's animation short, which is fine
+  page.on('pageerror', (e) => { if (!/^Transition was (skipped|aborted)/.test(e.message)) problems.push(e.message); });
+});
+test.afterEach(() => expect(problems, 'errors in the page').toEqual([]));
+
+/** Opens the site with a changed copy of the collection. */
+async function openWith(page, address, change) {
+  const data = structuredClone(collection);
+  change(data.artists.find((a) => a.id === painter.id).works);
+  await page.route('**/data/collection.json', (r) => r.fulfill({ json: data }));
+  await page.goto(address);
+}
+
+test('the home page shows every artist', async ({ page }) => {
+  await page.goto('./');
+  await expect(page.locator('#homeBody a.feat, #homeBody a.acard')).toHaveCount(collection.artists.length);
+  for (const a of collection.artists) await expect(page.locator('#homeBody')).toContainText(a.artist.name);
+});
+
+test('every artist page opens with all its paintings', async ({ page }) => {
+  await page.goto('./');
+  for (const a of collection.artists) {
+    await page.goto(`#artist--${a.id}`);
+    await expect(page.getByRole('heading', { level: 1 })).toHaveText(a.artist.name);
+    await expect(page.locator('.wk')).toHaveCount(shown(a).length);
+  }
+});
+
+test('a painting opens from the artist page, steps to the next one and closes', async ({ page }) => {
+  await page.goto('./');
+  await page.locator(`a[href="#artist--${painter.id}"]`).first().click();
+  await card(page, id).locator('a.hit').click();
+  await expect(viewer(page).getByRole('heading', { level: 2 })).toHaveText(work.title);
+  await expect(page.locator('#vImg')).toBeVisible();
+  expect(await page.locator('#vImg').evaluate((img) => img.naturalWidth)).toBe(work.thumb.w);
+  await expect(viewer(page).locator('dl a').first()).toHaveAttribute('href', work.source.pageUrl);
+  await page.keyboard.press('ArrowRight');
+  await expect(viewer(page).getByRole('heading', { level: 2 })).not.toHaveText(work.title);
+  await expect(page).not.toHaveURL(new RegExp(`#work--${painter.id}--${slug}$`));
+  await page.getByRole('button', { name: 'Close viewer' }).click();
+  await expect(viewer(page)).toBeHidden();
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(painter.artist.name);
+});
+
+test('search finds artists and paintings, also without accents', async ({ page }) => {
+  await page.goto('./');
+  const search = page.getByRole('searchbox');
+  await search.fill(painter.artist.name.toUpperCase());
+  await expect(page.locator('#homeBody a.feat')).toContainText([painter.artist.name]);
+  const [a, [accented, w]] = collection.artists.flatMap((x) => inBrowsing(x).map((e) => [x, e]))
+    .find(([, [, x]]) => /[éèüöäáí]/.test(x.originalTitle || ''));
+  await search.fill(w.originalTitle.normalize('NFD').replace(/[\u0300-\u036f]/g, ''));
+  await expect(card(page, `${a.id}/${accented}`)).toBeVisible();
+  await search.fill('no such painting');
+  await expect(page.locator('#homeBody')).toContainText('Nothing found');
+});
+
+test('selected paintings become a request that can be copied', async ({ page }) => {
+  await page.goto(`#artist--${painter.id}`);
+  await card(page, id).locator('.mark').click();
+  await card(page, id2).locator('.mark').click();
+  await expect(page.locator('#selCount')).toHaveText('2 selected');
+  const lines = `\n- ${id} | ${work.title} (${work.year})\n- ${id2} | ${work2.title} (${work2.year})`;
+  const copied = () => page.evaluate(() => navigator.clipboard.readText());
+
+  await page.getByRole('button', { name: 'Copy request' }).click();
+  await expect(page.locator('#copyLbl')).toHaveText('Copied');
+  expect(await copied()).toBe('Artwork Collector: move to Gallery (follow claude/procedures/add-artwork-to-gallery.md)' + lines);
+
+  await page.getByRole('button', { name: 'Hide', exact: true }).click();
+  await page.getByRole('button', { name: 'Copy request' }).click();
+  await expect(page.locator('#copyLbl')).toHaveText('Copied');
+  expect(await copied()).toBe('Artwork Collector: hide (follow claude/procedures/hide-artwork.md)' + lines);
+});
+
+test('bookmarks open the right page, also old and wrong ones', async ({ page }) => {
+  await page.goto(`#work--${painter.id}--${slug}`);
+  await expect(viewer(page).getByRole('heading', { level: 2 })).toHaveText(work.title);
+  await page.goto('about:blank');
+  await page.goto(`#/artist/${painter.id}`);
+  await expect(page.getByRole('heading', { level: 1 })).toHaveText(painter.artist.name);
+  await page.goto('#artist--nobody');
+  await expect(page.locator('#main')).toContainText('Artist not found');
+  await page.goto(`#work--${painter.id}--nothing`);
+  await expect(viewer(page)).toContainText('Work not found');
+});
+
+test('the chosen sorting is still there after a reload', async ({ page }) => {
+  await page.goto('./');
+  const surname = page.getByRole('button', { name: 'Surname' });
+  await surname.click();
+  await page.reload();
+  await expect(surname).toHaveAttribute('aria-pressed', 'true');
+  const first = collection.artists.map((a) => a.artist).sort((x, y) => x.sortName.localeCompare(y.sortName))[0];
+  await expect(page.locator('#homeBody a.feat, #homeBody a.acard').first()).toContainText(first.name);
+});
+
+test('the timeline leads to an artist and a painting', async ({ page }) => {
+  await page.goto('#timeline');
+  await page.locator(`.tl-row[data-a="${painter.id}"]`).click();
+  await expect(page.locator('.dot')).toHaveCount(shown(painter).length);
+  await page.locator(`.dot[data-id="${id}"]`).click();
+  await expect(page.locator('#tldPop')).toContainText(work.title);
+  await page.locator('#tldPop').getByRole('link', { name: 'Open', exact: true }).click();
+  await expect(viewer(page).getByRole('heading', { level: 2 })).toHaveText(work.title);
+});
+
+test('what has been seen opens without a connection', async ({ page, context }) => {
+  await page.goto('./');
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.waitForFunction(() => navigator.serviceWorker.controller);
+  await page.goto(`#work--${painter.id}--${slug}`);
+  await expect(page.locator('#vImg')).toBeVisible();
+  await page.waitForFunction((u) => caches.match(u), `images/${work.thumb.path}`);
+  await context.setOffline(true);
+  await page.reload();
+  await expect(viewer(page).getByRole('heading', { level: 2 })).toHaveText(work.title);
+  await expect(page.locator('#vImg')).toBeVisible();
+});
+
+test.describe('with a changed collection', () => {
+  test.use({ serviceWorkers: 'block' }); // it would answer before the changed copy does
+
+  test('a painting in Gallery has its badge and cannot be selected again', async ({ page }) => {
+    await openWith(page, `#artist--${painter.id}`, (works) => { Object.assign(works[slug], { status: 'gallery', medium: 'Oil on canvas' }); });
+    await expect(card(page, id)).toContainText('In Gallery');
+    await expect(card(page, id).locator('.mark')).toHaveCount(0);
+    await page.goto('#gallery');
+    await card(page, id).locator('a.hit').click();
+    await expect(viewer(page)).toContainText('Oil on canvas');
+  });
+
+  test('a hidden painting is only listed under Hidden', async ({ page }) => {
+    await openWith(page, `#artist--${painter.id}`, (works) => { works[slug].status = 'hidden'; delete works[slug].thumb; });
+    await expect(page.locator('.wk')).toHaveCount(shown(painter).length - 1);
+    await expect(card(page, id)).toHaveCount(0);
+    await page.goto(`#artist--${painter.id}--hidden`);
+    await expect(page.locator('.hrow')).toContainText([work.title]);
+    await page.goto(`#timeline--${painter.id}`);
+    await expect(page.locator('.dot')).toHaveCount(shown(painter).length - 1);
+  });
+
+  test('a collection that cannot be reached is explained', async ({ page }) => {
+    await page.route('**/data/collection.json', (r) => r.abort());
+    await page.goto('./');
+    await expect(page.locator('#main')).toContainText('Try again later');
+  });
+});
