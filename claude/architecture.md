@@ -10,7 +10,7 @@ This repository is the only source of truth for the app's code, records, picture
   - `app-icon-192.png`: the same at 192 px, for the manifest
   - `app-icon-maskable.png` (512 px, full square, art in the central safe zone): Android crops it to its own shape
   - `apple-touch-icon.png` (180 px, full square): iPhone and iPad home screens
-- `site/sw.js`: a service worker that keeps what has been seen for offline use. The page and the collection come from the network first. Pictures come from its cache first, so if a picture is replaced under the same name, raise the version in `CACHE`.
+- `site/sw.js`: a service worker that keeps what has been seen for offline use. The page comes from the network, or from the cache if that takes over a second; the new version is then saved for the next visit. The app shows the saved collection at once and replaces it when a newer one arrives. Pictures come from its cache first, so if a picture is replaced under the same name, raise the version in `CACHE`.
 - `site/images/<artist>/<work>/thumb.webp` and `display.webp`: the pictures.
 - `collection/settings.json`: `noun` ("painters", used in the home title) and `subjects`.
 - `collection/artists/<artist>.json`: one file per artist, `{artist: {...}, works: {<work-slug>: {...}}}`.

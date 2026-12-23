@@ -137,6 +137,35 @@ test('what has been seen opens without a connection', async ({ page, context }) 
   await expect(page.locator('#vImg')).toBeVisible();
 });
 
+test('on a slow connection the saved copy comes first, and the update follows', async ({ page, context, baseURL }) => {
+  // the longest page in a tall window: without its paintings it needs no scrolling, so the reader's place is easily lost
+  const longest = collection.artists.reduce((a, b) => (shown(b).length > shown(a).length ? b : a));
+  const [[first], [second, renamed]] = byYear(inBrowsing(longest));
+  const firstId = `${longest.id}/${first}`, secondId = `${longest.id}/${second}`;
+  await page.setViewportSize({ width: page.viewportSize().width, height: 1400 });
+  await page.goto(`#artist--${longest.id}`);
+  await page.evaluate(() => navigator.serviceWorker.ready);
+  await page.waitForFunction(() => navigator.serviceWorker.controller);
+
+  // from here on, the network answers only when the test says so
+  let answer;
+  const answered = new Promise((resolve) => { answer = resolve; });
+  const news = structuredClone(collection);
+  news.artists.find((a) => a.id === longest.id).works[second].title = 'Renamed since the last visit';
+  await context.route(baseURL, async (r) => { await answered; await r.continue(); });
+  await context.route('**/data/collection.json', async (r) => { await answered; await r.fulfill({ json: news }); });
+
+  await page.reload({ waitUntil: 'commit' });
+  await expect(card(page, secondId)).toContainText(renamed.title);
+  await card(page, firstId).locator('.mark').click();
+  await page.evaluate(() => scrollTo(0, 700));
+
+  answer();
+  await expect(card(page, secondId)).toContainText('Renamed since the last visit');
+  await expect(page.locator('#selCount')).toHaveText('1 selected');
+  expect(await page.evaluate(() => scrollY), 'the reader stays where they were').toBe(700);
+});
+
 test.describe('with a changed collection', () => {
   test.use({ serviceWorkers: 'block' }); // it would answer before the changed copy does
 
