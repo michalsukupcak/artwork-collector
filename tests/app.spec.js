@@ -112,6 +112,7 @@ test.describe('when pictures do not load', () => {
     await page.keyboard.press('ArrowLeft');
     await expect(viewer(page).getByRole('heading', { level: 2 })).toHaveText(work.title);
 
+    await expect(again).toBeVisible(); // or this picture would load by itself
     broken = false;
     await again.click();
     await expect(page.locator('#vImg')).toBeVisible();
