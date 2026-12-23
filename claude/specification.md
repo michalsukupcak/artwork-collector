@@ -8,7 +8,7 @@ What the Artwork Collector app does and how it looks (agreed 2026-12-14). How it
 - A personal app for browsing artworks by favorite artists. Painters for now; more artists and kinds of art may come later.
 - **The app is read-only.** Claude makes every change (adding artists, adding works, moving works to Gallery) when the owner asks in chat.
 - **Only artists the owner has started get paintings.** An artist can be on the home page with only basic details until then. All 14 artists have been started (the Artists table below).
-- **The design canvas matches the app.** It shows every screen, and is updated whenever what the app does or shows changes. See "Design" below.
+- **The design comes first.** The design canvas shows every screen, and every visible change is proposed and approved there before it is built. See "Design" below.
 - **Work happens in separate chats.** Building the app, design, adding each new artist and each Gallery request get their own chats. See "Working across chats" below.
 - **Every page can be bookmarked.** Each page has its own address (the list is in `claude/architecture.md`).
 
@@ -107,8 +107,8 @@ All 14 are researched, with dates, nationality and movements checked: 732 works 
 6. **Downloading:** Claude fetches the images itself, so the owner never has to save anything. A work Claude can't fetch, or whose photo can't be reused, is reported.
 
 ## Design
-**Direction: Lumen** (chosen 2026-12-14). The design canvas is "Artwork Collector design proposals" (https://claude.ai/artifact/2ExBRRjy1NWLi7wrasrQaE).
-- **Canvas rule** (the owner's, 2026-12-22): the canvas covers every screen of the app, on phone and desktop, including empty and error states. A change to what the app shows isn't finished until the canvas shows it too. The published app and this document win where an older artboard differs.
+**Direction: Lumen** (chosen 2026-12-14). The design canvas is "Artwork Collector - Design" (https://claude.ai/artifact/2ExBRRjy1NWLi7wrasrQaE).
+- **Canvas rule** (the owner's, 2026-12-23): the pages "Design - Mobile", "Design - Tablet", "Design - Web" and "Icon" are the source of truth. The Design pages cover the app's screens, including empty and error states. Every visible change starts as a page "Proposal: [name]". After the owner approves it, it moves to the permanent pages, is built from them, and the Proposal is deleted.
 - **Look:** near-black background (#0A0B0E), periwinkle accent (#DDE4FF fills, #B9C8FF lines and links), Figtree font, frosted-glass bars and panels, and a soft blurred glow taken from the painting on screen.
 - **App icon** (changed 2026-12-17 to "Icon 6", chosen from seven options on the design canvas): a near-black rounded tile with a warm red glow and two tilted paintings, in the layout of the selected card on the cover. In front is a John Martin–style apocalyptic sky (fiery break in the clouds, lightning, jagged cliffs, a tiny city), outlined in periwinkle with a check badge. Behind it is a Turner-style golden sun vortex with a small sail. The same icon is used for the browser tab and the home-screen icon. Which files and sizes, and where each applies, is in `claude/architecture.md`.
 - **Navigation:** Artists, Gallery, Timeline. On phones, a floating pill bar at the bottom. On desktop, a left side rail with a short note that the app is read-only.
