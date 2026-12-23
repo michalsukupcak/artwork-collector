@@ -227,7 +227,7 @@ body.vopen .pill,body.vopen .selp{display:none}
 .wk .hit{padding:0;border:0;background:none;text-align:left;display:flex;flex-direction:column;gap:10px;border-radius:18px}
 .ph{position:relative;display:block;width:100%;border-radius:18px;overflow:hidden;background:#16181E}
 .ph img{display:block;width:100%;height:100%;object-fit:contain}
-.ph .noimg{position:absolute;inset:0;display:grid;place-items:center;font-size:13px;color:var(--mut2)}
+.ph .noimg{position:absolute;inset:0;display:grid;place-items:center;padding:12px;text-align:center;font-size:13px;color:var(--mut2)}
 .wk.sel .ph{box-shadow:0 0 0 3px var(--bg),0 0 0 5px var(--link)}
 .wk.gal .ph img{opacity:.55}
 .mark{position:absolute;z-index:2;top:4px;right:4px;width:48px;height:48px;padding:0;border:0;border-radius:24px;background:none;display:grid;place-items:center;color:transparent}
@@ -393,6 +393,10 @@ a.tl-row:hover .tl-bar{filter:brightness(1.3)}
 .vstage img.vghost{pointer-events:none}
 .vstage .vmsg[hidden]{display:none}
 .vstage .vmsg{position:absolute;inset:0;display:grid;place-items:center;color:var(--mut);font-size:15px;padding:24px;text-align:center}
+.vfail{display:flex;flex-direction:column;align-items:center;gap:16px}
+.vfail p{max-width:300px}
+.vfail button{height:48px;padding:0 20px;border-radius:24px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.08);color:var(--ink);font-size:15px;font-weight:600;white-space:nowrap}
+.vfail button:hover{background:rgba(255,255,255,.14)}
 .snav{position:absolute;z-index:2;top:50%;transform:translateY(-50%);width:56px;height:56px;border-radius:28px;border:1px solid rgba(255,255,255,.14);background:rgba(30,33,41,.6);backdrop-filter:blur(16px);display:grid;place-items:center;color:var(--ink)}
 .snav.p{left:24px}.snav.n{right:24px}
 .snav:disabled{opacity:.3;cursor:default}
@@ -603,7 +607,7 @@ kbd{font:600 12px/1 Figtree,sans-serif;min-width:22px;height:22px;padding:0 6px;
     </div>
     <div class="vstage" id="vStage">
       <img class="art" id="vImg" alt="" draggable="false">
-      <div class="vmsg" id="vMsg" hidden></div>
+      <div class="vmsg" id="vMsg" aria-live="polite" hidden></div>
       <button class="snav p" type="button" data-act="vprev" aria-label="Previous work"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px"><path d="M15 5l-7 7 7 7"/></svg></button>
       <button class="snav n" type="button" data-act="vnext" aria-label="Next work"><svg class="ico" viewBox="0 0 24 24" aria-hidden="true" style="width:22px;height:22px"><path d="M9 5l7 7-7 7"/></svg></button>
     </div>
@@ -662,7 +666,7 @@ const S = {
   loaded: false, slow: false, err: '', gated: false, animNext: true,
   sort: pref('sort', 'born'), q: '', wsort: pref('wsort', 'year'), gsort: pref('gsort', 'year'), subj: '', gArtist: '',
   found: { q: '', n: 0 }, sel: new Map(), copied: false, tlPick: null, base: null, lists: {}, ctx: null, scroll: {}, expand: {}, heroClick: null, flipFrom: null,
-  v: { open: false, closing: false, id: null, z: 1, f: 1, tx: 0, ty: 0, nw: 0, nh: 0, dragX: 0, dir: 0, side: true, inApp: false, opener: null, intro: false, hiddenThumb: null, sideFor: null, loadedSrc: '' }
+  v: { open: false, closing: false, id: null, z: 1, f: 1, tx: 0, ty: 0, nw: 0, nh: 0, dragX: 0, dir: 0, side: true, inApp: false, opener: null, intro: false, hiddenThumb: null, sideFor: null, loadedSrc: '', retry: false }
 };
 
 /* ---------- motion: Material 3 Expressive springs ---------- */
@@ -1199,6 +1203,11 @@ function workCard(w, kind, i) {
   return head + '<a class="hit" href="' + workHash(w.id) + '" data-ctx="grid" aria-label="' + esc(w.title + ', open') + '"><span class="ph" style="aspect-ratio:' + ar + '">' + img + attr + '</span>' + cap + '</a></div>';
 }
 
+// errors of pictures don't bubble, so they are caught on the way down
+main.addEventListener('error', (e) => {
+  if (e.target.matches('.wk .ph img')) e.target.outerHTML = '<span class="noimg">Picture didn’t load</span>';
+}, true);
+
 /* artist */
 function artist(r) {
   const a = S.artists.get(r.a);
@@ -1600,7 +1609,7 @@ function openViewer(id) {
     V.intro = true;
     chrome(false);
   }
-  if (V.id !== id) { V.id = id; V.z = 1; V.nw = 0; V.loadedSrc = ''; V.dragX = 0; }
+  if (V.id !== id) { V.retry = false; V.id = id; V.z = 1; V.nw = 0; V.loadedSrc = ''; V.dragX = 0; }
   if (!S.ctx || !S.ctx.includes(id)) { const w = S.works.get(id); S.ctx = w ? defaultCtx(w) : null; }
   refreshViewer();
   if (first) setTimeout(() => $('#vClose').focus({ preventScroll: true }), 0);
@@ -1627,6 +1636,7 @@ function intro() {
   if (first) V.introAnim = anim(vImg, [{ transform: shrunk(0, 0.86), opacity: 0 }, { transform: final, opacity: 1 }], 'ss');
   else V.introAnim = anim(vImg, [{ opacity: 0 }, { opacity: 1 }], 'de');
 }
+const V_LOADING = '<div><div class="loader" aria-hidden="true"><i></i></div>Loading…</div>';
 function refreshViewer() {
   const id = V.id, w = S.works.get(id);
   const msg = $('#vMsg');
@@ -1635,7 +1645,7 @@ function refreshViewer() {
   $('#vInfo').setAttribute('aria-pressed', V.side);
   if (!w) {
     vImg.hidden = true; msg.hidden = false;
-    msg.innerHTML = S.err ? gateMsg() : S.loaded && !S.pending.size ? 'This work isn’t in the collection. It may have been renamed or removed.' : '<div><div class="loader" aria-hidden="true"><i></i></div>Loading…</div>';
+    msg.innerHTML = S.err ? gateMsg() : S.loaded && !S.pending.size ? 'This work isn’t in the collection. It may have been renamed or removed.' : V_LOADING;
     $('#vWhere').textContent = '';
     side.innerHTML = '<h2 class="vtitle" id="vTitle">' + (S.err ? 'Couldn’t load' : S.loaded ? 'Work not found' : 'Loading') + '</h2>';
     for (const b of document.querySelectorAll('[data-act=vprev],[data-act=vnext]')) b.disabled = true;
@@ -1653,13 +1663,25 @@ function refreshViewer() {
   if (gsrc && glow.getAttribute('src') !== gsrc) { glow.src = gsrc; if (!V.intro) anim(glow, [{ opacity: 0 }, { opacity: 0.5 }], 'se'); }
   if (!src) { vImg.hidden = true; msg.hidden = false; msg.textContent = w.status === 'hidden' ? 'This work is hidden, so its images were removed. The original is linked in the details.' : 'No image for this work yet.'; V.loadedSrc = ''; }
   else if (V.loadedSrc !== src) {
-    msg.hidden = true;
+    const again = V.retry;
+    msg.hidden = !again;
+    if (again) msg.innerHTML = V_LOADING;
+    V.retry = false;
     V.loadedSrc = src;
     vImg.hidden = true;
     vImg.alt = w.title + ', ' + a.name + ', ' + w.year;
-    const setSrc = (u, keep) => {
+    // shown only if no picture of this work could be loaded
+    const failed = () => {
+      if (V.id !== id || V.loadedSrc !== src || V.nw || V.closing) return;
+      msg.innerHTML = '<div class="vfail"><p>The picture didn’t load. Check your connection and try again.</p><button type="button" data-act="vretry">Try again</button></div>';
+      msg.hidden = false;
+      if (again) $('button', msg).focus({ preventScroll: true });
+    };
+    const setSrc = (u, keep, onFail) => {
+      vImg.onerror = onFail;
       vImg.onload = () => {
         if (V.id !== id) return;
+        msg.hidden = true;
         const cx = vStage.clientWidth / 2, cy = vStage.clientHeight / 2;
         let rx = 0.5, ry = 0.5, z = 1;
         if (keep && V.nw) { const s = V.f * V.z; rx = (cx - V.tx) / s / V.nw; ry = (cy - V.ty) / s / V.nh; z = V.z; }
@@ -1677,15 +1699,16 @@ function refreshViewer() {
       vImg.src = u;
     };
     if (w.thumb && src !== w.thumb) {
-      setSrc(w.thumb, false);
+      setSrc(w.thumb, false, null); // the high-resolution one below may still arrive
       const big = new Image();
       big.onload = () => {
-        const swap = () => { if (V.id === id && V.loadedSrc === src && !V.closing) setSrc(src, true); };
+        const swap = () => { if (V.id === id && V.loadedSrc === src && !V.closing) setSrc(src, V.nw > 0, failed); };
         const run = V.introAnim && V.introAnim.playState === 'running' ? V.introAnim : null;
         if (run) run.finished.then(swap, swap); else swap();
       };
+      big.onerror = failed;
       big.src = src;
-    } else setSrc(src, false);
+    } else setSrc(src, false, failed);
   }
   // details
   const style = w.style || a.movements.join(', ');
@@ -1714,6 +1737,12 @@ function refreshViewer() {
   V.sideFor = id;
   syncVSel(false);
   if (V.nw) { calcFit(); clampPan(); apply(); }
+}
+function retryPicture() {
+  V.retry = true; V.loadedSrc = '';
+  $('#vGlow').removeAttribute('src');
+  $('#vClose').focus({ preventScroll: true }); // the button that was pressed is about to go
+  refreshViewer();
 }
 function calcFit() {
   const W = vStage.clientWidth, H = vStage.clientHeight;
@@ -1961,6 +1990,7 @@ document.addEventListener('click', (e) => {
   else if (act === 'zfit') fit();
   else if (act === 'vinfo') toggleSide();
   else if (act === 'vsel') toggleVSel();
+  else if (act === 'vretry') retryPicture();
 });
 document.addEventListener('keydown', (e) => {
   if (e.defaultPrevented || e.metaKey || e.ctrlKey || e.altKey) return;

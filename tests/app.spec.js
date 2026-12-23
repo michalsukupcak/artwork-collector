@@ -75,6 +75,59 @@ test('search finds artists and paintings, also without accents', async ({ page }
   await expect(page.locator('#homeBody')).toContainText('Nothing found');
 });
 
+test.describe('when pictures do not load', () => {
+  test.use({ serviceWorkers: 'block' }); // it would answer from its cache
+
+  test('the viewer says so, and Try again brings the painting', async ({ page }) => {
+    let broken = true;
+    await page.route('**/images/**', (r) => (broken ? r.abort() : r.continue()));
+    await page.goto(`#work--${painter.id}--${slug}`);
+    const message = viewer(page).getByText('The picture didn’t load. Check your connection and try again.');
+    const again = viewer(page).getByRole('button', { name: 'Try again' });
+    await expect(message).toBeVisible();
+    await again.click();
+    await expect(message).toBeVisible();
+    await expect(again).toBeFocused();
+
+    await page.keyboard.press('ArrowRight');
+    await expect(viewer(page).getByRole('heading', { level: 2 })).not.toHaveText(work.title);
+    await expect(again).toBeVisible();
+    await page.keyboard.press('ArrowLeft');
+    await expect(viewer(page).getByRole('heading', { level: 2 })).toHaveText(work.title);
+
+    broken = false;
+    await again.click();
+    await expect(page.locator('#vImg')).toBeVisible();
+    await expect(message).toBeHidden();
+  });
+
+  test('the cards in a grid say so, and still open and select', async ({ page }) => {
+    await page.route(`**/images/${id}/thumb.webp`, (r) => r.abort());
+    await page.goto(`#artist--${painter.id}`);
+    await expect(card(page, id)).toContainText('Picture didn’t load');
+    await expect(card(page, id2)).not.toContainText('Picture didn’t load');
+    await card(page, id).locator('.mark').click();
+    await expect(page.locator('#selCount')).toHaveText('1 selected');
+    await card(page, id).locator('a.hit').click();
+    await expect(viewer(page).getByRole('button', { name: 'Try again' })).toBeVisible();
+  });
+
+  test('a Gallery work shows whichever of its two pictures loads', async ({ page }) => {
+    // the second work's thumbnail stands in for the high-resolution picture
+    const change = (works) => { Object.assign(works[slug], { status: 'gallery', display: { ...work2.thumb, path: `${id2}/thumb.webp` } }); };
+    let missing = `${id}/thumb.webp`;
+    await page.route('**/images/**', (r) => (r.request().url().endsWith(missing) ? r.abort() : r.continue()));
+    await openWith(page, `#work--${painter.id}--${slug}`, change);
+    await expect(page.locator('#vImg')).toBeVisible();
+    await expect(page.locator('#vImg')).toHaveAttribute('src', `images/${id2}/thumb.webp`);
+    missing = `${id2}/thumb.webp`;
+    await page.reload();
+    await expect(page.locator('#vImg')).toBeVisible();
+    await expect(page.locator('#vImg')).toHaveAttribute('src', `images/${id}/thumb.webp`);
+    await expect(viewer(page).getByRole('button', { name: 'Try again' })).toHaveCount(0);
+  });
+});
+
 test('a search with many results draws the first ones, and the rest while scrolling', async ({ page }) => {
   const found = collection.artists.flatMap(shown).filter(([, w]) => /a/i.test(withoutAccents(w.title + (w.originalTitle || '')))).length;
   await page.goto('./');
