@@ -2,7 +2,7 @@
 
 How the app is built and run. What it does and how it looks is in `claude/specification.md`. Each fact lives in only one of the two docs.
 
-This repository is the only source of truth. The app began as a Claude artifact on 2026-12-14 and moved here on 2026-12-22; the artifact was deleted the same day. The design canvas (link in the specification) is a separate Claude artifact and stays.
+This repository is the only source of truth for the app's code, records, pictures and documents. For how the app looks, it is the design canvas ("Design" in the specification). The app began as a Claude artifact on 2026-12-14 and moved here on 2026-12-22; the artifact was deleted the same day. The design canvas (link in the specification) is a separate Claude artifact and stays.
 
 ## Layout
 - `site/`: what is published as is. `index.html` is the whole app, with no framework and no dependencies except Google Fonts. Next to it are `images/`, `manifest.json` (home-screen app), `cover.png` (1200×630 link preview) and the icons, all drawn from "Icon 6" on the design canvas:
