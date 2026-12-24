@@ -1,0 +1,25 @@
+# Copy of the design
+
+A copy of the design artifact, as a backup. Never edit it by hand, and never build from it while the artifact exists.
+
+- **Artifact:** [Artwork Collector - Design](https://claude.ai/artifact/2ExBRRjy1NWLi7wrasrQaE), made from the "Design" type
+- **Version:** `1798070075-f586`
+- **Copied:** 2026-12-24
+- **`project/`:** all 122 files of the artifact: 121 artboards and `canvas.json`, the index with pages, positions, titles and notes. The files of the Design type itself are left out.
+- **`assets/`:** 57 of the artifact's 72 uploaded pictures, named by their ID. The other 15 are left out on purpose: they are small photos of John Martin paintings from the deleted first ideas, no artboard uses them, and they have no recorded source or licence, which this public repository requires.
+- **Fonts:** none are uploaded. The artboards load Figtree and JetBrains Mono from Google Fonts. Copies are in `site/fonts/`.
+
+The paintings are the same files as in `site/images/`. Their sources, licences and credits are in `collection/artists/`, and "Pictures" in the main README applies to them too.
+
+## Update it
+
+After every approved change to the design: copy all of the artifact's own files and uploaded pictures again, delete what is gone from the artifact, compare the number of files and pictures with it (57 + 15 left out), and update the version, date and numbers above.
+
+## Restore it in another account
+
+1. Create a new artifact from the "Design" type, titled "Artwork Collector - Design", and read that type's instructions.
+2. Upload every file in `assets/`, and note the new ID of each. The file name without its extension is the old ID.
+3. Work on a scratch copy of `project/`. In all its files, replace each `/_blob/[old ID]` with `/_blob/[new ID]`.
+4. Publish the files under `project/`, with the same names. The artboards link to each other by file name, so a renamed file breaks the clickable prototype. They also refer to `support.js`, which the Design type provides.
+5. Check that all four pages open (Design - Mobile, Design - Tablet, Design - Web, Icon), that pictures show, and that the links work in Play.
+6. Replace the link to the artifact in `CLAUDE.md`, `claude/specification.md` and this file.
