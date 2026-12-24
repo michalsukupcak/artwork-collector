@@ -3,7 +3,19 @@ name: Publish site
 on:
   push:
     branches: [main]
+    paths:
+      - .github/workflows/pages.yml
+      - collection/**
+      - scripts/**
+      - site/**
+      - tests/**
   pull_request:
+    paths:
+      - .github/workflows/pages.yml
+      - collection/**
+      - scripts/**
+      - site/**
+      - tests/**
   workflow_dispatch:
 
 permissions:
