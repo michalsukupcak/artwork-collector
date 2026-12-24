@@ -1,6 +1,12 @@
 # Decisions
 
-Important decisions and why they were made, newest first. Old ones are never edited, only marked as replaced. "Not recorded" means that the owner chose it without a reason that anyone wrote down.
+Important decisions and why they were made, newest first. Old ones are never edited, only marked as replaced. "The owner's choice" means that the owner was asked, and the reason doesn't matter for later work.
+
+## 2026-12-24: The app has a dark theme only
+
+- **Why:** It looks cooler and fits the art world better.
+- **Rejected:** A light theme, which the owner's general rules for apps ask for unless they say otherwise.
+- **Status:** valid
 
 ## 2026-12-24: The repository holds the project's memory, and documents alone don't publish the site
 
@@ -40,13 +46,13 @@ Important decisions and why they were made, newest first. Old ones are never edi
 
 ## 2026-12-22: Web app only, no Android app
 
-- **Why:** Not recorded. The owner tried a web-based and a native Android app, then had everything made for them deleted the same day. The site can be added to a phone's home screen.
+- **Why:** The owner's choice. The owner tried a web-based and a native Android app, then had everything made for them deleted the same day. The site can be added to a phone's home screen.
 - **Rejected:** Both Android versions.
 - **Status:** valid
 
 ## 2026-12-22: 79 thumbnails without a confirmed open licence are published
 
-- **Why:** Not recorded. The owner chose it after being told that some sources set conditions this doesn't meet. It covers only those 79 thumbnails, not new works or Gallery pictures. The README invites rights holders to ask for removal.
+- **Why:** The owner's choice. The owner chose it after being told that some sources set conditions this doesn't meet. It covers only those 79 thumbnails, not new works or Gallery pictures. The README invites rights holders to ask for removal.
 - **Rejected:** Looking for free copies on Wikimedia Commons first, and leaving the 79 pictures out.
 - **Status:** valid
 
@@ -58,13 +64,13 @@ Important decisions and why they were made, newest first. Old ones are never edi
 
 ## 2026-12-21: Tivadar Csontváry Kosztka is not in the collection
 
-- **Why:** Not recorded. Removed at the owner's request, and Pierre-Jacques Volaire was added instead. Don't add him back unless the owner asks.
+- **Why:** The owner's choice. Removed at the owner's request, and Pierre-Jacques Volaire was added instead. Don't add him back unless the owner asks.
 - **Rejected:** Nothing else was discussed.
 - **Status:** valid
 
 ## 2026-12-17: Willy Kriegel is not in the collection
 
-- **Why:** Not recorded. Removed at the owner's request. Don't add him back unless the owner asks.
+- **Why:** The owner's choice. Removed at the owner's request. Don't add him back unless the owner asks.
 - **Rejected:** Nothing else was discussed.
 - **Status:** valid
 
@@ -106,7 +112,7 @@ Important decisions and why they were made, newest first. Old ones are never edi
 
 ## 2026-12-15: Thumbnails are 500 px on the long side, WebP quality 82
 
-- **Why:** Not recorded. Accepted limit: tall pictures look a little soft on high-density screens.
+- **Why:** The owner's choice. Accepted limit: tall pictures look a little soft on high-density screens.
 - **Rejected:** Sizing by width (640 px), which was suggested and not adopted.
 - **Status:** valid
 
@@ -130,6 +136,6 @@ Important decisions and why they were made, newest first. Old ones are never edi
 
 ## 2026-12-14: The app is read-only
 
-- **Why:** Not recorded. It was in the owner's first description of the app. The owner copies a request into a chat, and Claude makes the change.
+- **Why:** What could be set up at the time was limited. It was in the owner's first description of the app. The owner copies a request into a chat, and Claude makes the change.
 - **Rejected:** Uploading from inside the app, and personal notes on works.
 - **Status:** valid

@@ -18,3 +18,4 @@ Finished and dropped lines are deleted. Loose ends per artist, such as missing p
 
 - More works by artists already in the app, up to 50 at a time. Good candidates that just missed the first 100 are noted for Church, Grimshaw, Turner and Klever.
 - More artists, and other kinds of art than painting.
+- Firebase for hosting, sign-in and a database, once a feature needs a backend, such as moving works to Gallery from the site itself. Until then GitHub Pages is enough.
