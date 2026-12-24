@@ -1,0 +1,1548 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-14T18:20:41Z"
+ },
+ "title": "Artwork Collector - Design",
+ "launch": {
+  "view": "canvas",
+  "page": "phone"
+ },
+ "pages": [
+  {
+   "id": "phone",
+   "name": "Design - Mobile"
+  },
+  {
+   "id": "tablet",
+   "name": "Design - Tablet"
+  },
+  {
+   "id": "desktop",
+   "name": "Design - Web"
+  },
+  {
+   "id": "icons",
+   "name": "Icon"
+  }
+ ],
+ "boards": {
+  "Icon-6-ApocalypseAndTurnerSun.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 560,
+   "h": 740,
+   "title": "Icon 6 · Apocalypse and Turner sun (in the app now)",
+   "page": "icons"
+  },
+  "P-Home.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 390,
+   "h": 3542,
+   "title": "Artists",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-HomeSurname.dc.html": {
+   "x": 470,
+   "y": 0,
+   "w": 390,
+   "h": 3542,
+   "title": "Artists by surname",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-HomeMovement.dc.html": {
+   "x": 940,
+   "y": 0,
+   "w": 390,
+   "h": 1800,
+   "title": "Artists by movement",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-HomeNationality.dc.html": {
+   "x": 1410,
+   "y": 0,
+   "w": 390,
+   "h": 1800,
+   "title": "Artists by nationality",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-Search.dc.html": {
+   "x": 1880,
+   "y": 0,
+   "w": 390,
+   "h": 1205,
+   "title": "Search results",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-SearchNone.dc.html": {
+   "x": 2350,
+   "y": 0,
+   "w": 390,
+   "h": 844,
+   "title": "Nothing found",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-Browsing.dc.html": {
+   "x": 0,
+   "y": 3972,
+   "w": 390,
+   "h": 1800,
+   "title": "Browsing",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-BrowsingRead.dc.html": {
+   "x": 470,
+   "y": 3972,
+   "w": 390,
+   "h": 1800,
+   "title": "Life and style, read in full",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-BrowsingFilter.dc.html": {
+   "x": 940,
+   "y": 3972,
+   "w": 390,
+   "h": 1800,
+   "title": "One subject",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-BrowsingSort.dc.html": {
+   "x": 1410,
+   "y": 3972,
+   "w": 390,
+   "h": 844,
+   "title": "Sort menu open",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-BrowsingBack.dc.html": {
+   "x": 1880,
+   "y": 3972,
+   "w": 390,
+   "h": 844,
+   "title": "Scrolling back up",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-BrowsingNoPicture.dc.html": {
+   "x": 2350,
+   "y": 3972,
+   "w": 390,
+   "h": 1800,
+   "title": "A work without a picture",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-Selecting.dc.html": {
+   "x": 0,
+   "y": 6202,
+   "w": 390,
+   "h": 1500,
+   "title": "Move to Gallery",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-SelectHide.dc.html": {
+   "x": 470,
+   "y": 6202,
+   "w": 390,
+   "h": 1500,
+   "title": "Hide",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-SelectCopied.dc.html": {
+   "x": 940,
+   "y": 6202,
+   "w": 390,
+   "h": 1500,
+   "title": "Request copied",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-SelectCopyFailed.dc.html": {
+   "x": 1410,
+   "y": 6202,
+   "w": 390,
+   "h": 1500,
+   "title": "Copying is blocked",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-ArtistGallery.dc.html": {
+   "x": 0,
+   "y": 8132,
+   "w": 390,
+   "h": 1335,
+   "title": "Gallery",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-ArtistGalleryEmpty.dc.html": {
+   "x": 470,
+   "y": 8132,
+   "w": 390,
+   "h": 849,
+   "title": "Nothing in Gallery yet",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-Hidden.dc.html": {
+   "x": 940,
+   "y": 8132,
+   "w": 390,
+   "h": 1248,
+   "title": "Hidden",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-HiddenEmpty.dc.html": {
+   "x": 1410,
+   "y": 8132,
+   "w": 390,
+   "h": 897,
+   "title": "Nothing hidden",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-DetailsOnly.dc.html": {
+   "x": 1880,
+   "y": 8132,
+   "w": 390,
+   "h": 844,
+   "title": "An artist with details only",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-Gallery.dc.html": {
+   "x": 0,
+   "y": 9897,
+   "w": 390,
+   "h": 1558,
+   "title": "Gallery",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-GalleryFilter.dc.html": {
+   "x": 470,
+   "y": 9897,
+   "w": 390,
+   "h": 961,
+   "title": "One artist",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-GallerySort.dc.html": {
+   "x": 940,
+   "y": 9897,
+   "w": 390,
+   "h": 1558,
+   "title": "Sort menu open",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-GalleryEmpty.dc.html": {
+   "x": 1410,
+   "y": 9897,
+   "w": 390,
+   "h": 844,
+   "title": "Nothing in Gallery yet",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-Timeline.dc.html": {
+   "x": 0,
+   "y": 11885,
+   "w": 390,
+   "h": 1344,
+   "title": "All artists",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-TimelineArtist.dc.html": {
+   "x": 470,
+   "y": 11885,
+   "w": 390,
+   "h": 2627,
+   "title": "One artist",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-TimelinePreview.dc.html": {
+   "x": 940,
+   "y": 11885,
+   "w": 390,
+   "h": 2627,
+   "title": "A work’s preview",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-TimelineUndated.dc.html": {
+   "x": 1410,
+   "y": 11885,
+   "w": 390,
+   "h": 2864,
+   "title": "Works without a year",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-TimelineDetailsOnly.dc.html": {
+   "x": 1880,
+   "y": 11885,
+   "w": 390,
+   "h": 1633,
+   "title": "An artist with details only",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-Viewer.dc.html": {
+   "x": 0,
+   "y": 15179,
+   "w": 390,
+   "h": 844,
+   "title": "A Browsing work",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-ViewerSelected.dc.html": {
+   "x": 470,
+   "y": 15179,
+   "w": 390,
+   "h": 844,
+   "title": "Selected",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-ViewerNoDetails.dc.html": {
+   "x": 940,
+   "y": 15179,
+   "w": 390,
+   "h": 844,
+   "title": "Details closed",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-ViewerZoomed.dc.html": {
+   "x": 1410,
+   "y": 15179,
+   "w": 390,
+   "h": 844,
+   "title": "Zoomed in",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-ViewerGallery.dc.html": {
+   "x": 1880,
+   "y": 15179,
+   "w": 390,
+   "h": 844,
+   "title": "A Gallery work",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-ViewerCredit.dc.html": {
+   "x": 2350,
+   "y": 15179,
+   "w": 390,
+   "h": 844,
+   "title": "A credited photo",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-ViewerAttributed.dc.html": {
+   "x": 2820,
+   "y": 15179,
+   "w": 390,
+   "h": 844,
+   "title": "An attributed work",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-ViewerHidden.dc.html": {
+   "x": 3290,
+   "y": 15179,
+   "w": 390,
+   "h": 844,
+   "title": "A hidden work",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-ViewerNoPicture.dc.html": {
+   "x": 3760,
+   "y": 15179,
+   "w": 390,
+   "h": 844,
+   "title": "A work without a picture",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-Loading.dc.html": {
+   "x": 0,
+   "y": 16453,
+   "w": 390,
+   "h": 844,
+   "title": "Loading",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-LoadingSlow.dc.html": {
+   "x": 470,
+   "y": 16453,
+   "w": 390,
+   "h": 844,
+   "title": "Slow connection",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-LoadError.dc.html": {
+   "x": 940,
+   "y": 16453,
+   "w": 390,
+   "h": 844,
+   "title": "Could not load",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-HomeEmpty.dc.html": {
+   "x": 1410,
+   "y": 16453,
+   "w": 390,
+   "h": 844,
+   "title": "No artists yet",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-TimelineEmpty.dc.html": {
+   "x": 1880,
+   "y": 16453,
+   "w": 390,
+   "h": 844,
+   "title": "Timeline, no artists yet",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-HomeDetailsOnly.dc.html": {
+   "x": 2350,
+   "y": 16453,
+   "w": 390,
+   "h": 3519,
+   "title": "A new artist, details only",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-ArtistNotFound.dc.html": {
+   "x": 2820,
+   "y": 16453,
+   "w": 390,
+   "h": 844,
+   "title": "Artist not found",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-TimelineNotFound.dc.html": {
+   "x": 3290,
+   "y": 16453,
+   "w": 390,
+   "h": 844,
+   "title": "Artist timeline not found",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-WorkNotFound.dc.html": {
+   "x": 3760,
+   "y": 16453,
+   "w": 390,
+   "h": 844,
+   "title": "Work not found",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-WorkLoading.dc.html": {
+   "x": 4230,
+   "y": 16453,
+   "w": 390,
+   "h": 844,
+   "title": "Work still loading",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-HomeScreen.dc.html": {
+   "x": 0,
+   "y": 20402,
+   "w": 390,
+   "h": 844,
+   "title": "On the home screen",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "T-Home.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 820,
+   "h": 4854,
+   "title": "Artists",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-Browsing.dc.html": {
+   "x": 0,
+   "y": 5284,
+   "w": 820,
+   "h": 1800,
+   "title": "Browsing",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-BrowsingRead.dc.html": {
+   "x": 900,
+   "y": 5284,
+   "w": 820,
+   "h": 1800,
+   "title": "Life and style, read in full",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-Selecting.dc.html": {
+   "x": 0,
+   "y": 7514,
+   "w": 820,
+   "h": 1500,
+   "title": "Move to Gallery",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-Hidden.dc.html": {
+   "x": 0,
+   "y": 9444,
+   "w": 820,
+   "h": 1180,
+   "title": "Hidden",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-Gallery.dc.html": {
+   "x": 0,
+   "y": 11054,
+   "w": 820,
+   "h": 1378,
+   "title": "Gallery",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-Timeline.dc.html": {
+   "x": 0,
+   "y": 12862,
+   "w": 820,
+   "h": 1311,
+   "title": "All artists",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-TimelineArtist.dc.html": {
+   "x": 900,
+   "y": 12862,
+   "w": 820,
+   "h": 1214,
+   "title": "One artist",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-TimelinePreview.dc.html": {
+   "x": 1800,
+   "y": 12862,
+   "w": 820,
+   "h": 1214,
+   "title": "A work’s preview",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-Viewer.dc.html": {
+   "x": 0,
+   "y": 14603,
+   "w": 820,
+   "h": 1180,
+   "title": "A Browsing work",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-ViewerNoDetails.dc.html": {
+   "x": 900,
+   "y": 14603,
+   "w": 820,
+   "h": 1180,
+   "title": "Details closed",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-ViewerGallery.dc.html": {
+   "x": 1800,
+   "y": 14603,
+   "w": 820,
+   "h": 1180,
+   "title": "A Gallery work",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-Home.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 1440,
+   "h": 2495,
+   "title": "Artists",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-HomeSurname.dc.html": {
+   "x": 1520,
+   "y": 0,
+   "w": 1440,
+   "h": 2495,
+   "title": "Artists by surname",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-HomeMovement.dc.html": {
+   "x": 3040,
+   "y": 0,
+   "w": 1440,
+   "h": 1800,
+   "title": "Artists by movement",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-HomeNationality.dc.html": {
+   "x": 4560,
+   "y": 0,
+   "w": 1440,
+   "h": 1800,
+   "title": "Artists by nationality",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-Search.dc.html": {
+   "x": 6080,
+   "y": 0,
+   "w": 1440,
+   "h": 949,
+   "title": "Search results",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-SearchNone.dc.html": {
+   "x": 7600,
+   "y": 0,
+   "w": 1440,
+   "h": 900,
+   "title": "Nothing found",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-Browsing.dc.html": {
+   "x": 0,
+   "y": 2925,
+   "w": 1440,
+   "h": 1800,
+   "title": "Browsing",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-BrowsingFilter.dc.html": {
+   "x": 1520,
+   "y": 2925,
+   "w": 1440,
+   "h": 1800,
+   "title": "One subject",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-BrowsingSort.dc.html": {
+   "x": 3040,
+   "y": 2925,
+   "w": 1440,
+   "h": 900,
+   "title": "Sort menu open",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-BrowsingBack.dc.html": {
+   "x": 4560,
+   "y": 2925,
+   "w": 1440,
+   "h": 900,
+   "title": "Scrolling back up",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-BrowsingNoPicture.dc.html": {
+   "x": 6080,
+   "y": 2925,
+   "w": 1440,
+   "h": 1800,
+   "title": "A work without a picture",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-Selecting.dc.html": {
+   "x": 0,
+   "y": 5155,
+   "w": 1440,
+   "h": 1500,
+   "title": "Move to Gallery",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-SelectHide.dc.html": {
+   "x": 1520,
+   "y": 5155,
+   "w": 1440,
+   "h": 1500,
+   "title": "Hide",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-SelectCopied.dc.html": {
+   "x": 3040,
+   "y": 5155,
+   "w": 1440,
+   "h": 1500,
+   "title": "Request copied",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-SelectCopyFailed.dc.html": {
+   "x": 4560,
+   "y": 5155,
+   "w": 1440,
+   "h": 1500,
+   "title": "Copying is blocked",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ArtistGallery.dc.html": {
+   "x": 0,
+   "y": 7085,
+   "w": 1440,
+   "h": 1387,
+   "title": "Gallery",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ArtistGalleryEmpty.dc.html": {
+   "x": 1520,
+   "y": 7085,
+   "w": 1440,
+   "h": 1048,
+   "title": "Nothing in Gallery yet",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-Hidden.dc.html": {
+   "x": 3040,
+   "y": 7085,
+   "w": 1440,
+   "h": 1157,
+   "title": "Hidden",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-HiddenEmpty.dc.html": {
+   "x": 4560,
+   "y": 7085,
+   "w": 1440,
+   "h": 1048,
+   "title": "Nothing hidden",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-DetailsOnly.dc.html": {
+   "x": 6080,
+   "y": 7085,
+   "w": 1440,
+   "h": 900,
+   "title": "An artist with details only",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-Gallery.dc.html": {
+   "x": 0,
+   "y": 8902,
+   "w": 1440,
+   "h": 1094,
+   "title": "Gallery",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-GalleryFilter.dc.html": {
+   "x": 1520,
+   "y": 8902,
+   "w": 1440,
+   "h": 900,
+   "title": "One artist",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-GallerySort.dc.html": {
+   "x": 3040,
+   "y": 8902,
+   "w": 1440,
+   "h": 1094,
+   "title": "Sort menu open",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-GalleryEmpty.dc.html": {
+   "x": 4560,
+   "y": 8902,
+   "w": 1440,
+   "h": 900,
+   "title": "Nothing in Gallery yet",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-Timeline.dc.html": {
+   "x": 0,
+   "y": 10426,
+   "w": 1440,
+   "h": 1154,
+   "title": "All artists",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-TimelineArtist.dc.html": {
+   "x": 1520,
+   "y": 10426,
+   "w": 1440,
+   "h": 1091,
+   "title": "One artist",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-TimelinePreview.dc.html": {
+   "x": 3040,
+   "y": 10426,
+   "w": 1440,
+   "h": 1091,
+   "title": "A work’s preview",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-TimelineUndated.dc.html": {
+   "x": 4560,
+   "y": 10426,
+   "w": 1440,
+   "h": 953,
+   "title": "Works without a year",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-TimelineDetailsOnly.dc.html": {
+   "x": 6080,
+   "y": 10426,
+   "w": 1440,
+   "h": 900,
+   "title": "An artist with details only",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-Viewer.dc.html": {
+   "x": 0,
+   "y": 12010,
+   "w": 1440,
+   "h": 900,
+   "title": "A Browsing work",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ViewerSelected.dc.html": {
+   "x": 1520,
+   "y": 12010,
+   "w": 1440,
+   "h": 900,
+   "title": "Selected",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ViewerNoDetails.dc.html": {
+   "x": 3040,
+   "y": 12010,
+   "w": 1440,
+   "h": 900,
+   "title": "Details closed",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ViewerZoomed.dc.html": {
+   "x": 4560,
+   "y": 12010,
+   "w": 1440,
+   "h": 900,
+   "title": "Zoomed in",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ViewerGallery.dc.html": {
+   "x": 6080,
+   "y": 12010,
+   "w": 1440,
+   "h": 900,
+   "title": "A Gallery work",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ViewerCredit.dc.html": {
+   "x": 7600,
+   "y": 12010,
+   "w": 1440,
+   "h": 900,
+   "title": "A credited photo",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ViewerAttributed.dc.html": {
+   "x": 9120,
+   "y": 12010,
+   "w": 1440,
+   "h": 900,
+   "title": "An attributed work",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ViewerHidden.dc.html": {
+   "x": 10640,
+   "y": 12010,
+   "w": 1440,
+   "h": 900,
+   "title": "A hidden work",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ViewerNoPicture.dc.html": {
+   "x": 12160,
+   "y": 12010,
+   "w": 1440,
+   "h": 900,
+   "title": "A work without a picture",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-Loading.dc.html": {
+   "x": 0,
+   "y": 13340,
+   "w": 1440,
+   "h": 900,
+   "title": "Loading",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-LoadingSlow.dc.html": {
+   "x": 1520,
+   "y": 13340,
+   "w": 1440,
+   "h": 900,
+   "title": "Slow connection",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-LoadError.dc.html": {
+   "x": 3040,
+   "y": 13340,
+   "w": 1440,
+   "h": 900,
+   "title": "Could not load",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-HomeEmpty.dc.html": {
+   "x": 4560,
+   "y": 13340,
+   "w": 1440,
+   "h": 900,
+   "title": "No artists yet",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-TimelineEmpty.dc.html": {
+   "x": 6080,
+   "y": 13340,
+   "w": 1440,
+   "h": 900,
+   "title": "Timeline, no artists yet",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-HomeDetailsOnly.dc.html": {
+   "x": 7600,
+   "y": 13340,
+   "w": 1440,
+   "h": 2603,
+   "title": "A new artist, details only",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ArtistNotFound.dc.html": {
+   "x": 9120,
+   "y": 13340,
+   "w": 1440,
+   "h": 900,
+   "title": "Artist not found",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-TimelineNotFound.dc.html": {
+   "x": 10640,
+   "y": 13340,
+   "w": 1440,
+   "h": 900,
+   "title": "Artist timeline not found",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-WorkNotFound.dc.html": {
+   "x": 12160,
+   "y": 13340,
+   "w": 1440,
+   "h": 900,
+   "title": "Work not found",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-WorkLoading.dc.html": {
+   "x": 13680,
+   "y": 13340,
+   "w": 1440,
+   "h": 900,
+   "title": "Work still loading",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-LinkPreview.dc.html": {
+   "x": 0,
+   "y": 16373,
+   "w": 1440,
+   "h": 900,
+   "title": "Browser tab and shared link",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "P-WorkLoadError.dc.html": {
+   "x": 4700,
+   "y": 16453,
+   "w": 390,
+   "h": 844,
+   "title": "Work could not load",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "D-WorkLoadError.dc.html": {
+   "x": 15200,
+   "y": 13340,
+   "w": 1440,
+   "h": 900,
+   "title": "Work could not load",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "Icon-Colors.dc.html": {
+   "x": 640,
+   "y": 0,
+   "w": 1280,
+   "h": 3354,
+   "title": "Colors, dark theme (the only one)",
+   "page": "icons"
+  },
+  "P-ViewerPictureFailed.dc.html": {
+   "x": 4230,
+   "y": 15179,
+   "w": 390,
+   "h": 844,
+   "title": "Picture didn’t load",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "P-BrowsingPictureFailed.dc.html": {
+   "x": 2820,
+   "y": 3972,
+   "w": 390,
+   "h": 1800,
+   "title": "A picture didn’t load",
+   "page": "phone",
+   "is_interactive": true
+  },
+  "T-ViewerPictureFailed.dc.html": {
+   "x": 2700,
+   "y": 14603,
+   "w": 820,
+   "h": 1180,
+   "title": "Picture didn’t load",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "T-BrowsingPictureFailed.dc.html": {
+   "x": 1800,
+   "y": 5284,
+   "w": 820,
+   "h": 1800,
+   "title": "A picture didn’t load",
+   "page": "tablet",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-ViewerPictureFailed.dc.html": {
+   "x": 13680,
+   "y": 12010,
+   "w": 1440,
+   "h": 900,
+   "title": "Picture didn’t load",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  },
+  "D-BrowsingPictureFailed.dc.html": {
+   "x": 7600,
+   "y": 2925,
+   "w": 1440,
+   "h": 1800,
+   "title": "A picture didn’t load",
+   "page": "desktop",
+   "is_interactive": true,
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Icon-6-ApocalypseAndTurnerSun.dc.html",
+  "Icon-Colors.dc.html",
+  "P-Home.dc.html",
+  "P-HomeSurname.dc.html",
+  "P-HomeMovement.dc.html",
+  "P-HomeNationality.dc.html",
+  "P-Search.dc.html",
+  "P-SearchNone.dc.html",
+  "P-Browsing.dc.html",
+  "P-BrowsingRead.dc.html",
+  "P-BrowsingFilter.dc.html",
+  "P-BrowsingSort.dc.html",
+  "P-BrowsingBack.dc.html",
+  "P-BrowsingNoPicture.dc.html",
+  "P-Selecting.dc.html",
+  "P-SelectHide.dc.html",
+  "P-SelectCopied.dc.html",
+  "P-SelectCopyFailed.dc.html",
+  "P-ArtistGallery.dc.html",
+  "P-ArtistGalleryEmpty.dc.html",
+  "P-Hidden.dc.html",
+  "P-HiddenEmpty.dc.html",
+  "P-DetailsOnly.dc.html",
+  "P-Gallery.dc.html",
+  "P-GalleryFilter.dc.html",
+  "P-GallerySort.dc.html",
+  "P-GalleryEmpty.dc.html",
+  "P-Timeline.dc.html",
+  "P-TimelineArtist.dc.html",
+  "P-TimelinePreview.dc.html",
+  "P-TimelineUndated.dc.html",
+  "P-TimelineDetailsOnly.dc.html",
+  "P-Viewer.dc.html",
+  "P-ViewerSelected.dc.html",
+  "P-ViewerNoDetails.dc.html",
+  "P-ViewerZoomed.dc.html",
+  "P-ViewerGallery.dc.html",
+  "P-ViewerCredit.dc.html",
+  "P-ViewerAttributed.dc.html",
+  "P-ViewerHidden.dc.html",
+  "P-ViewerNoPicture.dc.html",
+  "P-Loading.dc.html",
+  "P-LoadingSlow.dc.html",
+  "P-LoadError.dc.html",
+  "P-HomeEmpty.dc.html",
+  "P-TimelineEmpty.dc.html",
+  "P-HomeDetailsOnly.dc.html",
+  "P-ArtistNotFound.dc.html",
+  "P-TimelineNotFound.dc.html",
+  "P-WorkNotFound.dc.html",
+  "P-WorkLoading.dc.html",
+  "P-WorkLoadError.dc.html",
+  "P-HomeScreen.dc.html",
+  "T-Home.dc.html",
+  "T-Browsing.dc.html",
+  "T-BrowsingRead.dc.html",
+  "T-Selecting.dc.html",
+  "T-Hidden.dc.html",
+  "T-Gallery.dc.html",
+  "T-Timeline.dc.html",
+  "T-TimelineArtist.dc.html",
+  "T-TimelinePreview.dc.html",
+  "T-Viewer.dc.html",
+  "T-ViewerNoDetails.dc.html",
+  "T-ViewerGallery.dc.html",
+  "D-Home.dc.html",
+  "D-HomeSurname.dc.html",
+  "D-HomeMovement.dc.html",
+  "D-HomeNationality.dc.html",
+  "D-Search.dc.html",
+  "D-SearchNone.dc.html",
+  "D-Browsing.dc.html",
+  "D-BrowsingFilter.dc.html",
+  "D-BrowsingSort.dc.html",
+  "D-BrowsingBack.dc.html",
+  "D-BrowsingNoPicture.dc.html",
+  "D-Selecting.dc.html",
+  "D-SelectHide.dc.html",
+  "D-SelectCopied.dc.html",
+  "D-SelectCopyFailed.dc.html",
+  "D-ArtistGallery.dc.html",
+  "D-ArtistGalleryEmpty.dc.html",
+  "D-Hidden.dc.html",
+  "D-HiddenEmpty.dc.html",
+  "D-DetailsOnly.dc.html",
+  "D-Gallery.dc.html",
+  "D-GalleryFilter.dc.html",
+  "D-GallerySort.dc.html",
+  "D-GalleryEmpty.dc.html",
+  "D-Timeline.dc.html",
+  "D-TimelineArtist.dc.html",
+  "D-TimelinePreview.dc.html",
+  "D-TimelineUndated.dc.html",
+  "D-TimelineDetailsOnly.dc.html",
+  "D-Viewer.dc.html",
+  "D-ViewerSelected.dc.html",
+  "D-ViewerNoDetails.dc.html",
+  "D-ViewerZoomed.dc.html",
+  "D-ViewerGallery.dc.html",
+  "D-ViewerCredit.dc.html",
+  "D-ViewerAttributed.dc.html",
+  "D-ViewerHidden.dc.html",
+  "D-ViewerNoPicture.dc.html",
+  "D-Loading.dc.html",
+  "D-LoadingSlow.dc.html",
+  "D-LoadError.dc.html",
+  "D-HomeEmpty.dc.html",
+  "D-TimelineEmpty.dc.html",
+  "D-HomeDetailsOnly.dc.html",
+  "D-ArtistNotFound.dc.html",
+  "D-TimelineNotFound.dc.html",
+  "D-WorkNotFound.dc.html",
+  "D-WorkLoading.dc.html",
+  "D-WorkLoadError.dc.html",
+  "D-LinkPreview.dc.html",
+  "P-ViewerPictureFailed.dc.html",
+  "P-BrowsingPictureFailed.dc.html",
+  "T-ViewerPictureFailed.dc.html",
+  "T-BrowsingPictureFailed.dc.html",
+  "D-ViewerPictureFailed.dc.html",
+  "D-BrowsingPictureFailed.dc.html"
+ ],
+ "notes": {
+  "titleIcons": {
+   "x": 0,
+   "y": -250,
+   "text": "App icon",
+   "kind": "title1",
+   "maxW": 560,
+   "page": "icons"
+  },
+  "p0": {
+   "x": 0,
+   "y": -250,
+   "text": "Artists",
+   "kind": "title1",
+   "maxW": 2740,
+   "page": "phone"
+  },
+  "p1": {
+   "x": 0,
+   "y": 3722,
+   "text": "An artist, Browsing",
+   "kind": "title1",
+   "maxW": 3210,
+   "page": "phone"
+  },
+  "p2": {
+   "x": 0,
+   "y": 5952,
+   "text": "Choosing works",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "phone"
+  },
+  "p3": {
+   "x": 0,
+   "y": 7882,
+   "text": "An artist’s Gallery and Hidden",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "phone"
+  },
+  "p4": {
+   "x": 0,
+   "y": 9647,
+   "text": "All Gallery works",
+   "kind": "title1",
+   "maxW": 1800,
+   "page": "phone"
+  },
+  "p5": {
+   "x": 0,
+   "y": 11635,
+   "text": "Timeline",
+   "kind": "title1",
+   "maxW": 2270,
+   "page": "phone"
+  },
+  "p6": {
+   "x": 0,
+   "y": 14929,
+   "text": "Full-screen viewer",
+   "kind": "title1",
+   "maxW": 4620,
+   "page": "phone"
+  },
+  "p7": {
+   "x": 0,
+   "y": 16203,
+   "text": "Loading, first run and trouble",
+   "kind": "title1",
+   "maxW": 4620,
+   "page": "phone"
+  },
+  "p8": {
+   "x": 0,
+   "y": 20152,
+   "text": "Outside the app",
+   "kind": "title1",
+   "maxW": 1200,
+   "page": "phone"
+  },
+  "pSample": {
+   "x": -440,
+   "y": 0,
+   "w": 360,
+   "page": "phone",
+   "text": "Sample state: a few works are shown in Gallery and Hidden so that every screen has something in it. In the app today both are still empty.\n\nPress Play on a screen and click through: John Martin, The Deluge and The Great Day of His Wrath lead on."
+  },
+  "t0": {
+   "x": 0,
+   "y": -250,
+   "text": "Artists",
+   "kind": "title1",
+   "maxW": 1200,
+   "page": "tablet"
+  },
+  "t1": {
+   "x": 0,
+   "y": 5034,
+   "text": "An artist, Browsing",
+   "kind": "title1",
+   "maxW": 2620,
+   "page": "tablet"
+  },
+  "t2": {
+   "x": 0,
+   "y": 7264,
+   "text": "Choosing works",
+   "kind": "title1",
+   "maxW": 1200,
+   "page": "tablet"
+  },
+  "t3": {
+   "x": 0,
+   "y": 9194,
+   "text": "An artist’s Gallery and Hidden",
+   "kind": "title1",
+   "maxW": 1200,
+   "page": "tablet"
+  },
+  "t4": {
+   "x": 0,
+   "y": 10804,
+   "text": "All Gallery works",
+   "kind": "title1",
+   "maxW": 1200,
+   "page": "tablet"
+  },
+  "t5": {
+   "x": 0,
+   "y": 12612,
+   "text": "Timeline",
+   "kind": "title1",
+   "maxW": 2620,
+   "page": "tablet"
+  },
+  "t6": {
+   "x": 0,
+   "y": 14353,
+   "text": "Full-screen viewer",
+   "kind": "title1",
+   "maxW": 3520,
+   "page": "tablet"
+  },
+  "tSample": {
+   "x": -440,
+   "y": 0,
+   "w": 360,
+   "page": "tablet",
+   "text": "Sample state: a few works are shown in Gallery and Hidden so that every screen has something in it. In the app today both are still empty.\n\nPress Play on a screen and click through: John Martin, The Deluge and The Great Day of His Wrath lead on."
+  },
+  "d0": {
+   "x": 0,
+   "y": -250,
+   "text": "Artists",
+   "kind": "title1",
+   "maxW": 9040,
+   "page": "desktop"
+  },
+  "d1": {
+   "x": 0,
+   "y": 2675,
+   "text": "An artist, Browsing",
+   "kind": "title1",
+   "maxW": 9040,
+   "page": "desktop"
+  },
+  "d2": {
+   "x": 0,
+   "y": 4905,
+   "text": "Choosing works",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "desktop"
+  },
+  "d3": {
+   "x": 0,
+   "y": 6835,
+   "text": "An artist’s Gallery and Hidden",
+   "kind": "title1",
+   "maxW": 7520,
+   "page": "desktop"
+  },
+  "d4": {
+   "x": 0,
+   "y": 8652,
+   "text": "All Gallery works",
+   "kind": "title1",
+   "maxW": 6000,
+   "page": "desktop"
+  },
+  "d5": {
+   "x": 0,
+   "y": 10176,
+   "text": "Timeline",
+   "kind": "title1",
+   "maxW": 7520,
+   "page": "desktop"
+  },
+  "d6": {
+   "x": 0,
+   "y": 11760,
+   "text": "Full-screen viewer",
+   "kind": "title1",
+   "maxW": 15120,
+   "page": "desktop"
+  },
+  "d7": {
+   "x": 0,
+   "y": 13090,
+   "text": "Loading, first run and trouble",
+   "kind": "title1",
+   "maxW": 15120,
+   "page": "desktop"
+  },
+  "d8": {
+   "x": 0,
+   "y": 16123,
+   "text": "Outside the app",
+   "kind": "title1",
+   "maxW": 1440,
+   "page": "desktop"
+  },
+  "dSample": {
+   "x": -440,
+   "y": 0,
+   "w": 360,
+   "page": "desktop",
+   "text": "Sample state: a few works are shown in Gallery and Hidden so that every screen has something in it. In the app today both are still empty.\n\nPress Play on a screen and click through: John Martin, The Deluge and The Great Day of His Wrath lead on."
+  },
+  "titleColors": {
+   "x": 640,
+   "y": -250,
+   "text": "Colors",
+   "kind": "title1",
+   "maxW": 1280,
+   "page": "icons"
+  }
+ },
+ "designSystems": []
+}

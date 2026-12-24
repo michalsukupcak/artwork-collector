@@ -10,3 +10,4 @@ A public, read-only site of paintings by the owner's favourite artists. The owne
 - Everything here is public: no private details, and no picture without a confirmed licence or the owner's approval ("Reuse terms" in `claude/architecture.md`).
 - Code: use the app-development skill for every change. Fast and smooth, permissions checked on the server, no data lost, tests for what would hurt if it broke, and simple code.
 - Log important decisions in `docs/decisions.md`, and keep open work in `docs/todo.md`. Read them when they matter. Never save conversations.
+- `design/` is a copy of the design artifact. Never edit it by hand. Update it after every approved design change.
