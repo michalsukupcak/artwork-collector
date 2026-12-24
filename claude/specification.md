@@ -1,6 +1,6 @@
 # Specification
 
-What the Artwork Collector app does and how it looks (agreed 2026-12-14). How it's built is in `claude/architecture.md`: record fields, page addresses, picture files and sizes, reuse terms and limits. Each fact lives in only one of the two docs, and the other points to it. Why things are as they are, and loose ends per artist, are in `claude/history.md`. Step-by-step instructions for Claude are in `claude/procedures/`.
+What the Artwork Collector app does and how it looks (agreed 2026-12-14). How it's built is in `claude/architecture.md`: record fields, page addresses, picture files and sizes, reuse terms and limits. Each fact lives in only one of the two docs, and the other points to it. Decisions and their reasons are in `docs/decisions.md`, open work is in `docs/todo.md`, and loose ends per artist are in `claude/history.md`. Step-by-step instructions for Claude are in `claude/procedures/`.
 
 **The app:** "Artwork Collector", https://michalsukupcak.github.io/artwork-collector/ (a public website since 2026-12-22; before that, a Claude artifact).
 

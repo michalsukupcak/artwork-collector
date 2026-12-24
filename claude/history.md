@@ -1,24 +1,12 @@
 # History
 
-Why things are as they are, and loose ends per artist. The specification and architecture win where they disagree with this page.
+The project's timeline, and loose ends per artist. Decisions and their reasons are in `docs/decisions.md`. The specification and architecture win where they disagree with this page.
 
 ## Timeline
 - **2026-12-14:** specified, designed and built as a Claude artifact, with John Martin as proof of concept.
 - **2026-12-15 to 2026-12-18:** nine more artists. Hidden, the two-level timeline and Icon 6 were added.
 - **2026-12-21:** Rebell, Volaire, Oehme and Church added, and the "volcano" subject. Every artist has been started since.
 - **2026-12-22:** moved to this repository and GitHub Pages, and the artifact was deleted. An Android app was built and removed the same day.
-
-## Decisions
-- **Browsing and Gallery** replaced favourites: small thumbnails of at most 100 works per artist, and high-resolution pictures only for the works the owner picks.
-- **Hidden** keeps the details and links, so a disliked work is never suggested again.
-- **Paintings only**, the most famous first. No watercolours.
-- **A click opens a work;** only the checkbox selects it. The app never writes anything: the owner copies a request into a chat.
-- **Design:** Lumen, chosen over Atelier and Expressive. Timeline marks: Inlay, over Beads and Dot lane. App icon: Icon 6, which combines two earlier ones.
-- **Thumbnails** are 500 px on the long side, WebP quality 82. Sizing by width (640 px) was suggested and not adopted.
-- **Spec and architecture stay two documents**, with no fact in both.
-- **Willy Kriegel** (2026-12-17) **and Tivadar Csontváry Kosztka** (2026-12-21) were removed on purpose.
-- **Sebastian Pether's birth year is 1793** (parish records), although museum labels say 1790.
-- **79 thumbnails without a confirmed licence** are published by the owner's decision of 2026-12-22 ("Reuse terms" in `claude/architecture.md`).
 
 ## Loose ends per artist
 Many museum photos are only 800–1200 px wide: fine in Browsing, soft in Gallery.
@@ -30,7 +18,7 @@ Many museum photos are only 800–1200 px wide: fine in Browsing, soft in Galler
 | Heinrich Gogarten | *Dachau Landscape* (1882) and *The Höllental and the Zugspitze* are doubtful. His movements are Claude's reading; no source names one. |
 | John Atkinson Grimshaw | About 40 good works just outside the 100. *Dulce Domum* and *Endymion on Mount Latmus* not checked. |
 | James Francis Danby | Often confused with his father, Francis. Five Christie's pictures left out, as the site refuses scripts, including *Investigating the Derelict at Dusk*. |
-| Sebastian Pether | Kept to catalogued works, as many pictures sold under his name are copies. Three Christie's lots skipped. |
+| Sebastian Pether | Born in 1793 (parish records), although museum labels say 1790. Kept to catalogued works, as many pictures sold under his name are copies. Three Christie's lots skipped. |
 | Karl Heilmayer | Several auction houses refuse scripts, including the one with his record lot. |
 | Julius Sergius von Klever | Eight thumbnails come from 330 px copies: *Sunset* (1920), *House in a Park*, *Dandelions*, *Cemetery*, *Golden Autumn*, *Winter Landscape* (1903, Tallinn), *Forest Landscape* (1887) and (1902). Six small Estonian landscapes left for later. |
 | Ludwig Munthe | *Winter Scenery* (Copenhagen) and *Winter* (Budapest) dropped: only black-and-white photos exist. Norwegian sources spell him "Ludvig". |
