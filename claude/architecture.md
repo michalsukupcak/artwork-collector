@@ -18,9 +18,9 @@ This repository is the only source of truth for the app's code, records, picture
 - `collection/research/<artist>.json`: the ranked painting lists from the Artist Research procedure. Not published on the site.
 - `scripts/build.py`: checks every record and picture, then writes `_site/` with all records joined into `data/collection.json`. Standard library only. `--check` only checks, and `--add-addresses` also lists new works in `collection/addresses.txt`.
 - `scripts/fetch_images.py` and `scripts/process_images.py`: download pictures one at a time, and resize them to WebP (needs Pillow). The Add Artwork To Gallery procedure uses them.
-- `claude/`: these docs, the history and the procedures.
+- `claude/`: these docs, the history and the procedures. `docs/`: decisions and open work.
 - `tests/`: the tests (see "Checks"). Playwright is the only package the project uses, and only here.
-- `.github/workflows/pages.yml`: runs all checks on pull requests and on every push to `main`, and publishes `main` only if they pass.
+- `.github/workflows/pages.yml`: runs all checks on pull requests and on pushes to `main`, and publishes `main` only if they pass. It runs only when `site/`, `collection/`, `scripts/`, `tests/` or the workflow itself changes, so documents alone never start a build. If the build starts to need another folder, add it to both `paths` lists there.
 
 Preview: `python3 scripts/build.py && python3 -m http.server -d _site`.
 
