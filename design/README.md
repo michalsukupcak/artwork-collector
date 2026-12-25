@@ -3,9 +3,9 @@
 An exact copy of the design artifact, as a backup. Never edit it by hand, and never build from it while the artifact exists.
 
 - **Artifact:** [Artwork Collector - Design](https://claude.ai/artifact/2ExBRRjy1NWLi7wrasrQaE), made from the "Design" type
-- **Version:** `1798070075-f586`
-- **Copied:** 2026-12-24
-- **`project/`:** all 122 files of the artifact: 121 artboards and `canvas.json`, the index with pages, positions, titles and notes. The files of the Design type itself are left out.
+- **Version:** `1798158913-bca7`
+- **Copied:** 2026-12-25
+- **`project/`:** all 123 files of the artifact: 122 artboards and `canvas.json`, the index with pages, positions, titles and notes. `Cover.dc.html` is the thumbnail of the artifact, not a screen of the app. The files of the Design type itself are left out.
 - **`assets/`:** all 72 uploaded pictures, named by their ID. No artboard uses the 15 `.jpg` files: they are small photos of John Martin paintings from the deleted first ideas. They have no recorded source or licence, and the owner approved publishing them here on 2026-12-24. That covers only this copy, not the site.
 - **Fonts:** none are uploaded. The artboards load Figtree and JetBrains Mono from Google Fonts. Copies are in `site/fonts/`.
 
