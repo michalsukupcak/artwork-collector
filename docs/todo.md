@@ -16,6 +16,7 @@ Finished and dropped lines are deleted. Loose ends per artist, such as missing p
 - [ ] Try the site in Safari on an iPhone. The tests run in Chromium only.
 - [ ] Eduard Stiegel has no research file, because his list was lost. Make a new one before looking for more of his works.
 - [ ] Add Google sign-in that lets in only the owner's account, in the web app and the planned Android app. The owner decided on 2026-12-26 to build it later, not now.
+- [ ] After sign-in exists, fetch the 79 pictures without a confirmed open licence (`source.approved`) in high quality too. Until then they stay 500 px thumbnails.
 
 ## Ideas
 
