@@ -2,6 +2,12 @@
 
 Important decisions and why they were made, newest first. Old ones are never edited, only marked as replaced. "The owner's choice" means that the owner was asked, and the reason doesn't matter for later work.
 
+## 2026-12-26: The apps read the collection and its pictures from a Firebase bucket
+
+- **Why:** The owner wants high quality pictures and an Android app beside the web app, and storage is no longer a limit. Both apps stay read-only. The web app moves to Firebase Hosting and the repository becomes private. The GitHub Pages site stays until the owner can use the new one.
+- **Rejected:** An app for other people, each with their own collection. Google sign-in is built later, so until then anyone with the address can open the collection. The pictures without a confirmed open licence stay small until sign-in exists.
+- **Status:** valid
+
 ## 2026-12-24: The app has a dark theme only
 
 - **Why:** It looks cooler and fits the art world better.
@@ -48,7 +54,7 @@ Important decisions and why they were made, newest first. Old ones are never edi
 
 - **Why:** The owner's choice. The owner tried a web-based and a native Android app, then had everything made for them deleted the same day. The site can be added to a phone's home screen.
 - **Rejected:** Both Android versions.
-- **Status:** valid
+- **Status:** replaced on 2026-12-26 by "The apps read the collection and its pictures from a Firebase bucket"
 
 ## 2026-12-22: 79 thumbnails without a confirmed open licence are published
 

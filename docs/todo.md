@@ -5,9 +5,11 @@ Finished and dropped lines are deleted. Loose ends per artist, such as missing p
 ## Steps for the owner
 
 - [ ] Choose the first works for Gallery: tick them on the site, copy the request and paste it into a chat.
+- [ ] Create the Firebase project, put it on the pay-as-you-go plan with a budget alert, and run `infra/setup-artwork-collector.sh` in Cloud Shell.
 
 ## Open work
 
+- [ ] Move the web app to Firebase Hosting, reading from the bucket. Once the owner has seen it work: make the repository private, then add the high quality pictures.
 - [ ] After the first works are in Gallery or Hidden, compare those screens with the design, which shows sample works because both are still empty.
 - [ ] Design, Icon page: draw the iPhone icon and the one Android crops to its own shape. Offered to the owner, no answer yet.
 - [ ] Design, Tablet page: draw an artist's Gallery, search, sorting and filters, empty pages, loading and errors, and landscape. Offered to the owner, no answer yet.
@@ -19,4 +21,3 @@ Finished and dropped lines are deleted. Loose ends per artist, such as missing p
 
 - More works by artists already in the app, up to 50 at a time. Good candidates that just missed the first 100 are noted for Church, Grimshaw, Turner and Klever.
 - More artists, and other kinds of art than painting.
-- Firebase for hosting and a database, once a feature needs a backend, such as moving works to Gallery from the site itself. Until then GitHub Pages is enough.
