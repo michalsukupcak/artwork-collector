@@ -20,6 +20,8 @@ This repository is the only source of truth for the app's code, records, picture
 - `scripts/fetch_images.py` and `scripts/process_images.py`: download pictures one at a time, and resize them to WebP (needs Pillow). The Add Artwork To Gallery procedure uses them.
 - `claude/`: these docs, the history and the procedures. `docs/`: decisions and open work. `design/`: a backup copy of the design canvas; `design/README.md` says how to update and restore it.
 - `tests/`: the tests (see "Checks"). Playwright is the only package the project uses, and only here.
+- `android/`: the Android app, in Kotlin and Jetpack Compose (see "Android app").
+- `.github/workflows/android.yml`: builds and tests the Android app when `android/` or the workflow itself changes. Never rename it: the version numbers come from its run number.
 - `.github/workflows/pages.yml`: runs all checks on pull requests and on pushes to `main`, and publishes `main` only if they pass. It runs only when `site/`, `collection/`, `scripts/`, `tests/` or the workflow itself changes, so documents alone never start a build. If the build starts to need another folder, add it to both `paths` lists there.
 
 Preview: `python3 scripts/build.py && python3 -m http.server -d _site`.
@@ -31,6 +33,15 @@ Nothing is published until all three pass:
 - **The app:** the main paths in a real browser, on a phone and a computer: `python3 scripts/build.py && cd tests && npm ci && npm test`. A computer that has never run them first needs `npx playwright install chromium` in `tests/`.
 
 `collection/addresses.txt` makes sure that no painting disappears and no address changes unnoticed: the check fails when a listed one has no record. After adding artists or works, run `python3 scripts/build.py --add-addresses`. Delete a line only when the owner asked for that removal. Hidden works keep their line.
+
+## Android app
+- **Data:** it reads the same `collection.json` and pictures as the web app, over plain HTTPS and without the Firebase SDK. All addresses come from `data/Place.kt`: until the bucket's name is entered in `BUCKET`, it reads from the website.
+- **Storage:** the last collection and up to 2 GB of pictures, in the app's own files, because Android may empty its cache folder. Nothing is backed up: it is all a copy.
+- **Code:** `data/` has the records and the rules, with no Android in them. `ui/` has one file per page, `Theme.kt` with the design's colors and type, and `Parts.kt` with what the pages share. All texts are in `res/values/strings.xml`.
+- **Package name:** `sk.sukupcak.artworkcollector`. It and the signing key are permanent. The key and its password are only in Secret Manager, as `android-release-keystore` and `android-release-keystore-password`, and the owner keeps a backup.
+- **Zooming** uses the Telephoto library, which reads only the visible part of a huge picture.
+- **Checks:** `cd android && ./gradlew testDebugUnitTest lintRelease assembleRelease`. The tests walk through every page with the real collection. `./gradlew recordRoborazziDebug` also saves pictures of the pages in `app/build/shots/`, to compare with the design. GitHub then opens the release build on an emulated new phone, old phone and tablet (`check-on-device.sh`) and keeps pictures of its pages for each run.
+- **Licences:** the fonts' are next to `android/app`. The icons are Google's Material Symbols, under the Apache License 2.0.
 
 ## Security
 `index.html` has a content security policy: only its own script may run, and pictures, fonts and data come only from the site itself. `scripts/build.py` writes the script's hash into the policy, so look at the built `_site`, never at `site/` directly. Anything loaded from another site has to be allowed there first. Text from the records goes through `esc()` and links through `https()`.
