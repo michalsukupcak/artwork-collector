@@ -9,7 +9,9 @@ Finished and dropped lines are deleted. Loose ends per artist, such as missing p
 
 ## Open work
 
-- [ ] Move the web app to Firebase Hosting, reading from the bucket. Once the owner has seen it work: make the repository private, then add the high quality pictures.
+- [ ] Once the owner has seen the new site work: make the repository private (this closes the old site on GitHub Pages), then add the high quality pictures.
+- [ ] Before those pictures go in: propose how the viewer marks a work with `lowRes`, and new words for its note "This is the Browsing thumbnail", which will no longer be true.
+- [ ] With the first Gallery works: the web viewer loads `original` when someone zooms in past `display`.
 - [ ] After the first works are in Gallery or Hidden, compare those screens with the design, which shows sample works because both are still empty.
 - [ ] Design, Icon page: draw the iPhone icon and the one Android crops to its own shape. Offered to the owner, no answer yet.
 - [ ] Design, Tablet page: draw an artist's Gallery, search, sorting and filters, empty pages, loading and errors, and landscape. Offered to the owner, no answer yet.

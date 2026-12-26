@@ -2,8 +2,9 @@
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<!-- build.py puts the script's hash in place of SCRIPT_HASH, so that no other script can run -->
-<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'SCRIPT_HASH'; style-src 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'self'; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
+<!-- build.py puts the script's hash in place of SCRIPT_HASH, so that no other script can run,
+     and the bucket's address in place of %FILES% and %COLLECTION% -->
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'SCRIPT_HASH'; style-src 'unsafe-inline'; img-src 'self' %FILES%; font-src 'self'; connect-src 'self' %FILES%; manifest-src 'self'; worker-src 'self'; base-uri 'none'; form-action 'none'">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Artwork Collector</title>
 <link rel="icon" type="image/png" sizes="512x512" href="app-icon.png">
@@ -14,8 +15,8 @@
 <meta property="og:type" content="website">
 <meta property="og:title" content="Artwork Collector">
 <meta property="og:description" content="A personal collection of favourite painters, from Romanticism onwards.">
-<meta property="og:url" content="https://michalsukupcak.github.io/artwork-collector/">
-<meta property="og:image" content="https://michalsukupcak.github.io/artwork-collector/cover.png">
+<meta property="og:url" content="https://artwork-collector.web.app/">
+<meta property="og:image" content="https://artwork-collector.web.app/cover.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -641,8 +642,8 @@ const esc = (s) => String(s ?? '').replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '
 const str = (v) => (typeof v === 'string' ? v.trim() : typeof v === 'number' ? String(v) : '');
 const num = (v) => (typeof v === 'number' && isFinite(v) ? v : typeof v === 'string' && v.trim() !== '' && isFinite(+v) ? +v : null);
 const https = (u) => (typeof u === 'string' && /^https:\/\/[^\s"'<>]+$/i.test(u.trim()) ? u.trim() : '');
-// Pictures are files in images/, named <artist>/<work>/thumb.webp or display.webp.
-const picUrl = (o) => (o && typeof o.path === 'string' && /^[a-z0-9-]+\/[a-z0-9-]+\/(thumb|display)\.webp$/.test(o.path) ? 'images/' + o.path : '');
+// Pictures are files in the bucket. A changed picture gets a new name.
+const picUrl = (o) => (o && typeof o.path === 'string' && /^pictures\/[a-z0-9-]+\/[a-z0-9-]+\/(thumb|display)-[0-9a-f]{8}\.webp$/.test(o.path) ? '%FILES%' + encodeURIComponent(o.path) + '?alt=media' : '');
 const fold = (s) => String(s || '').normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
 const subjLabel = (s) => { s = str(s); return s ? s[0].toUpperCase() + s.slice(1).replace(/\s*\/\s*/g, ' / ') : ''; };
 const titleKey = (t) => fold(t).replace(/^(the|a|an)\s+/, '');
@@ -854,10 +855,10 @@ const changed = () => {
   requestAnimationFrame(() => { rafPending = false; reindex(); const y = scrollY; flip(() => { renderBase(false); scrollTo(0, y); }); if (S.v.open) refreshViewer(); });
 };
 
-// data/collection.json is built from collection/ by scripts/build.py.
+// The collection is built by scripts/build.py and read from the bucket.
 // The copy that sw.js saved on an earlier visit is shown at once, and replaced when the network has a newer one.
 async function connect() {
-  const url = 'data/collection.json';
+  const url = '%COLLECTION%';
   let shown = '';
   const show = (text) => {
     if (text === shown) return;
@@ -1661,7 +1662,7 @@ function refreshViewer() {
   $('#vWhere').innerHTML = esc(a.name) + ' · ' + ({ gallery: 'Gallery', hidden: 'Hidden' }[w.status] || 'Browsing') + (n > 1 ? ' <span>' + (i + 1) + ' of ' + n + '</span>' : '');
   for (const b of document.querySelectorAll('[data-act=vprev]')) b.disabled = i <= 0;
   for (const b of document.querySelectorAll('[data-act=vnext]')) b.disabled = i < 0 || i >= n - 1;
-  const src = w.status === 'gallery' && w.display ? w.display : w.thumb;
+  const src = w.display || w.thumb;
   const glow = $('#vGlow');
   const gsrc = w.thumb || src;
   if (gsrc && glow.getAttribute('src') !== gsrc) { glow.src = gsrc; if (!V.intro) anim(glow, [{ opacity: 0 }, { opacity: 0.5 }], 'se'); }

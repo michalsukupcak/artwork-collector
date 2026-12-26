@@ -49,9 +49,10 @@
    "title": "View of Marburg with the Old University, Lahn Bridge and Deutschherrenmühle",
    "year": "1868",
    "thumb": {
-    "path": "eduard-stiegel/view-of-marburg-1868/thumb.webp",
+    "path": "pictures/eduard-stiegel/view-of-marburg-1868/thumb-978f37ca.webp",
     "w": 500,
-    "h": 357
+    "h": 357,
+    "bytes": 24542
    }
   },
   "winter-view-of-fritzlar": {
@@ -72,9 +73,10 @@
    "title": "Winter View of Fritzlar with the Grey Tower",
    "year": "unknown",
    "thumb": {
-    "path": "eduard-stiegel/winter-view-of-fritzlar/thumb.webp",
+    "path": "pictures/eduard-stiegel/winter-view-of-fritzlar/thumb-9f15ea27.webp",
     "w": 413,
-    "h": 500
+    "h": 500,
+    "bytes": 27200
    }
   },
   "sunday-morning-in-a-hessian-village": {
@@ -92,9 +94,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "eduard-stiegel/sunday-morning-in-a-hessian-village/thumb.webp",
+    "path": "pictures/eduard-stiegel/sunday-morning-in-a-hessian-village/thumb-6fc76ee0.webp",
     "w": 500,
-    "h": 355
+    "h": 355,
+    "bytes": 43440
    },
    "title": "Sunday Morning in a Hessian Village",
    "year": "unknown"
@@ -114,9 +117,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "eduard-stiegel/view-of-bacharach/thumb.webp",
+    "path": "pictures/eduard-stiegel/view-of-bacharach/thumb-d435474e.webp",
     "w": 295,
-    "h": 353
+    "h": 353,
+    "bytes": 28336
    },
    "title": "View of Bacharach on the Rhine",
    "year": "1869 (?)"
@@ -135,9 +139,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "eduard-stiegel/german-landscape/thumb.webp",
+    "path": "pictures/eduard-stiegel/german-landscape/thumb-52bcb008.webp",
     "w": 500,
-    "h": 363
+    "h": 363,
+    "bytes": 42340
    },
    "title": "German Landscape",
    "year": "unknown"
@@ -157,9 +162,10 @@
    "status": "browsing",
    "subject": "still life",
    "thumb": {
-    "path": "eduard-stiegel/still-life-with-a-dead-duck-and-a-cat/thumb.webp",
+    "path": "pictures/eduard-stiegel/still-life-with-a-dead-duck-and-a-cat/thumb-bcb7ecc2.webp",
     "w": 500,
-    "h": 442
+    "h": 442,
+    "bytes": 38750
    },
    "title": "Still Life with a Dead Duck and a Cat",
    "year": "unknown"

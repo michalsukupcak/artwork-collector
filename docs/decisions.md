@@ -2,6 +2,12 @@
 
 Important decisions and why they were made, newest first. Old ones are never edited, only marked as replaced. "The owner's choice" means that the owner was asked, and the reason doesn't matter for later work.
 
+## 2026-12-26: Pictures are uploaded from a temporary branch, and never merged
+
+- **Why:** GitHub Actions can sign in to Google without a stored key, and Claude's workspace can't. High quality pictures would make the repository grow with every change, because Git keeps deleted files.
+- **Rejected:** A Google key in Claude's environment, and pictures stored in the repository as before. Accepted limit: the bucket is the only place that holds the pictures. Deleted files can be restored for 30 days, and every record links to its source.
+- **Status:** valid
+
 ## 2026-12-26: The apps read the collection and its pictures from a Firebase bucket
 
 - **Why:** The owner wants high quality pictures and an Android app beside the web app, and storage is no longer a limit. Both apps stay read-only. The web app moves to Firebase Hosting and the repository becomes private. The GitHub Pages site stays until the owner can use the new one.
@@ -66,7 +72,7 @@ Important decisions and why they were made, newest first. Old ones are never edi
 
 - **Why:** The owner wanted to host it from GitHub. It suits a read-only app and is free for a public repository.
 - **Rejected:** A private repository, because publishing from one needs a paid GitHub plan. Keeping the Claude artifact alongside: the site replaced it, and it was deleted.
-- **Status:** valid
+- **Status:** replaced on 2026-12-26 by "The apps read the collection and its pictures from a Firebase bucket"
 
 ## 2026-12-21: Tivadar Csontváry Kosztka is not in the collection
 

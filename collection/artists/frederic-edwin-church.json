@@ -50,9 +50,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/the-heart-of-the-andes/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-heart-of-the-andes/thumb-ef6b6ce1.webp",
     "w": 500,
-    "h": 273
+    "h": 273,
+    "bytes": 35450
    },
    "title": "The Heart of the Andes",
    "year": "1859"
@@ -71,9 +72,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/niagara/thumb.webp",
+    "path": "pictures/frederic-edwin-church/niagara/thumb-fe129133.webp",
     "w": 500,
-    "h": 233
+    "h": 233,
+    "bytes": 24238
    },
    "title": "Niagara",
    "year": "1857"
@@ -92,9 +94,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "frederic-edwin-church/the-icebergs/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-icebergs/thumb-ba3dce7b.webp",
     "w": 500,
-    "h": 283
+    "h": 283,
+    "bytes": 18410
    },
    "title": "The Icebergs",
    "year": "1861"
@@ -113,9 +116,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/twilight-in-the-wilderness/thumb.webp",
+    "path": "pictures/frederic-edwin-church/twilight-in-the-wilderness/thumb-cd66da9c.webp",
     "w": 500,
-    "h": 311
+    "h": 311,
+    "bytes": 18662
    },
    "title": "Twilight in the Wilderness",
    "year": "1860"
@@ -134,9 +138,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "frederic-edwin-church/cotopaxi-1862/thumb.webp",
+    "path": "pictures/frederic-edwin-church/cotopaxi-1862/thumb-8b0d56fc.webp",
     "w": 500,
-    "h": 283
+    "h": 283,
+    "bytes": 21890
    },
    "title": "Cotopaxi",
    "year": "1862"
@@ -155,9 +160,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "frederic-edwin-church/aurora-borealis/thumb.webp",
+    "path": "pictures/frederic-edwin-church/aurora-borealis/thumb-1d920a4b.webp",
     "w": 500,
-    "h": 336
+    "h": 336,
+    "bytes": 10952
    },
    "title": "Aurora Borealis",
    "year": "1865"
@@ -176,9 +182,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/rainy-season-in-the-tropics/thumb.webp",
+    "path": "pictures/frederic-edwin-church/rainy-season-in-the-tropics/thumb-ee97c7f2.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 20656
    },
    "title": "Rainy Season in the Tropics",
    "year": "1866"
@@ -197,9 +204,10 @@
    "status": "browsing",
    "subject": "architecture",
    "thumb": {
-    "path": "frederic-edwin-church/the-parthenon/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-parthenon/thumb-a9eeb898.webp",
     "w": 500,
-    "h": 305
+    "h": 305,
+    "bytes": 24250
    },
    "title": "The Parthenon",
    "year": "1871"
@@ -218,9 +226,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/niagara-falls-from-the-american-side/thumb.webp",
+    "path": "pictures/frederic-edwin-church/niagara-falls-from-the-american-side/thumb-0482063e.webp",
     "w": 440,
-    "h": 500
+    "h": 500,
+    "bytes": 23336
    },
    "title": "Niagara Falls, from the American Side",
    "year": "1867"
@@ -239,9 +248,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/el-rio-de-luz/thumb.webp",
+    "path": "pictures/frederic-edwin-church/el-rio-de-luz/thumb-3b7116be.webp",
     "w": 500,
-    "h": 320
+    "h": 320,
+    "bytes": 27686
    },
    "title": "El Rio de Luz (The River of Light)",
    "year": "1877"
@@ -260,9 +270,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/our-banner-in-the-sky/thumb.webp",
+    "path": "pictures/frederic-edwin-church/our-banner-in-the-sky/thumb-76446a10.webp",
     "w": 500,
-    "h": 327
+    "h": 327,
+    "bytes": 24878
    },
    "title": "Our Banner in the Sky",
    "year": "1861"
@@ -281,9 +292,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/the-andes-of-ecuador/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-andes-of-ecuador/thumb-284b71cd.webp",
     "w": 500,
-    "h": 314
+    "h": 314,
+    "bytes": 16450
    },
    "title": "The Andes of Ecuador",
    "year": "1855"
@@ -302,9 +314,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "frederic-edwin-church/jerusalem-from-the-mount-of-olives/thumb.webp",
+    "path": "pictures/frederic-edwin-church/jerusalem-from-the-mount-of-olives/thumb-bb581d33.webp",
     "w": 500,
-    "h": 321
+    "h": 321,
+    "bytes": 23424
    },
    "title": "Jerusalem from the Mount of Olives",
    "year": "1870"
@@ -323,9 +336,10 @@
    "status": "browsing",
    "subject": "architecture",
    "thumb": {
-    "path": "frederic-edwin-church/el-khasne-petra/thumb.webp",
+    "path": "pictures/frederic-edwin-church/el-khasne-petra/thumb-77ed3f4c.webp",
     "w": 397,
-    "h": 500
+    "h": 500,
+    "bytes": 22400
    },
    "title": "El Khasné, Petra",
    "year": "1874"
@@ -344,9 +358,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/the-aegean-sea/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-aegean-sea/thumb-dffc6005.webp",
     "w": 500,
-    "h": 326
+    "h": 326,
+    "bytes": 13510
    },
    "title": "The Aegean Sea",
    "year": "c. 1877"
@@ -365,9 +380,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/chimborazo/thumb.webp",
+    "path": "pictures/frederic-edwin-church/chimborazo/thumb-e6e6419b.webp",
     "w": 500,
-    "h": 280
+    "h": 280,
+    "bytes": 24872
    },
    "title": "Chimborazo",
    "year": "1864"
@@ -386,9 +402,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/vale-of-st-thomas-jamaica/thumb.webp",
+    "path": "pictures/frederic-edwin-church/vale-of-st-thomas-jamaica/thumb-d2ff6dc2.webp",
     "w": 500,
-    "h": 285
+    "h": 285,
+    "bytes": 18226
    },
    "title": "Vale of St. Thomas, Jamaica",
    "year": "1867"
@@ -407,9 +424,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "frederic-edwin-church/the-meteor-of-1860/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-meteor-of-1860/thumb-d20025f4.webp",
     "w": 500,
-    "h": 284
+    "h": 284,
+    "bytes": 18960
    },
    "title": "The Meteor of 1860",
    "year": "c. 1860–61"
@@ -428,9 +446,10 @@
    "status": "browsing",
    "subject": "history",
    "thumb": {
-    "path": "frederic-edwin-church/hooker-and-company/thumb.webp",
+    "path": "pictures/frederic-edwin-church/hooker-and-company/thumb-f977ccec.webp",
     "w": 500,
-    "h": 333
+    "h": 333,
+    "bytes": 36002
    },
    "title": "Hooker and Company Journeying through the Wilderness from Plymouth to Hartford, in 1636",
    "year": "1846"
@@ -449,9 +468,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/new-england-scenery/thumb.webp",
+    "path": "pictures/frederic-edwin-church/new-england-scenery/thumb-26c3debf.webp",
     "w": 500,
-    "h": 338
+    "h": 338,
+    "bytes": 32464
    },
    "title": "New England Scenery",
    "year": "1851"
@@ -470,9 +490,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/west-rock-new-haven/thumb.webp",
+    "path": "pictures/frederic-edwin-church/west-rock-new-haven/thumb-1ccabbe6.webp",
     "w": 500,
-    "h": 337
+    "h": 337,
+    "bytes": 39026
    },
    "title": "West Rock, New Haven",
    "year": "1849"
@@ -491,9 +512,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/tamaca-palms/thumb.webp",
+    "path": "pictures/frederic-edwin-church/tamaca-palms/thumb-cb19c48c.webp",
     "w": 500,
-    "h": 367
+    "h": 367,
+    "bytes": 23472
    },
    "title": "Tamaca Palms",
    "year": "1854"
@@ -512,9 +534,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/syria-by-the-sea/thumb.webp",
+    "path": "pictures/frederic-edwin-church/syria-by-the-sea/thumb-059672bb.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 22046
    },
    "title": "Syria by the Sea",
    "year": "1873"
@@ -533,9 +556,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/mount-ktaadn/thumb.webp",
+    "path": "pictures/frederic-edwin-church/mount-ktaadn/thumb-3eec054c.webp",
     "w": 500,
-    "h": 328
+    "h": 328,
+    "bytes": 21234
    },
    "title": "Mount Ktaadn",
    "year": "1853"
@@ -554,9 +578,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/the-falls-of-the-tequendama/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-falls-of-the-tequendama/thumb-899542cf.webp",
     "w": 402,
-    "h": 500
+    "h": 500,
+    "bytes": 52578
    },
    "title": "The Falls of the Tequendama near Bogotá, New Granada",
    "year": "1854"
@@ -575,9 +600,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/the-natural-bridge-virginia/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-natural-bridge-virginia/thumb-38796619.webp",
     "w": 408,
-    "h": 500
+    "h": 500,
+    "bytes": 40924
    },
    "title": "The Natural Bridge, Virginia",
    "year": "1852"
@@ -596,9 +622,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/to-the-memory-of-cole/thumb.webp",
+    "path": "pictures/frederic-edwin-church/to-the-memory-of-cole/thumb-a7e7e895.webp",
     "w": 500,
-    "h": 337
+    "h": 337,
+    "bytes": 30832
    },
    "title": "To the Memory of Cole",
    "year": "1848"
@@ -617,9 +644,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/above-the-clouds-at-sunrise/thumb.webp",
+    "path": "pictures/frederic-edwin-church/above-the-clouds-at-sunrise/thumb-a4b3f8d0.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 45612
    },
    "title": "Above the Clouds at Sunrise",
    "year": "1849"
@@ -638,9 +666,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "frederic-edwin-church/beacon-off-mount-desert-island/thumb.webp",
+    "path": "pictures/frederic-edwin-church/beacon-off-mount-desert-island/thumb-bf7cf2e0.webp",
     "w": 500,
-    "h": 339
+    "h": 339,
+    "bytes": 31052
    },
    "title": "Beacon, off Mount Desert Island",
    "year": "1851"
@@ -659,9 +688,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/tropical-scenery/thumb.webp",
+    "path": "pictures/frederic-edwin-church/tropical-scenery/thumb-0b36b587.webp",
     "w": 500,
-    "h": 329
+    "h": 329,
+    "bytes": 18868
    },
    "title": "Tropical Scenery",
    "year": "1873"
@@ -680,9 +710,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/cayambe-new-york/thumb.webp",
+    "path": "pictures/frederic-edwin-church/cayambe-new-york/thumb-0695ea88.webp",
     "w": 500,
-    "h": 307
+    "h": 307,
+    "bytes": 20766
    },
    "title": "Cayambe",
    "year": "1858"
@@ -701,9 +732,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/cayambe-boston/thumb.webp",
+    "path": "pictures/frederic-edwin-church/cayambe-boston/thumb-3d113d6c.webp",
     "w": 500,
-    "h": 336
+    "h": 336,
+    "bytes": 29504
    },
    "title": "Cayambe",
    "year": "1858"
@@ -722,9 +754,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/cotopaxi-1855-washington/thumb.webp",
+    "path": "pictures/frederic-edwin-church/cotopaxi-1855-washington/thumb-ad8f8e2c.webp",
     "w": 500,
-    "h": 330
+    "h": 330,
+    "bytes": 26078
    },
    "title": "Cotopaxi",
    "year": "1855"
@@ -743,9 +776,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/cotopaxi-1855-houston/thumb.webp",
+    "path": "pictures/frederic-edwin-church/cotopaxi-1855-houston/thumb-6f60cdcd.webp",
     "w": 500,
-    "h": 322
+    "h": 322,
+    "bytes": 29700
    },
    "title": "Cotopaxi",
    "year": "1855"
@@ -764,9 +798,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/view-of-cotopaxi-1857/thumb.webp",
+    "path": "pictures/frederic-edwin-church/view-of-cotopaxi-1857/thumb-a3c2be16.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 22524
    },
    "title": "View of Cotopaxi",
    "year": "1857"
@@ -785,9 +820,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/view-of-cotopaxi-1867/thumb.webp",
+    "path": "pictures/frederic-edwin-church/view-of-cotopaxi-1867/thumb-b1fe75b9.webp",
     "w": 500,
-    "h": 297
+    "h": 297,
+    "bytes": 25346
    },
    "title": "View of Cotopaxi",
    "year": "1867"
@@ -806,9 +842,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/home-by-the-lake/thumb.webp",
+    "path": "pictures/frederic-edwin-church/home-by-the-lake/thumb-18f1ba2c.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 19012
    },
    "title": "Home by the Lake",
    "year": "1852"
@@ -827,9 +864,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/a-country-home/thumb.webp",
+    "path": "pictures/frederic-edwin-church/a-country-home/thumb-4ff10168.webp",
     "w": 500,
-    "h": 314
+    "h": 314,
+    "bytes": 21480
    },
    "title": "A Country Home",
    "year": "1854"
@@ -848,9 +886,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "frederic-edwin-church/grand-manan-island-bay-of-fundy/thumb.webp",
+    "path": "pictures/frederic-edwin-church/grand-manan-island-bay-of-fundy/thumb-ca2240cf.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 18290
    },
    "title": "Grand Manan Island, Bay of Fundy",
    "year": "1852"
@@ -869,9 +908,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/storm-in-the-mountains/thumb.webp",
+    "path": "pictures/frederic-edwin-church/storm-in-the-mountains/thumb-b783add5.webp",
     "w": 413,
-    "h": 500
+    "h": 500,
+    "bytes": 34396
    },
    "title": "Storm in the Mountains",
    "year": "1847"
@@ -890,9 +930,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "frederic-edwin-church/the-iceberg-1891/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-iceberg-1891/thumb-a0219566.webp",
     "w": 500,
-    "h": 327
+    "h": 327,
+    "bytes": 16202
    },
    "title": "The Iceberg",
    "year": "1891"
@@ -911,9 +952,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "frederic-edwin-church/the-iceberg-1875/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-iceberg-1875/thumb-eaaf006f.webp",
     "w": 500,
-    "h": 407
+    "h": 407,
+    "bytes": 18328
    },
    "title": "The Iceberg",
    "year": "c. 1875"
@@ -932,9 +974,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/twilight-short-arbiter/thumb.webp",
+    "path": "pictures/frederic-edwin-church/twilight-short-arbiter/thumb-ec069456.webp",
     "w": 500,
-    "h": 325
+    "h": 325,
+    "bytes": 10626
    },
    "title": "Twilight, \"Short Arbiter 'Twixt Day and Night\"",
    "year": "1850"
@@ -953,9 +996,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/cross-in-the-wilderness/thumb.webp",
+    "path": "pictures/frederic-edwin-church/cross-in-the-wilderness/thumb-03cc0e6b.webp",
     "w": 500,
-    "h": 334
+    "h": 334,
+    "bytes": 28252
    },
    "title": "Cross in the Wilderness",
    "year": "1857"
@@ -974,9 +1018,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/pichincha/thumb.webp",
+    "path": "pictures/frederic-edwin-church/pichincha/thumb-614572b0.webp",
     "w": 500,
-    "h": 319
+    "h": 319,
+    "bytes": 20178
    },
    "title": "Pichincha",
    "year": "1867"
@@ -995,9 +1040,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/morning-in-the-tropics/thumb.webp",
+    "path": "pictures/frederic-edwin-church/morning-in-the-tropics/thumb-aa6f8f6b.webp",
     "w": 500,
-    "h": 285
+    "h": 285,
+    "bytes": 26958
    },
    "title": "Morning in the Tropics",
    "year": "c. 1858"
@@ -1016,9 +1062,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/the-monastery-of-san-pedro/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-monastery-of-san-pedro/thumb-55784493.webp",
     "w": 500,
-    "h": 321
+    "h": 321,
+    "bytes": 19156
    },
    "title": "The Monastery of San Pedro",
    "year": "1879"
@@ -1037,9 +1084,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "frederic-edwin-church/the-wreck/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-wreck/thumb-d170ea54.webp",
     "w": 500,
-    "h": 324
+    "h": 324,
+    "bytes": 20742
    },
    "title": "The Wreck",
    "year": "1852"
@@ -1058,9 +1106,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/mount-katahdin-from-millinocket-camp/thumb.webp",
+    "path": "pictures/frederic-edwin-church/mount-katahdin-from-millinocket-camp/thumb-75f51938.webp",
     "w": 500,
-    "h": 311
+    "h": 311,
+    "bytes": 30604
    },
    "title": "Mount Katahdin from Millinocket Camp",
    "year": "1895"
@@ -1079,9 +1128,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/south-american-landscape-1856/thumb.webp",
+    "path": "pictures/frederic-edwin-church/south-american-landscape-1856/thumb-c61a73eb.webp",
     "w": 500,
-    "h": 330
+    "h": 330,
+    "bytes": 47238
    },
    "title": "South American Landscape",
    "year": "1856"
@@ -1100,9 +1150,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/otter-creek-mount-desert/thumb.webp",
+    "path": "pictures/frederic-edwin-church/otter-creek-mount-desert/thumb-6b75ac43.webp",
     "w": 492,
-    "h": 349
+    "h": 349,
+    "bytes": 42510
    },
    "title": "Otter Creek, Mount Desert",
    "year": "1850"
@@ -1121,9 +1172,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/twilight-mount-desert-island-maine/thumb.webp",
+    "path": "pictures/frederic-edwin-church/twilight-mount-desert-island-maine/thumb-7b526df2.webp",
     "w": 500,
-    "h": 319
+    "h": 319,
+    "bytes": 10022
    },
    "title": "Twilight, Mount Desert Island, Maine",
    "year": "1865"
@@ -1142,9 +1194,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/sierra-nevada-de-santa-marta/thumb.webp",
+    "path": "pictures/frederic-edwin-church/sierra-nevada-de-santa-marta/thumb-a38cc9f9.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 19270
    },
    "title": "Sierra Nevada de Santa Marta",
    "year": "1883"
@@ -1163,9 +1216,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/view-of-quebec/thumb.webp",
+    "path": "pictures/frederic-edwin-church/view-of-quebec/thumb-7a48cd0e.webp",
     "w": 500,
-    "h": 364
+    "h": 364,
+    "bytes": 25350
    },
    "title": "View of Quebec",
    "year": "1846"
@@ -1184,9 +1238,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/the-charter-oak-at-hartford/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-charter-oak-at-hartford/thumb-d3b4070e.webp",
     "w": 500,
-    "h": 357
+    "h": 357,
+    "bytes": 48526
    },
    "title": "The Charter Oak at Hartford",
    "year": "c. 1846"
@@ -1205,9 +1260,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/passing-shower-in-the-tropics/thumb.webp",
+    "path": "pictures/frederic-edwin-church/passing-shower-in-the-tropics/thumb-261544f9.webp",
     "w": 500,
-    "h": 299
+    "h": 299,
+    "bytes": 36748
    },
    "title": "Passing Shower in the Tropics",
    "year": "1872"
@@ -1227,9 +1283,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/morning-in-the-tropics-1872/thumb.webp",
+    "path": "pictures/frederic-edwin-church/morning-in-the-tropics-1872/thumb-c937a623.webp",
     "w": 500,
-    "h": 308
+    "h": 308,
+    "bytes": 25178
    },
    "title": "Morning in the Tropics",
    "year": "1872"
@@ -1248,9 +1305,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "frederic-edwin-church/newport-mountain-mount-desert/thumb.webp",
+    "path": "pictures/frederic-edwin-church/newport-mountain-mount-desert/thumb-e37ab8d0.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 42058
    },
    "title": "Newport Mountain, Mount Desert",
    "year": "1851"
@@ -1269,9 +1327,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "frederic-edwin-church/fog-off-mount-desert/thumb.webp",
+    "path": "pictures/frederic-edwin-church/fog-off-mount-desert/thumb-149f3ad9.webp",
     "w": 500,
-    "h": 381
+    "h": 381,
+    "bytes": 54910
    },
    "title": "Fog off Mount Desert",
    "year": "1850"
@@ -1290,9 +1349,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "frederic-edwin-church/cotopaxi-reading/thumb.webp",
+    "path": "pictures/frederic-edwin-church/cotopaxi-reading/thumb-5586457d.webp",
     "w": 500,
-    "h": 290
+    "h": 290,
+    "bytes": 17036
    },
    "title": "Cotopaxi",
    "year": "1862"
@@ -1311,9 +1371,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/autumn-1875/thumb.webp",
+    "path": "pictures/frederic-edwin-church/autumn-1875/thumb-466d4278.webp",
     "w": 500,
-    "h": 310
+    "h": 310,
+    "bytes": 35094
    },
    "title": "Autumn",
    "year": "1875"
@@ -1332,9 +1393,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/sunset/thumb.webp",
+    "path": "pictures/frederic-edwin-church/sunset/thumb-35d3519f.webp",
     "w": 500,
-    "h": 334
+    "h": 334,
+    "bytes": 19502
    },
    "title": "Sunset",
    "year": "1856"
@@ -1353,9 +1415,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/niagara-falls-horseshoe-falls/thumb.webp",
+    "path": "pictures/frederic-edwin-church/niagara-falls-horseshoe-falls/thumb-02bd180d.webp",
     "w": 500,
-    "h": 463
+    "h": 463,
+    "bytes": 28518
    },
    "title": "Niagara Falls (Horseshoe Falls)",
    "year": "c. 1844"
@@ -1374,9 +1437,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "frederic-edwin-church/view-from-olana-in-the-snow/thumb.webp",
+    "path": "pictures/frederic-edwin-church/view-from-olana-in-the-snow/thumb-2ffda46a.webp",
     "w": 500,
-    "h": 316
+    "h": 316,
+    "bytes": 24726
    },
    "title": "View from Olana in the Snow",
    "year": "c. 1870–75"
@@ -1395,9 +1459,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/clouds-over-olana/thumb.webp",
+    "path": "pictures/frederic-edwin-church/clouds-over-olana/thumb-6a1dccad.webp",
     "w": 500,
-    "h": 358
+    "h": 358,
+    "bytes": 23276
    },
    "title": "Clouds over Olana",
    "year": "1872"
@@ -1416,9 +1481,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "frederic-edwin-church/abandoned-skiff/thumb.webp",
+    "path": "pictures/frederic-edwin-church/abandoned-skiff/thumb-73096eac.webp",
     "w": 500,
-    "h": 314
+    "h": 314,
+    "bytes": 31918
    },
    "title": "Abandoned Skiff",
    "year": "1850"
@@ -1437,9 +1503,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/chimborazo-volcano/thumb.webp",
+    "path": "pictures/frederic-edwin-church/chimborazo-volcano/thumb-aaf5a61d.webp",
     "w": 500,
-    "h": 349
+    "h": 349,
+    "bytes": 22764
    },
    "title": "Chimborazo Volcano",
    "year": "1884"
@@ -1458,9 +1525,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "frederic-edwin-church/moonrise/thumb.webp",
+    "path": "pictures/frederic-edwin-church/moonrise/thumb-84ca8572.webp",
     "w": 500,
-    "h": 354
+    "h": 354,
+    "bytes": 25216
    },
    "title": "Moonrise",
    "year": "1889"
@@ -1479,9 +1547,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/al-ayn-the-fountain/thumb.webp",
+    "path": "pictures/frederic-edwin-church/al-ayn-the-fountain/thumb-0e3f88d8.webp",
     "w": 500,
-    "h": 333
+    "h": 333,
+    "bytes": 33526
    },
    "title": "Al Ayn (The Fountain)",
    "year": "1882"
@@ -1500,9 +1569,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/morning-looking-east-over-the-hudson-valley/thumb.webp",
+    "path": "pictures/frederic-edwin-church/morning-looking-east-over-the-hudson-valley/thumb-a5ba56e0.webp",
     "w": 500,
-    "h": 378
+    "h": 378,
+    "bytes": 37166
    },
    "title": "Morning, Looking East over the Hudson Valley from the Catskill Mountains",
    "year": "1848"
@@ -1521,9 +1591,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "frederic-edwin-church/moses-viewing-the-promised-land/thumb.webp",
+    "path": "pictures/frederic-edwin-church/moses-viewing-the-promised-land/thumb-8d623476.webp",
     "w": 500,
-    "h": 394
+    "h": 394,
+    "bytes": 34364
    },
    "title": "Moses Viewing the Promised Land",
    "year": "1846"
@@ -1542,9 +1613,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/in-the-tropics/thumb.webp",
+    "path": "pictures/frederic-edwin-church/in-the-tropics/thumb-4100d24b.webp",
     "w": 500,
-    "h": 318
+    "h": 318,
+    "bytes": 19878
    },
    "title": "In the Tropics",
    "year": "1856"
@@ -1563,9 +1635,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/view-on-the-magdalena-river/thumb.webp",
+    "path": "pictures/frederic-edwin-church/view-on-the-magdalena-river/thumb-5a5e55f4.webp",
     "w": 500,
-    "h": 332
+    "h": 332,
+    "bytes": 24592
    },
    "title": "View on the Magdalena River",
    "year": "1857"
@@ -1584,9 +1657,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/la-magdalena/thumb.webp",
+    "path": "pictures/frederic-edwin-church/la-magdalena/thumb-d84a0434.webp",
     "w": 500,
-    "h": 336
+    "h": 336,
+    "bytes": 32864
    },
    "title": "La Magdalena (Scene on the Magdalena)",
    "year": "1854"
@@ -1605,9 +1679,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/the-cordilleras-sunrise/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-cordilleras-sunrise/thumb-3753c444.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 37498
    },
    "title": "The Cordilleras: Sunrise",
    "year": "1854"
@@ -1626,9 +1701,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/twilight-in-the-catskills/thumb.webp",
+    "path": "pictures/frederic-edwin-church/twilight-in-the-catskills/thumb-52d21051.webp",
     "w": 500,
-    "h": 293
+    "h": 293,
+    "bytes": 11066
    },
    "title": "Twilight in the Catskills",
    "year": "1849"
@@ -1647,9 +1723,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/a-passing-storm/thumb.webp",
+    "path": "pictures/frederic-edwin-church/a-passing-storm/thumb-bc8a7579.webp",
     "w": 431,
-    "h": 500
+    "h": 500,
+    "bytes": 28998
    },
    "title": "A Passing Storm",
    "year": "1849"
@@ -1668,9 +1745,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/lower-falls-rochester/thumb.webp",
+    "path": "pictures/frederic-edwin-church/lower-falls-rochester/thumb-141beeff.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 34732
    },
    "title": "Lower Falls, Rochester",
    "year": "1849"
@@ -1689,9 +1767,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "frederic-edwin-church/mountain-landscape/thumb.webp",
+    "path": "pictures/frederic-edwin-church/mountain-landscape/thumb-d232d79b.webp",
     "w": 500,
-    "h": 351
+    "h": 351,
+    "bytes": 27038
    },
    "title": "Mountain Landscape",
    "year": "c. 1849"
@@ -1710,9 +1789,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/rutland-falls-vermont/thumb.webp",
+    "path": "pictures/frederic-edwin-church/rutland-falls-vermont/thumb-ac8dd5f2.webp",
     "w": 500,
-    "h": 333
+    "h": 333,
+    "bytes": 40856
    },
    "title": "Rutland Falls, Vermont",
    "year": "1848"
@@ -1731,9 +1811,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/july-sunset/thumb.webp",
+    "path": "pictures/frederic-edwin-church/july-sunset/thumb-be8d0379.webp",
     "w": 500,
-    "h": 355
+    "h": 355,
+    "bytes": 54586
    },
    "title": "July Sunset, Berkshire County, Massachusetts",
    "year": "1847"
@@ -1752,9 +1833,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/autumn-in-north-america/thumb.webp",
+    "path": "pictures/frederic-edwin-church/autumn-in-north-america/thumb-de5e13db.webp",
     "w": 500,
-    "h": 334
+    "h": 334,
+    "bytes": 62280
    },
    "title": "Autumn in North America",
    "year": "1856"
@@ -1773,9 +1855,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/tropical-landscape/thumb.webp",
+    "path": "pictures/frederic-edwin-church/tropical-landscape/thumb-3607fd3d.webp",
     "w": 500,
-    "h": 337
+    "h": 337,
+    "bytes": 30404
    },
    "title": "Tropical Landscape",
    "year": "c. 1855"
@@ -1794,9 +1877,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/syria-ruins-by-the-sea/thumb.webp",
+    "path": "pictures/frederic-edwin-church/syria-ruins-by-the-sea/thumb-af38c7f5.webp",
     "w": 500,
-    "h": 302
+    "h": 302,
+    "bytes": 30092
    },
    "title": "Syria: Ruins by the Sea",
    "year": "1873–74"
@@ -1815,9 +1899,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/springtime-in-the-levant/thumb.webp",
+    "path": "pictures/frederic-edwin-church/springtime-in-the-levant/thumb-1abb9867.webp",
     "w": 500,
-    "h": 311
+    "h": 311,
+    "bytes": 25146
    },
    "title": "Springtime in the Levant",
    "year": "1879"
@@ -1836,9 +1921,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/syrian-landscape/thumb.webp",
+    "path": "pictures/frederic-edwin-church/syrian-landscape/thumb-4d3f1e0c.webp",
     "w": 500,
-    "h": 349
+    "h": 349,
+    "bytes": 45122
    },
    "title": "Syrian Landscape",
    "year": "1873"
@@ -1857,9 +1943,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/camp-fire-in-the-maine-wilderness/thumb.webp",
+    "path": "pictures/frederic-edwin-church/camp-fire-in-the-maine-wilderness/thumb-41997209.webp",
     "w": 500,
-    "h": 339
+    "h": 339,
+    "bytes": 12572
    },
    "title": "Camp Fire in the Maine Wilderness",
    "year": "1851–59"
@@ -1878,9 +1965,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "frederic-edwin-church/coast-scene/thumb.webp",
+    "path": "pictures/frederic-edwin-church/coast-scene/thumb-7bada9ec.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 35910
    },
    "title": "Coast Scene",
    "year": "1852"
@@ -1899,9 +1987,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/landscape-in-the-adirondacks/thumb.webp",
+    "path": "pictures/frederic-edwin-church/landscape-in-the-adirondacks/thumb-573ebb01.webp",
     "w": 500,
-    "h": 299
+    "h": 299,
+    "bytes": 35596
    },
    "title": "Landscape in the Adirondacks",
    "year": "1878"
@@ -1920,9 +2009,10 @@
    "status": "browsing",
    "subject": "portrait",
    "thumb": {
-    "path": "frederic-edwin-church/oosisoak/thumb.webp",
+    "path": "pictures/frederic-edwin-church/oosisoak/thumb-b06899a4.webp",
     "w": 368,
-    "h": 500
+    "h": 500,
+    "bytes": 41766
    },
    "title": "Oosisoak",
    "year": "c. 1861"
@@ -1941,9 +2031,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "frederic-edwin-church/marine-sunset/thumb.webp",
+    "path": "pictures/frederic-edwin-church/marine-sunset/thumb-9af7fa85.webp",
     "w": 500,
-    "h": 356
+    "h": 356,
+    "bytes": 17558
    },
    "title": "Marine: Sunset",
    "year": "1881–82"
@@ -1962,9 +2053,10 @@
    "status": "browsing",
    "subject": "architecture",
    "thumb": {
-    "path": "frederic-edwin-church/the-urn-tomb-petra/thumb.webp",
+    "path": "pictures/frederic-edwin-church/the-urn-tomb-petra/thumb-846f2473.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 59010
    },
    "title": "The Urn Tomb, Silk Tomb and Corinthian Tomb, Petra",
    "year": "1868"
@@ -1983,9 +2075,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/twilight-sunset/thumb.webp",
+    "path": "pictures/frederic-edwin-church/twilight-sunset/thumb-d9f386f3.webp",
     "w": 500,
-    "h": 336
+    "h": 336,
+    "bytes": 15980
    },
    "title": "Twilight (Sunset)",
    "year": "1856"
@@ -2004,9 +2097,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/twilight-1858/thumb.webp",
+    "path": "pictures/frederic-edwin-church/twilight-1858/thumb-f748345c.webp",
     "w": 500,
-    "h": 330
+    "h": 330,
+    "bytes": 14748
    },
    "title": "Twilight",
    "year": "1858"
@@ -2025,9 +2119,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/view-of-the-hudson-river-valley-from-olana/thumb.webp",
+    "path": "pictures/frederic-edwin-church/view-of-the-hudson-river-valley-from-olana/thumb-304b8d53.webp",
     "w": 500,
-    "h": 305
+    "h": 305,
+    "bytes": 19190
    },
    "title": "View of the Hudson River Valley from Olana",
    "year": "1867"
@@ -2046,9 +2141,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/autumn-1853/thumb.webp",
+    "path": "pictures/frederic-edwin-church/autumn-1853/thumb-237d97db.webp",
     "w": 500,
-    "h": 330
+    "h": 330,
+    "bytes": 31326
    },
    "title": "Autumn (Autumn on the Hudson)",
    "year": "1853"
@@ -2069,9 +2165,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/a-passing-shower/thumb.webp",
+    "path": "pictures/frederic-edwin-church/a-passing-shower/thumb-d7753434.webp",
     "w": 500,
-    "h": 284
+    "h": 284,
+    "bytes": 10952
    },
    "title": "A Passing Shower",
    "year": "1860"
@@ -2090,9 +2187,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/home-by-the-lake-new-york/thumb.webp",
+    "path": "pictures/frederic-edwin-church/home-by-the-lake-new-york/thumb-b8aa700e.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 23282
    },
    "title": "Home by the Lake",
    "year": "1852"
@@ -2111,9 +2209,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/south-american-landscape-1857/thumb.webp",
+    "path": "pictures/frederic-edwin-church/south-american-landscape-1857/thumb-43fcbbcc.webp",
     "w": 500,
-    "h": 333
+    "h": 333,
+    "bytes": 29428
    },
    "title": "South American Landscape",
    "year": "1857"
@@ -2132,9 +2231,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "frederic-edwin-church/south-american-landscape-currier/thumb.webp",
+    "path": "pictures/frederic-edwin-church/south-american-landscape-currier/thumb-1bbf3e0e.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 33968
    },
    "title": "South American Landscape",
    "year": "1856"

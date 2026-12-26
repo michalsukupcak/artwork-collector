@@ -45,9 +45,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "karl-heilmayer/venice-the-grand-canal-in-the-moonlight/thumb.webp",
+    "path": "pictures/karl-heilmayer/venice-the-grand-canal-in-the-moonlight/thumb-16b702fb.webp",
     "w": 500,
-    "h": 348
+    "h": 348,
+    "bytes": 24606
    },
    "title": "Venice, the Grand Canal in the Moonlight",
    "year": "1892"
@@ -67,9 +68,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "karl-heilmayer/venice-a-moonlit-night-in-the-bacino/thumb.webp",
+    "path": "pictures/karl-heilmayer/venice-a-moonlit-night-in-the-bacino/thumb-4f69fc02.webp",
     "w": 500,
-    "h": 367
+    "h": 367,
+    "bytes": 24646
    },
    "title": "Venice, a Moonlit Night in the Bacino",
    "year": "1900"
@@ -89,9 +91,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "karl-heilmayer/venice-by-moonlight-1873/thumb.webp",
+    "path": "pictures/karl-heilmayer/venice-by-moonlight-1873/thumb-6153ff48.webp",
     "w": 500,
-    "h": 282
+    "h": 282,
+    "bytes": 17952
    },
    "title": "Venice by Moonlight",
    "year": "1873"
@@ -111,9 +114,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "karl-heilmayer/view-across-the-inn-valley-to-the-wendelstein/thumb.webp",
+    "path": "pictures/karl-heilmayer/view-across-the-inn-valley-to-the-wendelstein/thumb-87309d4a.webp",
     "w": 500,
-    "h": 354
+    "h": 354,
+    "bytes": 26328
    },
    "title": "View across the Inn Valley to the Wendelstein",
    "year": "1892"
@@ -132,9 +136,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "karl-heilmayer/roman-scene/thumb.webp",
+    "path": "pictures/karl-heilmayer/roman-scene/thumb-e40ffb00.webp",
     "w": 500,
-    "h": 365
+    "h": 365,
+    "bytes": 18698
    },
    "title": "Roman Scene",
    "year": "1891"
@@ -154,9 +159,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "karl-heilmayer/a-morning-in-florence/thumb.webp",
+    "path": "pictures/karl-heilmayer/a-morning-in-florence/thumb-dac655cd.webp",
     "w": 500,
-    "h": 326
+    "h": 326,
+    "bytes": 21510
    },
    "title": "A Morning in Florence",
    "year": "1856"
@@ -175,9 +181,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "karl-heilmayer/gathering-mussels-in-the-venetian-lagoon/thumb.webp",
+    "path": "pictures/karl-heilmayer/gathering-mussels-in-the-venetian-lagoon/thumb-786db05a.webp",
     "w": 500,
-    "h": 310
+    "h": 310,
+    "bytes": 13346
    },
    "title": "Gathering Mussels in the Venetian Lagoon",
    "year": "unknown"
@@ -196,9 +203,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "karl-heilmayer/scene-with-gondola-and-fishing-boats/thumb.webp",
+    "path": "pictures/karl-heilmayer/scene-with-gondola-and-fishing-boats/thumb-7cb83a83.webp",
     "w": 500,
-    "h": 309
+    "h": 309,
+    "bytes": 12118
    },
    "title": "Scene with Gondola and Fishing Boats",
    "year": "1877"
@@ -218,9 +226,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "karl-heilmayer/coastal-landscape-by-full-moon/thumb.webp",
+    "path": "pictures/karl-heilmayer/coastal-landscape-by-full-moon/thumb-8f972d1f.webp",
     "w": 500,
-    "h": 359
+    "h": 359,
+    "bytes": 30770
    },
    "title": "Coastal Landscape by Full Moon",
    "year": "unknown"
@@ -243,9 +252,10 @@
    "title": "Full Moon over the Coast",
    "year": "1868",
    "thumb": {
-    "path": "karl-heilmayer/full-moon-over-the-coast/thumb.webp",
+    "path": "pictures/karl-heilmayer/full-moon-over-the-coast/thumb-bf0b136d.webp",
     "w": 500,
-    "h": 362
+    "h": 362,
+    "bytes": 15902
    }
   },
   "romantic-river-landscape-by-full-moon": {
@@ -263,9 +273,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "karl-heilmayer/romantic-river-landscape-by-full-moon/thumb.webp",
+    "path": "pictures/karl-heilmayer/romantic-river-landscape-by-full-moon/thumb-f1c3b50b.webp",
     "w": 500,
-    "h": 394
+    "h": 394,
+    "bytes": 14598
    },
    "title": "Romantic River Landscape by Full Moon",
    "year": "unknown"
@@ -285,9 +296,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "karl-heilmayer/zenoburg-near-merano/thumb.webp",
+    "path": "pictures/karl-heilmayer/zenoburg-near-merano/thumb-d16610cd.webp",
     "w": 500,
-    "h": 384
+    "h": 384,
+    "bytes": 41558
    },
    "title": "Zenoburg near Merano",
    "year": "c. 1900"
@@ -307,9 +319,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "karl-heilmayer/mountain-lake-in-mist/thumb.webp",
+    "path": "pictures/karl-heilmayer/mountain-lake-in-mist/thumb-94ac94b0.webp",
     "w": 500,
-    "h": 295
+    "h": 295,
+    "bytes": 29758
    },
    "title": "Mountain Lake in Mist",
    "year": "unknown"
@@ -329,9 +342,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "karl-heilmayer/lake-garda-near-torbole/thumb.webp",
+    "path": "pictures/karl-heilmayer/lake-garda-near-torbole/thumb-eeea1d18.webp",
     "w": 500,
-    "h": 387
+    "h": 387,
+    "bytes": 63150
    },
    "title": "Lake Garda near Torbole",
    "year": "1900"

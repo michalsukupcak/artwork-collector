@@ -49,9 +49,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/the-eruption-of-vesuvius-chicago/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/the-eruption-of-vesuvius-chicago/thumb-1ef90834.webp",
     "w": 500,
-    "h": 230
+    "h": 230,
+    "bytes": 12408
    },
    "title": "The Eruption of Vesuvius",
    "year": "1771"
@@ -70,9 +71,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/the-eruption-of-mt-vesuvius-raleigh/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/the-eruption-of-mt-vesuvius-raleigh/thumb-92bf5e45.webp",
     "w": 500,
-    "h": 296
+    "h": 296,
+    "bytes": 21316
    },
    "title": "The Eruption of Mt. Vesuvius",
    "year": "1777"
@@ -92,9 +94,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/eruption-of-vesuvius-from-the-ponte-della-maddalena/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/eruption-of-vesuvius-from-the-ponte-della-maddalena/thumb-d882aec8.webp",
     "w": 500,
-    "h": 293
+    "h": 293,
+    "bytes": 14140
    },
    "title": "Eruption of Vesuvius from the Ponte della Maddalena",
    "year": "c. 1782"
@@ -113,9 +116,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/an-eruption-of-vesuvius-by-moonlight/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/an-eruption-of-vesuvius-by-moonlight/thumb-64598a1b.webp",
     "w": 500,
-    "h": 247
+    "h": 247,
+    "bytes": 20884
    },
    "title": "An Eruption of Vesuvius by Moonlight",
    "year": "1774"
@@ -137,9 +141,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/the-eruption-of-vesuvius-louvre/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/the-eruption-of-vesuvius-louvre/thumb-bbd040de.webp",
     "w": 324,
-    "h": 500
+    "h": 500,
+    "bytes": 19668
    },
    "title": "The Eruption of Vesuvius",
    "year": "1767"
@@ -159,9 +164,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/eruption-of-vesuvius-and-view-of-portici/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/eruption-of-vesuvius-and-view-of-portici/thumb-32f6b306.webp",
     "w": 500,
-    "h": 282
+    "h": 282,
+    "bytes": 16136
    },
    "title": "Eruption of Vesuvius and View of Portici",
    "year": "c. 1771"
@@ -181,9 +187,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/the-eruption-of-vesuvius-14-may-1771/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/the-eruption-of-vesuvius-14-may-1771/thumb-7782cb43.webp",
     "w": 500,
-    "h": 298
+    "h": 298,
+    "bytes": 15072
    },
    "title": "The Eruption of Vesuvius on 14 May 1771",
    "year": "c. 1771"
@@ -202,9 +209,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/the-eruption-of-vesuvius-a-view-of-naples-beyond/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/the-eruption-of-vesuvius-a-view-of-naples-beyond/thumb-a3a13b28.webp",
     "w": 500,
-    "h": 301
+    "h": 301,
+    "bytes": 14764
    },
    "title": "The Eruption of Vesuvius, A View of Naples Beyond",
    "year": "c. 1776"
@@ -223,9 +231,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/vesuvius-erupting-at-night/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/vesuvius-erupting-at-night/thumb-09f55562.webp",
     "w": 297,
-    "h": 500
+    "h": 500,
+    "bytes": 32548
    },
    "title": "Vesuvius Erupting at Night",
    "year": "1770s"
@@ -244,9 +253,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/eruption-of-mount-vesuvius-with-the-ponte-della-maddalena/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/eruption-of-mount-vesuvius-with-the-ponte-della-maddalena/thumb-2fe1989b.webp",
     "w": 500,
-    "h": 351
+    "h": 351,
+    "bytes": 22636
    },
    "title": "Eruption of Mount Vesuvius with the Ponte della Maddalena in the Distance",
    "year": "c. 1770"
@@ -266,9 +276,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/eruption-of-vesuvius-le-havre/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/eruption-of-vesuvius-le-havre/thumb-ebc3593e.webp",
     "w": 500,
-    "h": 222
+    "h": 222,
+    "bytes": 16288
    },
    "title": "Eruption of Vesuvius",
    "year": "1771"
@@ -288,9 +299,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/eruption-of-vesuvius-toulon/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/eruption-of-vesuvius-toulon/thumb-21fa5b1e.webp",
     "w": 323,
-    "h": 500
+    "h": 500,
+    "bytes": 23154
    },
    "title": "Eruption of Vesuvius",
    "year": "1785"
@@ -310,9 +322,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/eruption-of-mount-vesuvius-in-1779/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/eruption-of-mount-vesuvius-in-1779/thumb-001d7c4f.webp",
     "w": 334,
-    "h": 500
+    "h": 500,
+    "bytes": 39616
    },
    "title": "Eruption of Mount Vesuvius in 1779",
    "year": "1779"
@@ -331,9 +344,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/the-eruption-of-mount-vesuvius-15-june-1794/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/the-eruption-of-mount-vesuvius-15-june-1794/thumb-05b3c885.webp",
     "w": 500,
-    "h": 359
+    "h": 359,
+    "bytes": 18932
    },
    "title": "The Eruption of Mount Vesuvius, 15 June 1794",
    "year": "c. 1794"
@@ -355,9 +369,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "pierre-jacques-volaire/view-of-the-solfatara/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/view-of-the-solfatara/thumb-9043018d.webp",
     "w": 500,
-    "h": 245
+    "h": 245,
+    "bytes": 20330
    },
    "title": "View of the Solfatara",
    "year": "1774"
@@ -377,9 +392,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/eruption-of-vesuvius-brest/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/eruption-of-vesuvius-brest/thumb-59082b9a.webp",
     "w": 309,
-    "h": 500
+    "h": 500,
+    "bytes": 29776
    },
    "title": "Eruption of Vesuvius",
    "year": "c. 1771"
@@ -398,9 +414,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/eruption-of-vesuvius-warsaw/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/eruption-of-vesuvius-warsaw/thumb-8d3bfb1a.webp",
     "w": 500,
-    "h": 357
+    "h": 357,
+    "bytes": 20618
    },
    "title": "Eruption of Vesuvius",
    "year": "1771"
@@ -419,9 +436,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "pierre-jacques-volaire/mediterranean-harbor-scene/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/mediterranean-harbor-scene/thumb-4dd5a3ca.webp",
     "w": 500,
-    "h": 362
+    "h": 362,
+    "bytes": 27412
    },
    "title": "Mediterranean Harbor Scene",
    "year": "c. 1763"
@@ -440,9 +458,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "pierre-jacques-volaire/seascape-with-fishermen-on-a-rocky-shore/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/seascape-with-fishermen-on-a-rocky-shore/thumb-9c77ba1e.webp",
     "w": 500,
-    "h": 420
+    "h": 420,
+    "bytes": 37808
    },
    "title": "Seascape with Fishermen on a Rocky Shore",
    "year": "1774"
@@ -461,9 +480,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "pierre-jacques-volaire/shipwreck-hermitage/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/shipwreck-hermitage/thumb-9414b725.webp",
     "w": 500,
-    "h": 406
+    "h": 406,
+    "bytes": 32332
    },
    "title": "Shipwreck",
    "year": "c. 1774"
@@ -485,9 +505,10 @@
    "title": "View of Gaiola",
    "year": "c. 1770–90",
    "thumb": {
-    "path": "pierre-jacques-volaire/view-of-gaiola/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/view-of-gaiola/thumb-f07e03ed.webp",
     "w": 500,
-    "h": 333
+    "h": 333,
+    "bytes": 20398
    }
   },
   "view-of-the-eruption-of-mount-vesuvius": {
@@ -504,9 +525,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/view-of-the-eruption-of-mount-vesuvius/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/view-of-the-eruption-of-mount-vesuvius/thumb-495860b8.webp",
     "w": 500,
-    "h": 360
+    "h": 360,
+    "bytes": 35148
    },
    "title": "View of the Eruption of Mount Vesuvius",
    "year": "1770s"
@@ -526,9 +548,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "pierre-jacques-volaire/sea-battle-grappling-with-a-ship/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/sea-battle-grappling-with-a-ship/thumb-0ddf5810.webp",
     "w": 500,
-    "h": 363
+    "h": 363,
+    "bytes": 31930
    },
    "title": "Sea Battle: Grappling with a Ship",
    "year": "1765"
@@ -548,9 +571,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "pierre-jacques-volaire/fire-in-rome/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/fire-in-rome/thumb-a3e6b499.webp",
     "w": 500,
-    "h": 356
+    "h": 356,
+    "bytes": 21508
    },
    "title": "Fire in Rome",
    "year": "c. 1769"
@@ -569,9 +593,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/the-eruption-of-vesuvius-liverpool/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/the-eruption-of-vesuvius-liverpool/thumb-d076df3b.webp",
     "w": 500,
-    "h": 366
+    "h": 366,
+    "bytes": 33094
    },
    "title": "The Eruption of Vesuvius",
    "year": "unknown"
@@ -593,9 +618,10 @@
    "title": "Mount Vesuvius Erupting by Night, Seen from the Atrio del Cavallo",
    "year": "unknown",
    "thumb": {
-    "path": "pierre-jacques-volaire/mount-vesuvius-erupting-seen-from-the-atrio-del-cavallo/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/mount-vesuvius-erupting-seen-from-the-atrio-del-cavallo/thumb-45309e4d.webp",
     "w": 500,
-    "h": 313
+    "h": 313,
+    "bytes": 19716
    }
   },
   "castaways-on-the-sea": {
@@ -612,9 +638,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "pierre-jacques-volaire/castaways-on-the-sea/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/castaways-on-the-sea/thumb-a71def17.webp",
     "w": 500,
-    "h": 369
+    "h": 369,
+    "bytes": 21524
    },
    "title": "Castaways on the Sea",
    "year": "c. 1763–68"
@@ -636,9 +663,10 @@
    "title": "The Eruption of Mount Vesuvius from the Atrio del Cavallo",
    "year": "c. 1780",
    "thumb": {
-    "path": "pierre-jacques-volaire/the-eruption-of-mount-vesuvius-from-the-atrio-del-cavallo/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/the-eruption-of-mount-vesuvius-from-the-atrio-del-cavallo/thumb-6e96a0fd.webp",
     "w": 500,
-    "h": 230
+    "h": 230,
+    "bytes": 12386
    }
   },
   "shipwreck-stockholm": {
@@ -656,9 +684,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "pierre-jacques-volaire/shipwreck-stockholm/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/shipwreck-stockholm/thumb-5ee54c2f.webp",
     "w": 500,
-    "h": 351
+    "h": 351,
+    "bytes": 23758
    },
    "title": "Shipwreck",
    "year": "unknown"
@@ -678,9 +707,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "pierre-jacques-volaire/the-eruption-of-vesuvius-of-1771/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/the-eruption-of-vesuvius-of-1771/thumb-3de5767e.webp",
     "w": 500,
-    "h": 240
+    "h": 240,
+    "bytes": 18582
    },
    "title": "The Eruption of Vesuvius of 1771",
    "year": "after 1771"
@@ -700,9 +730,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "pierre-jacques-volaire/shores-of-the-mediterranean-white-flag/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/shores-of-the-mediterranean-white-flag/thumb-1449cbcc.webp",
     "w": 500,
-    "h": 410
+    "h": 410,
+    "bytes": 38950
    },
    "title": "View of the Shores of the Mediterranean (White Flag)",
    "year": "unknown"
@@ -722,9 +753,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "pierre-jacques-volaire/shores-of-the-mediterranean-blue-flag/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/shores-of-the-mediterranean-blue-flag/thumb-e6b72ddb.webp",
     "w": 500,
-    "h": 439
+    "h": 439,
+    "bytes": 37418
    },
    "title": "View of the Shores of the Mediterranean (Blue Flag)",
    "year": "unknown"
@@ -744,9 +776,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "pierre-jacques-volaire/company-embarking-on-a-launch/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/company-embarking-on-a-launch/thumb-04ecb378.webp",
     "w": 500,
-    "h": 356
+    "h": 356,
+    "bytes": 37920
    },
    "title": "Company Embarking on a Launch",
    "year": "unknown"
@@ -769,9 +802,10 @@
    "title": "Fire in a Port near Naples",
    "year": "unknown",
    "thumb": {
-    "path": "pierre-jacques-volaire/fire-in-a-port-near-naples/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/fire-in-a-port-near-naples/thumb-02e6efa2.webp",
     "w": 500,
-    "h": 356
+    "h": 356,
+    "bytes": 22176
    }
   },
   "the-hermit": {
@@ -789,9 +823,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "pierre-jacques-volaire/the-hermit/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/the-hermit/thumb-47df8d55.webp",
     "w": 417,
-    "h": 500
+    "h": 500,
+    "bytes": 43912
    },
    "title": "The Hermit",
    "year": "1760–70"
@@ -810,9 +845,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "pierre-jacques-volaire/coastal-landscape-near-naples/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/coastal-landscape-near-naples/thumb-1d3184c7.webp",
     "w": 500,
-    "h": 359
+    "h": 359,
+    "bytes": 22174
    },
    "title": "Coastal Landscape near Naples",
    "year": "c. 1765–70"
@@ -834,9 +870,10 @@
    "title": "Harbour Scene with Boats and Figures",
    "year": "unknown",
    "thumb": {
-    "path": "pierre-jacques-volaire/harbour-scene-with-boats-and-figures/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/harbour-scene-with-boats-and-figures/thumb-0873f8b7.webp",
     "w": 500,
-    "h": 405
+    "h": 405,
+    "bytes": 32362
    }
   },
   "bathing-men": {
@@ -854,9 +891,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "pierre-jacques-volaire/bathing-men/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/bathing-men/thumb-97f661bb.webp",
     "w": 423,
-    "h": 500
+    "h": 500,
+    "bytes": 20310
    },
    "title": "Bathing Men",
    "year": "unknown"
@@ -879,9 +917,10 @@
    "title": "View of a Mediterranean Shore with Fishermen",
    "year": "unknown",
    "thumb": {
-    "path": "pierre-jacques-volaire/view-of-a-mediterranean-shore-with-fishermen/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/view-of-a-mediterranean-shore-with-fishermen/thumb-520b67de.webp",
     "w": 500,
-    "h": 323
+    "h": 323,
+    "bytes": 33938
    }
   },
   "seacoast-with-ships": {
@@ -901,9 +940,10 @@
    "title": "Seacoast with Ships",
    "year": "c. 1750–99",
    "thumb": {
-    "path": "pierre-jacques-volaire/seacoast-with-ships/thumb.webp",
+    "path": "pictures/pierre-jacques-volaire/seacoast-with-ships/thumb-df15cdb3.webp",
     "w": 500,
-    "h": 344
+    "h": 344,
+    "bytes": 15328
    }
   }
  }

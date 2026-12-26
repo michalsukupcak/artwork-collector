@@ -45,9 +45,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/river-scene/thumb.webp",
+    "path": "pictures/sebastian-pether/river-scene/thumb-15b58417.webp",
     "w": 500,
-    "h": 375
+    "h": 375,
+    "bytes": 20004
    },
    "title": "River Scene",
    "year": "1840"
@@ -69,9 +70,10 @@
    "title": "The Eruption of Vesuvius",
    "year": "1825",
    "thumb": {
-    "path": "sebastian-pether/the-eruption-of-vesuvius/thumb.webp",
+    "path": "pictures/sebastian-pether/the-eruption-of-vesuvius/thumb-bc91aa7e.webp",
     "w": 500,
-    "h": 359
+    "h": 359,
+    "bytes": 14856
    }
   },
   "eruption-of-vesuvius-with-destruction-of-a-roman-city": {
@@ -88,9 +90,10 @@
    "status": "browsing",
    "subject": "volcano",
    "thumb": {
-    "path": "sebastian-pether/eruption-of-vesuvius-with-destruction-of-a-roman-city/thumb.webp",
+    "path": "pictures/sebastian-pether/eruption-of-vesuvius-with-destruction-of-a-roman-city/thumb-66d9ef0f.webp",
     "w": 500,
-    "h": 383
+    "h": 383,
+    "bytes": 15630
    },
    "title": "Eruption of Vesuvius with Destruction of a Roman City",
    "year": "1824"
@@ -109,9 +112,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/a-ruined-gothic-church-beside-a-river-by-moonlight/thumb.webp",
+    "path": "pictures/sebastian-pether/a-ruined-gothic-church-beside-a-river-by-moonlight/thumb-04d4fbb3.webp",
     "w": 500,
-    "h": 391
+    "h": 391,
+    "bytes": 32312
    },
    "title": "A Ruined Gothic Church beside a River by Moonlight",
    "year": "1841"
@@ -130,9 +134,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlit-landscape-with-a-gothic-ruin/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlit-landscape-with-a-gothic-ruin/thumb-861d9e12.webp",
     "w": 500,
-    "h": 353
+    "h": 353,
+    "bytes": 27722
    },
    "title": "Moonlit Landscape with a Gothic Ruin",
    "year": "unknown"
@@ -151,9 +156,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/the-bay-of-naples/thumb.webp",
+    "path": "pictures/sebastian-pether/the-bay-of-naples/thumb-23730780.webp",
     "w": 500,
-    "h": 404
+    "h": 404,
+    "bytes": 22614
    },
    "title": "The Bay of Naples",
    "year": "1823"
@@ -175,9 +181,10 @@
    "title": "Vesuvius Erupting by Moonlight",
    "year": "1825",
    "thumb": {
-    "path": "sebastian-pether/vesuvius-erupting-by-moonlight/thumb.webp",
+    "path": "pictures/sebastian-pether/vesuvius-erupting-by-moonlight/thumb-2ce84b5b.webp",
     "w": 500,
-    "h": 341
+    "h": 341,
+    "bytes": 19126
    }
   },
   "a-river-landscape-with-a-castle-at-sunrise": {
@@ -194,9 +201,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "sebastian-pether/a-river-landscape-with-a-castle-at-sunrise/thumb.webp",
+    "path": "pictures/sebastian-pether/a-river-landscape-with-a-castle-at-sunrise/thumb-48583748.webp",
     "w": 500,
-    "h": 395
+    "h": 395,
+    "bytes": 32616
    },
    "title": "A River Landscape with a Castle at Sunrise",
    "year": "1842"
@@ -215,9 +223,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/the-blacksmiths-forge-moonlight/thumb.webp",
+    "path": "pictures/sebastian-pether/the-blacksmiths-forge-moonlight/thumb-e57b9148.webp",
     "w": 500,
-    "h": 322
+    "h": 322,
+    "bytes": 16212
    },
    "title": "The Blacksmith's Forge, Moonlight",
    "year": "c. 1823"
@@ -236,9 +245,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/walton-bridge-by-moonlight/thumb.webp",
+    "path": "pictures/sebastian-pether/walton-bridge-by-moonlight/thumb-5c92ccf3.webp",
     "w": 500,
-    "h": 376
+    "h": 376,
+    "bytes": 25302
    },
    "title": "Walton Bridge by Moonlight",
    "year": "1838"
@@ -257,9 +267,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/chertsey-bridge-by-moonlight/thumb.webp",
+    "path": "pictures/sebastian-pether/chertsey-bridge-by-moonlight/thumb-b3ecc8e2.webp",
     "w": 500,
-    "h": 380
+    "h": 380,
+    "bytes": 29990
    },
    "title": "Chertsey Bridge by Moonlight",
    "year": "unknown"
@@ -278,9 +289,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlit-river-scene-with-a-capriccio-of-ruins/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlit-river-scene-with-a-capriccio-of-ruins/thumb-fe857aa7.webp",
     "w": 500,
-    "h": 384
+    "h": 384,
+    "bytes": 22588
    },
    "title": "Moonlit River Scene with a Capriccio of Ruins",
    "year": "1842"
@@ -299,9 +311,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "sebastian-pether/view-from-kersal-moor-salford/thumb.webp",
+    "path": "pictures/sebastian-pether/view-from-kersal-moor-salford/thumb-2b7cf835.webp",
     "w": 500,
-    "h": 345
+    "h": 345,
+    "bytes": 28912
    },
    "title": "View from Kersal Moor, Salford",
    "year": "1820"
@@ -323,9 +336,10 @@
    "title": "Windsor Castle and Town by Moonlight",
    "year": "after 1828",
    "thumb": {
-    "path": "sebastian-pether/windsor-castle-and-town-by-moonlight/thumb.webp",
+    "path": "pictures/sebastian-pether/windsor-castle-and-town-by-moonlight/thumb-3fcb9c5e.webp",
     "w": 500,
-    "h": 357
+    "h": 357,
+    "bytes": 8934
    }
   },
   "moonlit-lake-with-a-ruined-gothic-church-a-church-and-boatmen": {
@@ -342,9 +356,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlit-lake-with-a-ruined-gothic-church-a-church-and-boatmen/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlit-lake-with-a-ruined-gothic-church-a-church-and-boatmen/thumb-f5002e6e.webp",
     "w": 500,
-    "h": 414
+    "h": 414,
+    "bytes": 24276
    },
    "title": "Moonlit Lake with a Ruined Gothic Church, a Church and Boatmen",
    "year": "unknown"
@@ -363,9 +378,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlit-river-landscape-with-a-castle-a-windmill-and-boatmen/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlit-river-landscape-with-a-castle-a-windmill-and-boatmen/thumb-0f9b8ce5.webp",
     "w": 500,
-    "h": 414
+    "h": 414,
+    "bytes": 28134
    },
    "title": "Moonlit River Landscape with a Castle, a Windmill, and Boatmen",
    "year": "1823"
@@ -384,9 +400,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlight-1840/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlight-1840/thumb-31cd8436.webp",
     "w": 500,
-    "h": 409
+    "h": 409,
+    "bytes": 17054
    },
    "title": "Moonlight",
    "year": "1840"
@@ -405,9 +422,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlit-river-landscape-with-a-monumental-gateway/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlit-river-landscape-with-a-monumental-gateway/thumb-a71d3df3.webp",
     "w": 500,
-    "h": 376
+    "h": 376,
+    "bytes": 19904
    },
    "title": "Moonlit River Landscape with a Monumental Gateway",
    "year": "unknown"
@@ -426,9 +444,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlight-scene/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlight-scene/thumb-7f3d49d1.webp",
     "w": 500,
-    "h": 346
+    "h": 346,
+    "bytes": 21282
    },
    "title": "Moonlight Scene",
    "year": "1819"
@@ -447,9 +466,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/the-thames-at-greenwich/thumb.webp",
+    "path": "pictures/sebastian-pether/the-thames-at-greenwich/thumb-90f938c3.webp",
     "w": 500,
-    "h": 281
+    "h": 281,
+    "bytes": 22212
    },
    "title": "The Thames at Greenwich",
    "year": "unknown"
@@ -468,9 +488,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/a-river-scene-with-a-cottage/thumb.webp",
+    "path": "pictures/sebastian-pether/a-river-scene-with-a-cottage/thumb-0ced3d60.webp",
     "w": 500,
-    "h": 377
+    "h": 377,
+    "bytes": 39988
    },
    "title": "A River Scene with a Cottage",
    "year": "unknown"
@@ -489,9 +510,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/ruined-church-by-moonlight/thumb.webp",
+    "path": "pictures/sebastian-pether/ruined-church-by-moonlight/thumb-feb56c4b.webp",
     "w": 500,
-    "h": 372
+    "h": 372,
+    "bytes": 38488
    },
    "title": "Ruined Church by Moonlight",
    "year": "unknown"
@@ -510,9 +532,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlight-scene-southampton/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlight-scene-southampton/thumb-efb140c9.webp",
     "w": 500,
-    "h": 399
+    "h": 399,
+    "bytes": 24686
    },
    "title": "Moonlight Scene, Southampton",
    "year": "unknown"
@@ -531,9 +554,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/landscape-by-moonlight/thumb.webp",
+    "path": "pictures/sebastian-pether/landscape-by-moonlight/thumb-33a26403.webp",
     "w": 500,
-    "h": 402
+    "h": 402,
+    "bytes": 35832
    },
    "title": "Landscape by Moonlight",
    "year": "c. 1825–40"
@@ -552,9 +576,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/lake-scene-moonlight/thumb.webp",
+    "path": "pictures/sebastian-pether/lake-scene-moonlight/thumb-72d5a03b.webp",
     "w": 500,
-    "h": 346
+    "h": 346,
+    "bytes": 43404
    },
    "title": "Lake Scene, Moonlight",
    "year": "unknown"
@@ -573,9 +598,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlit-river-landscape-ah130/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlit-river-landscape-ah130/thumb-e202eb58.webp",
     "w": 500,
-    "h": 416
+    "h": 416,
+    "bytes": 38662
    },
    "title": "Moonlit River Landscape",
    "year": "unknown"
@@ -594,9 +620,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlit-river-landscape-ah131/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlit-river-landscape-ah131/thumb-581b6ce4.webp",
     "w": 500,
-    "h": 414
+    "h": 414,
+    "bytes": 39928
    },
    "title": "Moonlit River Landscape",
    "year": "unknown"
@@ -615,9 +642,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "sebastian-pether/watermill-and-bridge/thumb.webp",
+    "path": "pictures/sebastian-pether/watermill-and-bridge/thumb-67a3eeff.webp",
     "w": 500,
-    "h": 373
+    "h": 373,
+    "bytes": 20906
    },
    "title": "Watermill and Bridge",
    "year": "unknown"
@@ -636,9 +664,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlight-1836/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlight-1836/thumb-0e29ca2a.webp",
     "w": 494,
-    "h": 403
+    "h": 403,
+    "bytes": 54638
    },
    "title": "Moonlight",
    "year": "1836"
@@ -657,9 +686,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/ely-cathedral-in-an-imaginary-landscape-by-moonlight/thumb.webp",
+    "path": "pictures/sebastian-pether/ely-cathedral-in-an-imaginary-landscape-by-moonlight/thumb-0146f515.webp",
     "w": 500,
-    "h": 398
+    "h": 398,
+    "bytes": 26114
    },
    "title": "Ely Cathedral in an Imaginary Landscape by Moonlight",
    "year": "unknown"
@@ -678,9 +708,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/a-moonlit-bay-with-boatmen-seen-through-a-wooded-glade/thumb.webp",
+    "path": "pictures/sebastian-pether/a-moonlit-bay-with-boatmen-seen-through-a-wooded-glade/thumb-16d4dc05.webp",
     "w": 500,
-    "h": 350
+    "h": 350,
+    "bytes": 23896
    },
    "title": "A Moonlit Bay, with Boatmen, Seen through a Wooded Glade",
    "year": "unknown"
@@ -699,9 +730,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "sebastian-pether/moonlit-river-scene-with-a-tower-and-a-cottage/thumb.webp",
+    "path": "pictures/sebastian-pether/moonlit-river-scene-with-a-tower-and-a-cottage/thumb-1af867ba.webp",
     "w": 500,
-    "h": 411
+    "h": 411,
+    "bytes": 20892
    },
    "title": "Moonlit River Scene with a Tower and a Cottage",
    "year": "unknown"
@@ -720,9 +752,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "sebastian-pether/landscape-with-ruins/thumb.webp",
+    "path": "pictures/sebastian-pether/landscape-with-ruins/thumb-aaddb756.webp",
     "w": 500,
-    "h": 417
+    "h": 417,
+    "bytes": 42532
    },
    "title": "Landscape with Ruins",
    "year": "unknown"

@@ -29,7 +29,7 @@ Each work id is the part between `- ` and ` | `. Check that each exists in `coll
 3. **Fetch:** `python3 -I scripts/fetch_images.py items.json <new_empty_dir>`, outside the repository. Deal with anything in `failed.json`: try later, use another host, or leave it out.
 4. **Resize:** `python3 -I scripts/process_images.py <dir> <out_dir> thumb` (or `display`).
 5. **Look at the results** in contact sheets of about 20. Catch frames, walls, white margins, dark edge strips, black-and-white photos, cropped paintings and wrong paintings. Trim frames and margins off the photo, never the painting itself.
-6. **Copy** the pictures to `site/images/<artist>/<work-slug>/`.
+6. **Upload** the pictures: name them as under "Bucket" in `claude/architecture.md` and follow "Adding pictures" there.
 7. **Write the records** in `collection/artists/<artist>.json`, following "Records" in `claude/architecture.md`. Use the original file's link as `imageUrl` even when you fetched a resized copy.
    - **Browsing:** all the light details, `status: "browsing"`, `source` with its licence, `thumb` and `addedAt`. Set the artist's `status` to `browsing` and `cover` to the rank 1 work, unless the owner picked another.
    - **Gallery:** research medium, dimensions and location. Add them with `display`, `status: "gallery"` and `galleryAt`, and update `source` if the picture came from elsewhere.

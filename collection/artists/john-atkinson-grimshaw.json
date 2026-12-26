@@ -52,9 +52,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/liverpool-quay-by-moonlight/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/liverpool-quay-by-moonlight/thumb-d1c65680.webp",
     "w": 500,
-    "h": 334
+    "h": 334,
+    "bytes": 38088
    },
    "title": "Liverpool Quay by Moonlight",
    "year": "1887"
@@ -73,9 +74,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/reflections-on-the-thames-westminster/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/reflections-on-the-thames-westminster/thumb-aaffc0e8.webp",
     "w": 500,
-    "h": 297
+    "h": 297,
+    "bytes": 33356
    },
    "title": "Reflections on the Thames, Westminster",
    "year": "1880"
@@ -94,9 +96,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/shipping-on-the-clyde/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/shipping-on-the-clyde/thumb-e10bab3e.webp",
     "w": 500,
-    "h": 297
+    "h": 297,
+    "bytes": 28106
    },
    "title": "Shipping on the Clyde",
    "year": "1881"
@@ -115,9 +118,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/boar-lane-leeds/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/boar-lane-leeds/thumb-3670e560.webp",
     "w": 500,
-    "h": 334
+    "h": 334,
+    "bytes": 50984
    },
    "title": "Boar Lane, Leeds",
    "year": "1881"
@@ -136,9 +140,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-atkinson-grimshaw/spirit-of-the-night/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/spirit-of-the-night/thumb-12c7bd61.webp",
     "w": 500,
-    "h": 336
+    "h": 336,
+    "bytes": 21114
    },
    "title": "Spirit of the Night",
    "year": "1879"
@@ -157,9 +162,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-atkinson-grimshaw/the-lady-of-shalott/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/the-lady-of-shalott/thumb-9e47d86d.webp",
     "w": 500,
-    "h": 332
+    "h": 332,
+    "bytes": 14968
    },
    "title": "The Lady of Shalott",
    "year": "c. 1875"
@@ -178,9 +184,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/park-row-leeds/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/park-row-leeds/thumb-6d59ec3c.webp",
     "w": 417,
-    "h": 500
+    "h": 500,
+    "bytes": 66134
    },
    "title": "Park Row, Leeds",
    "year": "1882"
@@ -201,9 +208,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/view-of-heath-street-by-night/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/view-of-heath-street-by-night/thumb-8cad0d6e.webp",
     "w": 500,
-    "h": 344
+    "h": 344,
+    "bytes": 18638
    },
    "title": "View of Heath Street by Night",
    "year": "1882"
@@ -222,9 +230,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/canny-glasgow/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/canny-glasgow/thumb-3cdc90e0.webp",
     "w": 500,
-    "h": 339
+    "h": 339,
+    "bytes": 18916
    },
    "title": "'Canny Glasgow'",
    "year": "1887"
@@ -243,9 +252,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/whitby-harbor/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/whitby-harbor/thumb-56bf1394.webp",
     "w": 500,
-    "h": 307
+    "h": 307,
+    "bytes": 23934
    },
    "title": "Whitby Harbor",
    "year": "1874"
@@ -264,9 +274,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/blackman-street-london/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/blackman-street-london/thumb-aedde11b.webp",
     "w": 400,
-    "h": 500
+    "h": 500,
+    "bytes": 47502
    },
    "title": "Blackman Street, London",
    "year": "1885"
@@ -285,9 +296,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/autumn-glory-the-old-mill/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/autumn-glory-the-old-mill/thumb-bb31e087.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 87260
    },
    "title": "Autumn Glory: The Old Mill",
    "year": "1869"
@@ -306,9 +318,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-atkinson-grimshaw/iris/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/iris/thumb-8cbee3bc.webp",
     "w": 500,
-    "h": 334
+    "h": 334,
+    "bytes": 59174
    },
    "title": "Iris",
    "year": "1886"
@@ -327,9 +340,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/the-thames-by-moonlight-with-southwark-bridge/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/the-thames-by-moonlight-with-southwark-bridge/thumb-40a89761.webp",
     "w": 500,
-    "h": 293
+    "h": 293,
+    "bytes": 15976
    },
    "title": "The Thames by Moonlight with Southwark Bridge, London",
    "year": "1884"
@@ -348,9 +362,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/liverpool-docks-by-night/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/liverpool-docks-by-night/thumb-4fb6523f.webp",
     "w": 500,
-    "h": 318
+    "h": 318,
+    "bytes": 29882
    },
    "title": "Liverpool Docks by Night",
    "year": "1892"
@@ -369,9 +384,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/in-peril-the-harbour-flare/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/in-peril-the-harbour-flare/thumb-f06c3dc4.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 55292
    },
    "title": "In Peril (The Harbour Flare)",
    "year": "1879"
@@ -390,9 +406,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/glasgow-saturday-night/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/glasgow-saturday-night/thumb-b8a1643a.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 25740
    },
    "title": "Glasgow, Saturday Night",
    "year": "unknown"
@@ -411,9 +428,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/liverpool-from-wapping/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/liverpool-from-wapping/thumb-45137f5e.webp",
     "w": 500,
-    "h": 327
+    "h": 327,
+    "bytes": 24052
    },
    "title": "Liverpool from Wapping",
    "year": "c. 1875"
@@ -432,9 +450,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/a-moonlit-lane/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/a-moonlit-lane/thumb-b24a0598.webp",
     "w": 394,
-    "h": 500
+    "h": 500,
+    "bytes": 59440
    },
    "title": "A Moonlit Lane",
    "year": "1874"
@@ -453,9 +472,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/at-the-park-gate/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/at-the-park-gate/thumb-9484e988.webp",
     "w": 500,
-    "h": 414
+    "h": 414,
+    "bytes": 68318
    },
    "title": "At the Park Gate",
    "year": "1878"
@@ -474,9 +494,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/a-moonlit-evening/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/a-moonlit-evening/thumb-42150f8c.webp",
     "w": 500,
-    "h": 290
+    "h": 290,
+    "bytes": 44192
    },
    "title": "A Moonlit Evening",
    "year": "1880"
@@ -495,9 +516,10 @@
    "status": "browsing",
    "subject": "interior",
    "thumb": {
-    "path": "john-atkinson-grimshaw/il-penseroso/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/il-penseroso/thumb-8b9a472d.webp",
     "w": 407,
-    "h": 500
+    "h": 500,
+    "bytes": 57318
    },
    "title": "Il Penseroso",
    "year": "1875"
@@ -516,9 +538,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/lights-in-the-harbour-scarborough/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/lights-in-the-harbour-scarborough/thumb-bf459777.webp",
     "w": 500,
-    "h": 329
+    "h": 329,
+    "bytes": 50118
    },
    "title": "Lights in the Harbour, Scarborough",
    "year": "1879"
@@ -537,9 +560,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/nightfall-down-the-thames/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/nightfall-down-the-thames/thumb-454fb967.webp",
     "w": 500,
-    "h": 320
+    "h": 320,
+    "bytes": 40476
    },
    "title": "Nightfall down the Thames",
    "year": "1880"
@@ -558,9 +582,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/the-harbour-at-whitby-by-moonlight/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/the-harbour-at-whitby-by-moonlight/thumb-9fab0abb.webp",
     "w": 500,
-    "h": 316
+    "h": 316,
+    "bytes": 26986
    },
    "title": "The Harbour at Whitby by Moonlight",
    "year": "1879"
@@ -579,9 +604,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/whitby-from-scotch-head/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/whitby-from-scotch-head/thumb-f71a2ecd.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 23286
    },
    "title": "Whitby from Scotch Head, Moonlight on the Esk",
    "year": "1879"
@@ -600,9 +626,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/whitby/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/whitby/thumb-622ad673.webp",
     "w": 500,
-    "h": 370
+    "h": 370,
+    "bytes": 16922
    },
    "title": "Whitby",
    "year": "1878"
@@ -621,9 +648,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/evening-glow/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/evening-glow/thumb-19cd6bdb.webp",
     "w": 500,
-    "h": 325
+    "h": 325,
+    "bytes": 59556
    },
    "title": "Evening Glow",
    "year": "c. 1884"
@@ -644,9 +672,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-atkinson-grimshaw/elaine/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/elaine/thumb-c4b1b6fe.webp",
     "w": 500,
-    "h": 328
+    "h": 328,
+    "bytes": 30858
    },
    "title": "Elaine",
    "year": "1877"
@@ -665,9 +694,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/silver-moonlight-1880/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/silver-moonlight-1880/thumb-be81bf1c.webp",
     "w": 500,
-    "h": 342
+    "h": 342,
+    "bytes": 50202
    },
    "title": "Silver Moonlight",
    "year": "1880"
@@ -686,9 +716,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "john-atkinson-grimshaw/snow-and-mist/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/snow-and-mist/thumb-ef89b9ad.webp",
     "w": 500,
-    "h": 318
+    "h": 318,
+    "bytes": 12066
    },
    "title": "Snow and Mist (Caprice in Yellow Minor)",
    "year": "1892–93"
@@ -707,9 +738,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/sunday-night-knostrop-cut-leeds/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/sunday-night-knostrop-cut-leeds/thumb-35910e6b.webp",
     "w": 500,
-    "h": 236
+    "h": 236,
+    "bytes": 20372
    },
    "title": "Sunday Night, Knostrop Cut, Leeds",
    "year": "1893"
@@ -728,9 +760,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/november-morning-knostrop-hall-leeds/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/november-morning-knostrop-hall-leeds/thumb-a8e873b7.webp",
     "w": 500,
-    "h": 332
+    "h": 332,
+    "bytes": 73154
    },
    "title": "November Morning, Knostrop Hall, Leeds",
    "year": "1883"
@@ -749,9 +782,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/autumn-regrets/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/autumn-regrets/thumb-81d85337.webp",
     "w": 500,
-    "h": 339
+    "h": 339,
+    "bytes": 72640
    },
    "title": "Autumn Regrets",
    "year": "1882"
@@ -770,9 +804,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/under-the-moonbeams/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/under-the-moonbeams/thumb-cb16d1a0.webp",
     "w": 387,
-    "h": 500
+    "h": 500,
+    "bytes": 65770
    },
    "title": "Under the Moonbeams",
    "year": "1887"
@@ -791,9 +826,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/a-wet-road-knostrop-yorkshire/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/a-wet-road-knostrop-yorkshire/thumb-e32fff3d.webp",
     "w": 419,
-    "h": 500
+    "h": 500,
+    "bytes": 44618
    },
    "title": "A Wet Road, Knostrop, Yorkshire",
    "year": "1886"
@@ -812,9 +848,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/a-wet-moon-putney-road/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/a-wet-moon-putney-road/thumb-927e190a.webp",
     "w": 500,
-    "h": 285
+    "h": 285,
+    "bytes": 47162
    },
    "title": "A Wet Moon, Putney Road",
    "year": "1886"
@@ -833,9 +870,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/a-november-morning/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/a-november-morning/thumb-d755a68c.webp",
     "w": 500,
-    "h": 332
+    "h": 332,
+    "bytes": 48568
    },
    "title": "A November Morning",
    "year": "1883"
@@ -854,9 +892,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/autumn-gold/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/autumn-gold/thumb-20dee103.webp",
     "w": 406,
-    "h": 500
+    "h": 500,
+    "bytes": 54802
    },
    "title": "Autumn Gold",
    "year": "1880"
@@ -875,9 +914,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/late-october/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/late-october/thumb-39bdd8e2.webp",
     "w": 386,
-    "h": 500
+    "h": 500,
+    "bytes": 55526
    },
    "title": "Late October",
    "year": "1882"
@@ -896,9 +936,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/old-english-house-by-moonlight/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/old-english-house-by-moonlight/thumb-930d13eb.webp",
     "w": 500,
-    "h": 330
+    "h": 330,
+    "bytes": 29390
    },
    "title": "Old English House by Moonlight",
    "year": "unknown"
@@ -917,9 +958,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/a-house-in-a-clearing/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/a-house-in-a-clearing/thumb-756c113d.webp",
     "w": 500,
-    "h": 321
+    "h": 321,
+    "bytes": 68892
    },
    "title": "A House in a Clearing",
    "year": "1870"
@@ -938,9 +980,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/the-broomielaw-glasgow/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/the-broomielaw-glasgow/thumb-2ebd80af.webp",
     "w": 500,
-    "h": 322
+    "h": 322,
+    "bytes": 42736
    },
    "title": "The Broomielaw, Glasgow",
    "year": "c. 1889"
@@ -959,9 +1002,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/glasgow-docks-1881/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/glasgow-docks-1881/thumb-d8e32bbb.webp",
     "w": 500,
-    "h": 296
+    "h": 296,
+    "bytes": 28074
    },
    "title": "Glasgow Docks",
    "year": "1881"
@@ -980,9 +1024,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/greenock/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/greenock/thumb-c2dcb186.webp",
     "w": 500,
-    "h": 323
+    "h": 323,
+    "bytes": 14116
    },
    "title": "Greenock",
    "year": "1882"
@@ -1001,9 +1046,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/old-chelsea/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/old-chelsea/thumb-7fe6595d.webp",
     "w": 500,
-    "h": 231
+    "h": 231,
+    "bytes": 33038
    },
    "title": "Old Chelsea",
    "year": "unknown"
@@ -1022,9 +1068,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/london-bridge/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/london-bridge/thumb-300b2d25.webp",
     "w": 500,
-    "h": 332
+    "h": 332,
+    "bytes": 22360
    },
    "title": "London Bridge",
    "year": "unknown"
@@ -1043,9 +1090,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/view-of-southwark-bridge-at-night/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/view-of-southwark-bridge-at-night/thumb-af34b1d9.webp",
     "w": 500,
-    "h": 297
+    "h": 297,
+    "bytes": 10748
    },
    "title": "View of Southwark Bridge at Night",
    "year": "1882"
@@ -1064,9 +1112,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/nightfall-in-scarborough-harbour/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/nightfall-in-scarborough-harbour/thumb-74d646d5.webp",
     "w": 500,
-    "h": 318
+    "h": 318,
+    "bytes": 43458
    },
    "title": "Nightfall in Scarborough Harbour",
    "year": "1884"
@@ -1085,9 +1134,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/leeds-bridge/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/leeds-bridge/thumb-7a47441c.webp",
     "w": 500,
-    "h": 308
+    "h": 308,
+    "bytes": 35502
    },
    "title": "Leeds Bridge",
    "year": "1880"
@@ -1106,9 +1156,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/briggate-leeds/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/briggate-leeds/thumb-98a3167d.webp",
     "w": 500,
-    "h": 323
+    "h": 323,
+    "bytes": 44322
    },
    "title": "Briggate, Leeds",
    "year": "1891"
@@ -1127,9 +1178,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/night-scene-rouen/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/night-scene-rouen/thumb-980190de.webp",
     "w": 500,
-    "h": 227
+    "h": 227,
+    "bytes": 22740
    },
    "title": "Night Scene, Rouen",
    "year": "1893"
@@ -1148,9 +1200,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/quai-de-paris-rouen/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/quai-de-paris-rouen/thumb-6da1e095.webp",
     "w": 500,
-    "h": 218
+    "h": 218,
+    "bytes": 14988
    },
    "title": "Quai de Paris, Rouen",
    "year": "1893"
@@ -1169,9 +1222,10 @@
    "status": "browsing",
    "subject": "interior",
    "thumb": {
-    "path": "john-atkinson-grimshaw/day-dreams/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/day-dreams/thumb-f4c0e82e.webp",
     "w": 500,
-    "h": 245
+    "h": 245,
+    "bytes": 29506
    },
    "title": "Day Dreams",
    "year": "unknown"
@@ -1190,9 +1244,10 @@
    "status": "browsing",
    "subject": "interior",
    "thumb": {
-    "path": "john-atkinson-grimshaw/the-cradle-song/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/the-cradle-song/thumb-7421feb6.webp",
     "w": 500,
-    "h": 336
+    "h": 336,
+    "bytes": 45104
    },
    "title": "The Cradle Song",
    "year": "1878"
@@ -1211,9 +1266,10 @@
    "status": "browsing",
    "subject": "interior",
    "thumb": {
-    "path": "john-atkinson-grimshaw/mistress-dorothy/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/mistress-dorothy/thumb-fca1a558.webp",
     "w": 500,
-    "h": 317
+    "h": 317,
+    "bytes": 43848
    },
    "title": "Mistress Dorothy",
    "year": "1885"
@@ -1232,9 +1288,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/lovers-in-a-wood-1871/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/lovers-in-a-wood-1871/thumb-969d5ce8.webp",
     "w": 376,
-    "h": 500
+    "h": 500,
+    "bytes": 67062
    },
    "title": "Lovers in a Wood",
    "year": "1871"
@@ -1253,9 +1310,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/lovers-in-a-wood-1873/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/lovers-in-a-wood-1873/thumb-3f846656.webp",
     "w": 316,
-    "h": 500
+    "h": 500,
+    "bytes": 41162
    },
    "title": "Lovers in a Wood",
    "year": "1873"
@@ -1274,9 +1332,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/october-gold/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/october-gold/thumb-d8d8b445.webp",
     "w": 368,
-    "h": 500
+    "h": 500,
+    "bytes": 84210
    },
    "title": "October Gold",
    "year": "1889"
@@ -1295,9 +1354,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/october-afterglow/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/october-afterglow/thumb-d1122af9.webp",
     "w": 414,
-    "h": 500
+    "h": 500,
+    "bytes": 88966
    },
    "title": "October Afterglow",
    "year": "1885"
@@ -1316,9 +1376,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/november/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/november/thumb-0822116e.webp",
     "w": 411,
-    "h": 500
+    "h": 500,
+    "bytes": 65378
    },
    "title": "November",
    "year": "1879"
@@ -1337,9 +1398,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/sic-transit-gloria-mundi/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/sic-transit-gloria-mundi/thumb-c5f98aed.webp",
     "w": 500,
-    "h": 336
+    "h": 336,
+    "bytes": 42860
    },
    "title": "Sic transit gloria mundi (The Burning of the Spa Saloon)",
    "year": "1876"
@@ -1358,9 +1420,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/scarborough-lights/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/scarborough-lights/thumb-4627074a.webp",
     "w": 500,
-    "h": 330
+    "h": 330,
+    "bytes": 18030
    },
    "title": "Scarborough Lights",
    "year": "1877"
@@ -1379,9 +1442,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/burning-off-a-fishing-boat-at-scarborough/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/burning-off-a-fishing-boat-at-scarborough/thumb-8758461b.webp",
     "w": 500,
-    "h": 330
+    "h": 330,
+    "bytes": 41680
    },
    "title": "'Burning Off', a Fishing Boat at Scarborough",
    "year": "1877"
@@ -1400,9 +1464,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/baiting-the-lines-whitby/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/baiting-the-lines-whitby/thumb-cfbf4f57.webp",
     "w": 500,
-    "h": 332
+    "h": 332,
+    "bytes": 35532
    },
    "title": "Baiting the Lines, Whitby",
    "year": "1884"
@@ -1421,9 +1486,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/greenwich-half-tide/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/greenwich-half-tide/thumb-f83ae801.webp",
     "w": 500,
-    "h": 301
+    "h": 301,
+    "bytes": 36178
    },
    "title": "Greenwich, Half Tide",
    "year": "1884"
@@ -1442,9 +1508,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/thames-moonlight/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/thames-moonlight/thumb-6288e5b6.webp",
     "w": 500,
-    "h": 322
+    "h": 322,
+    "bytes": 25472
    },
    "title": "Thames Moonlight",
    "year": "1880"
@@ -1463,9 +1530,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/princes-dock-hull/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/princes-dock-hull/thumb-3a88ea3a.webp",
     "w": 500,
-    "h": 301
+    "h": 301,
+    "bytes": 29370
    },
    "title": "Princes Dock, Hull",
    "year": "unknown"
@@ -1484,9 +1552,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "john-atkinson-grimshaw/humber-docks-hull/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/humber-docks-hull/thumb-132a70dc.webp",
     "w": 500,
-    "h": 295
+    "h": 295,
+    "bytes": 44288
    },
    "title": "Humber Docks, Hull",
    "year": "1884"
@@ -1505,9 +1574,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/whitby-docks/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/whitby-docks/thumb-525ab600.webp",
     "w": 500,
-    "h": 234
+    "h": 234,
+    "bytes": 36778
    },
    "title": "Whitby Docks",
    "year": "1876"
@@ -1526,9 +1596,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/moonlight-scene-near-leeds/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/moonlight-scene-near-leeds/thumb-3e7e1f8b.webp",
     "w": 500,
-    "h": 384
+    "h": 384,
+    "bytes": 56082
    },
    "title": "Moonlight Scene near Leeds",
    "year": "1881"
@@ -1547,9 +1618,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/silver-moonlight-1886/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/silver-moonlight-1886/thumb-4be79399.webp",
     "w": 425,
-    "h": 500
+    "h": 500,
+    "bytes": 77990
    },
    "title": "Silver Moonlight",
    "year": "1886"
@@ -1568,9 +1640,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/a-yorkshire-home/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/a-yorkshire-home/thumb-696d7a51.webp",
     "w": 500,
-    "h": 339
+    "h": 339,
+    "bytes": 60064
    },
    "title": "A Yorkshire Home",
    "year": "1878"
@@ -1589,9 +1662,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/knostrop-hall-early-morning/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/knostrop-hall-early-morning/thumb-64f2c1cd.webp",
     "w": 500,
-    "h": 326
+    "h": 326,
+    "bytes": 43820
    },
    "title": "Knostrop Hall, Early Morning",
    "year": "unknown"
@@ -1610,9 +1684,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/knostrop-old-hall-at-dusk/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/knostrop-old-hall-at-dusk/thumb-33925a2c.webp",
     "w": 453,
-    "h": 300
+    "h": 300,
+    "bytes": 26740
    },
    "title": "Knostrop Old Hall at Dusk",
    "year": "1870"
@@ -1631,9 +1706,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/tree-shadows-on-the-park-wall-roundhay/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/tree-shadows-on-the-park-wall-roundhay/thumb-efbb16cf.webp",
     "w": 394,
-    "h": 500
+    "h": 500,
+    "bytes": 87778
    },
    "title": "Tree Shadows on the Park Wall, Roundhay, Leeds",
    "year": "1872"
@@ -1652,9 +1728,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/moonlight-on-the-lake-roundhay-park/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/moonlight-on-the-lake-roundhay-park/thumb-2eb4e9a0.webp",
     "w": 408,
-    "h": 500
+    "h": 500,
+    "bytes": 49946
    },
    "title": "Moonlight on the Lake, Roundhay Park, Leeds",
    "year": "c. 1872"
@@ -1675,9 +1752,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/putney-park-lane/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/putney-park-lane/thumb-7139c83a.webp",
     "w": 412,
-    "h": 500
+    "h": 500,
+    "bytes": 67710
    },
    "title": "Putney Park Lane",
    "year": "unknown"
@@ -1696,9 +1774,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "john-atkinson-grimshaw/the-seal-of-the-covenant/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/the-seal-of-the-covenant/thumb-21c556d4.webp",
     "w": 500,
-    "h": 380
+    "h": 380,
+    "bytes": 68332
    },
    "title": "The Seal of the Covenant",
    "year": "1868"
@@ -1717,9 +1796,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "john-atkinson-grimshaw/bowder-stone-borrowdale/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/bowder-stone-borrowdale/thumb-b7817272.webp",
     "w": 500,
-    "h": 377
+    "h": 377,
+    "bytes": 51786
    },
    "title": "Bowder Stone, Borrowdale",
    "year": "c. 1863–68"
@@ -1738,9 +1818,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "john-atkinson-grimshaw/ingleborough-from-under-white-scar/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/ingleborough-from-under-white-scar/thumb-07378faa.webp",
     "w": 500,
-    "h": 389
+    "h": 389,
+    "bytes": 53128
    },
    "title": "Ingleborough from under White Scar, Yorkshire Limestone Strata",
    "year": "1868"
@@ -1759,9 +1840,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/the-ironbound-shore/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/the-ironbound-shore/thumb-908bf26a.webp",
     "w": 500,
-    "h": 277
+    "h": 277,
+    "bytes": 28012
    },
    "title": "'The Ironbound Shore'",
    "year": "1869"
@@ -1780,9 +1862,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/windermere/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/windermere/thumb-ca61a11a.webp",
     "w": 500,
-    "h": 238
+    "h": 238,
+    "bytes": 15754
    },
    "title": "Windermere",
    "year": "1863"
@@ -1801,9 +1884,10 @@
    "status": "browsing",
    "subject": "still life",
    "thumb": {
-    "path": "john-atkinson-grimshaw/a-dead-linnet/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/a-dead-linnet/thumb-f2de5c2d.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 59838
    },
    "title": "A Dead Linnet",
    "year": "c. 1862–63"
@@ -1822,9 +1906,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/the-rectors-garden-queen-of-the-lilies/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/the-rectors-garden-queen-of-the-lilies/thumb-3ee0b977.webp",
     "w": 500,
-    "h": 336
+    "h": 336,
+    "bytes": 56906
    },
    "title": "The Rector's Garden, Queen of the Lilies",
    "year": "1877"
@@ -1843,9 +1928,10 @@
    "status": "browsing",
    "subject": "portrait",
    "thumb": {
-    "path": "john-atkinson-grimshaw/fiamella/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/fiamella/thumb-e61b2200.webp",
     "w": 374,
-    "h": 500
+    "h": 500,
+    "bytes": 49480
    },
    "title": "Fiamella",
    "year": "1883"
@@ -1864,9 +1950,10 @@
    "status": "browsing",
    "subject": "portrait",
    "thumb": {
-    "path": "john-atkinson-grimshaw/golden-visions/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/golden-visions/thumb-95ab1ff0.webp",
     "w": 405,
-    "h": 500
+    "h": 500,
+    "bytes": 41230
    },
    "title": "Golden Visions",
    "year": "1870"
@@ -1885,9 +1972,10 @@
    "status": "browsing",
    "subject": "portrait",
    "thumb": {
-    "path": "john-atkinson-grimshaw/in-the-golden-olden-times/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/in-the-golden-olden-times/thumb-11688c07.webp",
     "w": 415,
-    "h": 500
+    "h": 500,
+    "bytes": 102288
    },
    "title": "In the Golden Olden Times",
    "year": "1870"
@@ -1906,9 +1994,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/in-the-golden-mists-of-autumn/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/in-the-golden-mists-of-autumn/thumb-e2694d40.webp",
     "w": 500,
-    "h": 332
+    "h": 332,
+    "bytes": 63444
    },
    "title": "In the Golden Mists of Autumn",
    "year": "1884"
@@ -1927,9 +2016,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/under-the-beeches/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/under-the-beeches/thumb-817bc812.webp",
     "w": 500,
-    "h": 336
+    "h": 336,
+    "bytes": 88512
    },
    "title": "Under the Beeches",
    "year": "1892"
@@ -1948,9 +2038,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/an-autumn-idyll/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/an-autumn-idyll/thumb-ade321ff.webp",
     "w": 413,
-    "h": 500
+    "h": 500,
+    "bytes": 60478
    },
    "title": "An Autumn Idyll",
    "year": "1885"
@@ -1969,9 +2060,10 @@
    "status": "browsing",
    "subject": "history",
    "thumb": {
-    "path": "john-atkinson-grimshaw/two-thousand-years-ago/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/two-thousand-years-ago/thumb-cbc68e1d.webp",
     "w": 500,
-    "h": 295
+    "h": 295,
+    "bytes": 62472
    },
    "title": "Two Thousand Years Ago",
    "year": "1878"
@@ -1990,9 +2082,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-atkinson-grimshaw/a-scene-from-jane-shore/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/a-scene-from-jane-shore/thumb-55be67b5.webp",
     "w": 500,
-    "h": 333
+    "h": 333,
+    "bytes": 36948
    },
    "title": "A Scene from Act II, Jane Shore",
    "year": "1876"
@@ -2013,9 +2106,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-atkinson-grimshaw/the-lady-of-shalott-1878/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/the-lady-of-shalott-1878/thumb-b879d868.webp",
     "w": 500,
-    "h": 354
+    "h": 354,
+    "bytes": 29940
    },
    "title": "The Lady of Shalott",
    "year": "1878"
@@ -2034,9 +2128,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-atkinson-grimshaw/midsummer-night/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/midsummer-night/thumb-2d5d278e.webp",
     "w": 500,
-    "h": 332
+    "h": 332,
+    "bytes": 39586
    },
    "title": "Midsummer Night (Iris)",
    "year": "1876"
@@ -2055,9 +2150,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-atkinson-grimshaw/the-parable-of-the-lost-sheep/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/the-parable-of-the-lost-sheep/thumb-c7ed0c9d.webp",
     "w": 500,
-    "h": 367
+    "h": 367,
+    "bytes": 26666
    },
    "title": "The Parable of the Lost Sheep",
    "year": "unknown"
@@ -2076,9 +2172,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "john-atkinson-grimshaw/view-of-scarborough/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/view-of-scarborough/thumb-44f28004.webp",
     "w": 500,
-    "h": 235
+    "h": 235,
+    "bytes": 17746
    },
    "title": "View of Scarborough",
    "year": "1876"
@@ -2097,9 +2194,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/stapleton-park-near-pontefract/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/stapleton-park-near-pontefract/thumb-4be4a3b8.webp",
     "w": 500,
-    "h": 324
+    "h": 324,
+    "bytes": 60244
    },
    "title": "Stapleton Park, near Pontefract",
    "year": "unknown"
@@ -2118,9 +2216,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "john-atkinson-grimshaw/yew-court-scalby/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/yew-court-scalby/thumb-7d3543ef.webp",
     "w": 500,
-    "h": 316
+    "h": 316,
+    "bytes": 67270
    },
    "title": "Yew Court, Scalby, near Scarborough",
    "year": "1875"
@@ -2139,9 +2238,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-atkinson-grimshaw/a-mossy-glen/thumb.webp",
+    "path": "pictures/john-atkinson-grimshaw/a-mossy-glen/thumb-d1473de3.webp",
     "w": 500,
-    "h": 394
+    "h": 394,
+    "bytes": 92380
    },
    "title": "A Mossy Glen",
    "year": "1864"
