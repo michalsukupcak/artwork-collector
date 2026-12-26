@@ -9,6 +9,9 @@ REPO_ID="1506393913" # github.com/michalsukupcak/artwork-collector; a number can
 REGION="europe-west3"
 BUCKET="$PROJECT_ID.firebasestorage.app"
 DEPLOYER="github-deploy@$PROJECT_ID.iam.gserviceaccount.com"
+ANDROID_PACKAGE="sk.sukupcak.artworkcollector" # permanent, approved by the owner on 2026-12-26
+KEY_FILE="android-release-keystore"
+KEY_PASSWORD_NAME="android-release-keystore-password"
 export CLOUDSDK_CORE_PROJECT="$PROJECT_ID" CLOUDSDK_CORE_DISABLE_PROMPTS=1
 
 step() { printf '\n== %s\n' "$1"; }
@@ -45,7 +48,8 @@ PROJECT_NUMBER="$(gcloud projects describe "$PROJECT_ID" --format='value(project
 step "Services"
 gcloud services enable firebase.googleapis.com cloudresourcemanager.googleapis.com \
   serviceusage.googleapis.com iam.googleapis.com iamcredentials.googleapis.com sts.googleapis.com \
-  firebasehosting.googleapis.com firebasestorage.googleapis.com storage.googleapis.com firebaserules.googleapis.com
+  firebasehosting.googleapis.com firebasestorage.googleapis.com storage.googleapis.com firebaserules.googleapis.com \
+  firebaseappdistribution.googleapis.com secretmanager.googleapis.com
 
 step "Storage bucket in Frankfurt"
 if ! gcloud storage buckets describe "gs://$BUCKET" --format=none 2>/dev/null; then
@@ -66,7 +70,8 @@ step "Account that GitHub deploys with"
 gcloud iam service-accounts describe "$DEPLOYER" --format=none 2>/dev/null ||
   gcloud iam service-accounts create github-deploy --display-name="GitHub Actions deploy"
 for role in firebase.viewer serviceusage.serviceUsageConsumer firebasehosting.admin \
-  serviceusage.apiKeysViewer firebaserules.admin firebasestorage.viewer; do
+  serviceusage.apiKeysViewer firebaserules.admin firebasestorage.viewer \
+  firebaseappdistro.admin; do
   grant "roles/$role"
 done
 # Files in this one bucket only
@@ -88,4 +93,51 @@ retry gcloud iam service-accounts add-iam-policy-binding "$DEPLOYER" \
   --role=roles/iam.workloadIdentityUser --format=none \
   --member="principalSet://iam.googleapis.com/projects/$PROJECT_NUMBER/locations/global/workloadIdentityPools/github/attribute.repository_id/$REPO_ID"
 
-printf '\nDone. Send Claude this line:\nproject %s, number %s\n' "$PROJECT_ID" "$PROJECT_NUMBER"
+step "Android app"
+ANDROID_APPS="https://firebase.googleapis.com/v1beta1/projects/$PROJECT_ID/androidApps"
+android_app() { api GET "$ANDROID_APPS?pageSize=100" | jq -r --arg name "$ANDROID_PACKAGE" '.apps[]? | select(.packageName == $name) | .appId'; }
+ANDROID_APP="$(android_app)"
+if [[ -z "$ANDROID_APP" ]]; then
+  api POST "$ANDROID_APPS" "{\"packageName\": \"$ANDROID_PACKAGE\", \"displayName\": \"Artwork Collector\"}"
+  for _ in 1 2 3 4 5 6; do # Firebase registers it in the background
+    sleep 5
+    ANDROID_APP="$(android_app)"
+    [[ -n "$ANDROID_APP" ]] && break
+  done
+  [[ -n "$ANDROID_APP" ]] || stop "the Android app isn't registered yet. Run this again in a minute."
+fi
+
+step "Signing key of the Android app"
+for secret in "$KEY_FILE" "$KEY_PASSWORD_NAME"; do
+  gcloud secrets describe "$secret" --format=none 2>/dev/null ||
+    gcloud secrets create "$secret" --replication-policy=automatic
+  # A deleted version can be restored for 30 days.
+  gcloud secrets update "$secret" --version-destroy-ttl=2592000s
+  retry gcloud secrets add-iam-policy-binding "$secret" --format=none \
+    --member="serviceAccount:$DEPLOYER" --role=roles/secretmanager.secretAccessor
+done
+# Never replaced once it exists: phones accept an update only if it is signed with the same key.
+key_versions="$(gcloud secrets versions list "$KEY_FILE" --format='value(name)')"
+if [[ -z "$key_versions" ]]; then
+  (
+    umask 077
+    dir="$(mktemp -d)"
+    trap 'rm -rf "$dir"' EXIT
+    KEY_PASSWORD="$(openssl rand -hex 24)"
+    export KEY_PASSWORD
+    keytool -genkeypair -keystore "$dir/release.p12" -storetype PKCS12 -alias release \
+      -keyalg RSA -keysize 4096 -validity 18250 -dname "CN=Artwork Collector" \
+      -storepass:env KEY_PASSWORD -keypass:env KEY_PASSWORD
+    printf %s "$KEY_PASSWORD" | gcloud secrets versions add "$KEY_PASSWORD_NAME" --data-file=-
+    # Last, so that a key in place always has its password.
+    gcloud secrets versions add "$KEY_FILE" --data-file="$dir/release.p12"
+  )
+fi
+# Deleting the whole project would delete the key too.
+liens="$(gcloud alpha resource-manager liens list --format='value(name)' --filter='origin=android-signing-key')"
+if [[ -z "$liens" ]]; then
+  gcloud alpha resource-manager liens create --restrictions=resourcemanager.projects.delete \
+    --origin=android-signing-key --reason="Holds the signing key of the Android app"
+fi
+
+printf '\nDone. Send Claude this line:\nproject %s, number %s, Android app %s\n' "$PROJECT_ID" "$PROJECT_NUMBER" "$ANDROID_APP"
