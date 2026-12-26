@@ -8,6 +8,12 @@ Important decisions and why they were made, newest first. Old ones are never edi
 - **Rejected:** An app for other people, each with their own collection. Google sign-in is built later, so until then anyone with the address can open the collection. The pictures without a confirmed open licence stay small until sign-in exists.
 - **Status:** valid
 
+## 2026-12-26: Pictures are as large as can be found, up to 2560 px, and Gallery keeps the original file
+
+- **Why:** The owner wants to get rid of low resolution previews, and storage is no longer a limit. The viewer shows up to 2560 px for every work, grids show copies made from it at 800 px, and Gallery works also keep the largest file found, unchanged. Works whose best copy is under 1200 px stay in the collection and are marked `lowRes`.
+- **Rejected:** Full-size pictures in the grids, because they would make scrolling slow. Removing paintings that have no better copy.
+- **Status:** valid from the move to Firebase; the GitHub Pages site keeps the 500 px thumbnails until then
+
 ## 2026-12-24: The app has a dark theme only
 
 - **Why:** It looks cooler and fits the art world better.
@@ -120,7 +126,7 @@ Important decisions and why they were made, newest first. Old ones are never edi
 
 - **Why:** The owner's choice. Accepted limit: tall pictures look a little soft on high-density screens.
 - **Rejected:** Sizing by width (640 px), which was suggested and not adopted.
-- **Status:** valid
+- **Status:** replaced on 2026-12-26 by "Pictures are as large as can be found"
 
 ## 2026-12-14: The look is "Lumen", dark
 
