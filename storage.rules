@@ -1,0 +1,13 @@
+rules_version = '2';
+
+// The apps read single files by their address. Nobody can list the bucket, and only GitHub Actions can write.
+service firebase.storage {
+  match /b/{bucket}/o {
+    match /v1/{file=**} {
+      allow get;
+    }
+    match /pictures/{file=**} {
+      allow get;
+    }
+  }
+}

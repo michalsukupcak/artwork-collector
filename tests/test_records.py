@@ -1,20 +1,27 @@
-"""What scripts/build.py must refuse. Run: python3 -m unittest discover tests"""
+"""What scripts/build.py and scripts/publish.py must refuse. Run: python3 -m unittest discover tests"""
+import hashlib
 import json
 import shutil
 import sys
 import tempfile
 import unittest
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 import build
-
-THUMB = "ann-painter/the-lake/thumb.webp"
+import publish
 
 
 def webp(w, h):
     """The first 30 bytes of a WebP picture, which is all the check reads."""
     return (b"RIFF\0\0\0\0WEBPVP8X" + bytes(8) + (w - 1).to_bytes(3, "little") + (h - 1).to_bytes(3, "little"))
+
+
+def picture(kind, w, h, content=None):
+    content = content or webp(w, h)
+    return {"path": f"pictures/ann-painter/the-lake/{kind}-{hashlib.sha256(content).hexdigest()[:8]}.webp",
+            "w": w, "h": h, "bytes": len(content)}
 
 
 class Records(unittest.TestCase):
@@ -30,9 +37,9 @@ class Records(unittest.TestCase):
                 "subject": "landscape", "status": "browsing",
                 "source": {"site": "Commons", "pageUrl": "https://example.org/lake",
                            "imageUrl": "https://example.org/lake.jpg", "licence": "Public domain"},
-                "thumb": {"path": THUMB, "w": 500, "h": 400}}}}
+                "thumb": picture("thumb", 500, 400)}}}
         self.lake = self.doc["works"]["the-lake"]
-        self.picture = self.root / "site" / "images" / THUMB
+        self.picture = self.root / self.lake["thumb"]["path"]
         self.picture.parent.mkdir(parents=True)
         self.picture.write_bytes(webp(500, 400))
         (self.root / "collection" / "artists").mkdir(parents=True)
@@ -45,7 +52,7 @@ class Records(unittest.TestCase):
     def errors(self, text=None):
         self.write("collection/artists/ann-painter.json", text or json.dumps(self.doc))
         data, errors = build.load(self.root)
-        return errors + build.check_addresses(self.root, data["artists"])
+        return errors + build.check_addresses(self.root, data["artists"]) + build.check_pictures(self.root, data["artists"])
 
     def refused(self, words, text=None):
         errors = self.errors(text)
@@ -81,13 +88,47 @@ class Records(unittest.TestCase):
                      f'{{"artist": {json.dumps(self.doc["artist"])}, "works": {{"the-lake": {lake}, "the-lake": {lake}}}}}')
 
     def test_a_picture_cannot_disappear(self):
+        named = build.pictures_of([{"works": self.doc["works"]}])
+        path, pic = next(iter(named.items()))
+        there = {path: {"size": str(pic["bytes"])}}
+        self.assertEqual(publish.missing(named, there), [])
+        with self.subTest("from the bucket"):
+            self.assertEqual(publish.missing(named, {}), [path])
+        with self.subTest("half uploaded"):
+            self.assertEqual(publish.missing(named, {path: {"size": "7"}}), [path])
         with self.subTest("from the record"):
-            thumb = self.lake.pop("thumb")
+            del self.lake["thumb"]
             self.refused("its thumbnail is gone")
-            self.lake["thumb"] = thumb
-        with self.subTest("from the folder"):
-            self.picture.unlink()
-            self.refused("thumb file is missing")
+
+    def test_only_old_pictures_without_a_record_are_deleted(self):
+        now = datetime(2027, 1, 10, tzinfo=timezone.utc)
+        made = lambda days: {"timeCreated": (now - timedelta(days=days)).strftime("%Y-%m-%dT%H:%M:%S.123Z")}
+        there = {"shown": made(100), "waiting for its record": made(6), "replaced": made(8)}
+        self.assertEqual(publish.unused({"shown": {}}, there, now), ["replaced"])
+
+    def test_a_picture_that_was_changed_needs_a_new_name(self):
+        self.picture.write_bytes(webp(400, 500))
+        self.refused("the name doesn't match the picture")
+
+    def test_the_record_gives_the_real_size_of_a_picture(self):
+        self.lake["thumb"].update(w=400, h=500)
+        self.refused("is (500, 400), the record says 400x500")
+        self.lake["thumb"].update(w=500, h=400, bytes=1)
+        self.refused("the record says 1")
+
+    def test_a_picture_belongs_to_its_painting_and_fits_its_box(self):
+        for change, words in (({"path": "pictures/ann-painter/a-lake/thumb-00000000.webp"}, "bad thumb path"),
+                              ({"path": "https://example.org/a.webp"}, "bad thumb path"),
+                              ({"w": 801}, "larger than 800 px"), ({"bytes": None}, "needs w, h and bytes")):
+            with self.subTest(change=change):
+                self.lake["thumb"] = {**picture("thumb", 500, 400), **change}
+                self.refused(words)
+
+    def test_the_largest_file_is_only_for_gallery(self):
+        self.lake["original"] = picture("original", 9000, 7000)
+        self.refused("isn't in Gallery")
+        self.lake.update(status="gallery", display=picture("display", 2560, 1991))
+        self.assertEqual(self.errors(), [])
 
     def test_a_hidden_painting_keeps_its_record_but_no_picture(self):
         self.lake["status"] = "hidden"
@@ -119,6 +160,8 @@ class Records(unittest.TestCase):
                 self.refused("licence isn't confirmed")
         source.update(licence="unconfirmed", approved="2026-12-22")
         self.assertEqual(self.errors(), [])
+        self.lake["display"] = picture("display", 2560, 2048)
+        self.refused("approved only its thumbnail")
 
     def test_a_creative_commons_photo_names_its_photographer(self):
         self.lake["source"]["licence"] = "CC BY-SA 4.0"

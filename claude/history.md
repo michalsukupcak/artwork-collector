@@ -7,6 +7,7 @@ The project's timeline, and loose ends per artist. Decisions and their reasons a
 - **2026-12-15 to 2026-12-18:** nine more artists. Hidden, the two-level timeline and Icon 6 were added.
 - **2026-12-21:** Rebell, Volaire, Oehme and Church added, and the "volcano" subject. Every artist has been started since.
 - **2026-12-22:** moved to this repository and GitHub Pages, and the artifact was deleted. An Android app was built and removed the same day.
+- **2026-12-26:** moved to Firebase, with the pictures in a bucket instead of the repository.
 
 ## Loose ends per artist
 Many museum photos are only 800–1200 px wide: fine in Browsing, soft in Gallery.

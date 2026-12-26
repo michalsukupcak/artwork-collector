@@ -47,9 +47,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-landscape-at-sunset/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-landscape-at-sunset/thumb-412fb4eb.webp",
     "w": 500,
-    "h": 367
+    "h": 367,
+    "bytes": 59274
    },
    "title": "Winter Landscape at Sunset",
    "year": "1896"
@@ -69,9 +70,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-evening-near-mitterndorf-dachau/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-evening-near-mitterndorf-dachau/thumb-0889928e.webp",
     "w": 500,
-    "h": 380
+    "h": 380,
+    "bytes": 42002
    },
    "title": "Winter Evening near Mitterndorf, Dachau",
    "year": "1905"
@@ -91,9 +93,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/in-the-dachau-moor/thumb.webp",
+    "path": "pictures/heinrich-gogarten/in-the-dachau-moor/thumb-f43b9df8.webp",
     "w": 379,
-    "h": 500
+    "h": 500,
+    "bytes": 50716
    },
    "title": "In the Dachau Moor",
    "year": "1898"
@@ -113,9 +116,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/monk-on-the-amalfi-coast/thumb.webp",
+    "path": "pictures/heinrich-gogarten/monk-on-the-amalfi-coast/thumb-be9119a4.webp",
     "w": 336,
-    "h": 500
+    "h": 500,
+    "bytes": 34540
    },
    "title": "Monk on the Amalfi Coast",
    "year": "c. 1909–11"
@@ -135,9 +139,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "heinrich-gogarten/view-of-the-bay-of-naples/thumb.webp",
+    "path": "pictures/heinrich-gogarten/view-of-the-bay-of-naples/thumb-d40275f1.webp",
     "w": 500,
-    "h": 332
+    "h": 332,
+    "bytes": 39618
    },
    "title": "View of the Bay of Naples",
    "year": "1909"
@@ -159,9 +164,10 @@
    "title": "Wood Gatherer in the Winter Forest",
    "year": "1892",
    "thumb": {
-    "path": "heinrich-gogarten/wood-gatherer-in-the-winter-forest/thumb.webp",
+    "path": "pictures/heinrich-gogarten/wood-gatherer-in-the-winter-forest/thumb-7521c41e.webp",
     "w": 435,
-    "h": 500
+    "h": 500,
+    "bytes": 53792
    }
   },
   "snowy-path-with-figures-at-sunset": {
@@ -179,9 +185,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/snowy-path-with-figures-at-sunset/thumb.webp",
+    "path": "pictures/heinrich-gogarten/snowy-path-with-figures-at-sunset/thumb-50dff578.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 37136
    },
    "title": "Snowy Path with Figures at Sunset",
    "year": "1881"
@@ -201,9 +208,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/dachau-summer-landscape/thumb.webp",
+    "path": "pictures/heinrich-gogarten/dachau-summer-landscape/thumb-4217cf9f.webp",
     "w": 500,
-    "h": 285
+    "h": 285,
+    "bytes": 51410
    },
    "title": "Dachau Summer Landscape",
    "year": "1896"
@@ -223,9 +231,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/the-woman-artist-in-the-countryside/thumb.webp",
+    "path": "pictures/heinrich-gogarten/the-woman-artist-in-the-countryside/thumb-1d2d3baf.webp",
     "w": 500,
-    "h": 372
+    "h": 372,
+    "bytes": 43872
    },
    "title": "The Woman Artist in the Countryside",
    "year": "1902"
@@ -245,9 +254,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "heinrich-gogarten/at-the-riessersee/thumb.webp",
+    "path": "pictures/heinrich-gogarten/at-the-riessersee/thumb-87d1fbeb.webp",
     "w": 500,
-    "h": 384
+    "h": 384,
+    "bytes": 34330
    },
    "title": "At the Riessersee",
    "year": "1894"
@@ -267,9 +277,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-evening-in-hamburg/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-evening-in-hamburg/thumb-998b913c.webp",
     "w": 364,
-    "h": 500
+    "h": 500,
+    "bytes": 33036
    },
    "title": "Winter Evening in Hamburg",
    "year": "1892"
@@ -289,9 +300,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/poppy-field/thumb.webp",
+    "path": "pictures/heinrich-gogarten/poppy-field/thumb-ffb02ef1.webp",
     "w": 500,
-    "h": 370
+    "h": 370,
+    "bytes": 44232
    },
    "title": "Poppy Field",
    "year": "1903"
@@ -313,9 +325,10 @@
    "title": "Winter Landscape with Mother and Child",
    "year": "1889",
    "thumb": {
-    "path": "heinrich-gogarten/winter-landscape-with-mother-and-child/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-landscape-with-mother-and-child/thumb-b80b14b1.webp",
     "w": 500,
-    "h": 274
+    "h": 274,
+    "bytes": 17720
    }
   },
   "the-hauser-castle-at-allach": {
@@ -332,9 +345,10 @@
    "status": "browsing",
    "subject": "architecture",
    "thumb": {
-    "path": "heinrich-gogarten/the-hauser-castle-at-allach/thumb.webp",
+    "path": "pictures/heinrich-gogarten/the-hauser-castle-at-allach/thumb-2db6bf5d.webp",
     "w": 412,
-    "h": 500
+    "h": 500,
+    "bytes": 73984
    },
    "title": "The Hauser Castle at Allach",
    "year": "c. 1902–11"
@@ -354,9 +368,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-landscape-under-an-evening-glow/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-landscape-under-an-evening-glow/thumb-971fcdd7.webp",
     "w": 500,
-    "h": 278
+    "h": 278,
+    "bytes": 33304
    },
    "title": "Winter Landscape under an Evening Glow",
    "year": "unknown"
@@ -376,9 +391,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/dusk-over-a-winter-landscape/thumb.webp",
+    "path": "pictures/heinrich-gogarten/dusk-over-a-winter-landscape/thumb-512645d9.webp",
     "w": 500,
-    "h": 380
+    "h": 380,
+    "bytes": 59360
    },
    "title": "Dusk over a Winter Landscape",
    "year": "1889"
@@ -398,9 +414,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-forest/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-forest/thumb-fb976862.webp",
     "w": 500,
-    "h": 353
+    "h": 353,
+    "bytes": 43712
    },
    "title": "Winter Forest",
    "year": "1911"
@@ -420,9 +437,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/skaters-at-dusk-on-a-frozen-canal/thumb.webp",
+    "path": "pictures/heinrich-gogarten/skaters-at-dusk-on-a-frozen-canal/thumb-8cf631a6.webp",
     "w": 500,
-    "h": 339
+    "h": 339,
+    "bytes": 21656
    },
    "title": "Skaters at Dusk on a Frozen Canal",
    "year": "1880"
@@ -442,9 +460,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "heinrich-gogarten/evening-in-the-hollental/thumb.webp",
+    "path": "pictures/heinrich-gogarten/evening-in-the-hollental/thumb-072e1399.webp",
     "w": 296,
-    "h": 500
+    "h": 500,
+    "bytes": 10088
    },
    "title": "Evening in the Höllental",
    "year": "c. 1890"
@@ -464,9 +483,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "heinrich-gogarten/the-eibsee-on-an-august-day/thumb.webp",
+    "path": "pictures/heinrich-gogarten/the-eibsee-on-an-august-day/thumb-0f453016.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 17080
    },
    "title": "The Eibsee on an August Day",
    "year": "1898"
@@ -486,9 +506,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/southern-view/thumb.webp",
+    "path": "pictures/heinrich-gogarten/southern-view/thumb-7ee1664b.webp",
     "w": 500,
-    "h": 362
+    "h": 362,
+    "bytes": 42068
    },
    "title": "Southern View",
    "year": "1911"
@@ -507,9 +528,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/dachau/thumb.webp",
+    "path": "pictures/heinrich-gogarten/dachau/thumb-09ee44d2.webp",
     "w": 500,
-    "h": 404
+    "h": 404,
+    "bytes": 36764
    },
    "title": "Dachau",
    "year": "1903"
@@ -529,9 +551,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/wintry-sunset/thumb.webp",
+    "path": "pictures/heinrich-gogarten/wintry-sunset/thumb-8e5d5d51.webp",
     "w": 500,
-    "h": 375
+    "h": 375,
+    "bytes": 19314
    },
    "title": "Wintry Sunset",
    "year": "1891"
@@ -551,9 +574,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-landscape-with-deer-and-ravens/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-landscape-with-deer-and-ravens/thumb-b7be99ec.webp",
     "w": 392,
-    "h": 500
+    "h": 500,
+    "bytes": 61914
    },
    "title": "Winter Landscape with Deer and Ravens",
    "year": "1893"
@@ -573,9 +597,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/young-woman-with-a-parasol-on-a-forest-bridge/thumb.webp",
+    "path": "pictures/heinrich-gogarten/young-woman-with-a-parasol-on-a-forest-bridge/thumb-ede520ab.webp",
     "w": 395,
-    "h": 500
+    "h": 500,
+    "bytes": 44410
    },
    "title": "Young Woman with a Parasol on a Forest Bridge",
    "year": "1893"
@@ -595,9 +620,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/wood-gatherers-on-a-snowy-forest-path/thumb.webp",
+    "path": "pictures/heinrich-gogarten/wood-gatherers-on-a-snowy-forest-path/thumb-ca3b15e5.webp",
     "w": 500,
-    "h": 398
+    "h": 398,
+    "bytes": 63250
    },
    "title": "Wood Gatherers on a Snowy Forest Path",
    "year": "1896"
@@ -617,9 +643,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/wood-gatherer-returning-home-in-a-winter-landscape/thumb.webp",
+    "path": "pictures/heinrich-gogarten/wood-gatherer-returning-home-in-a-winter-landscape/thumb-ae310063.webp",
     "w": 418,
-    "h": 500
+    "h": 500,
+    "bytes": 57104
    },
    "title": "Wood Gatherer Returning Home in a Winter Landscape",
    "year": "1897"
@@ -639,9 +666,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/wood-gatherer-returning-home-by-a-frozen-stream/thumb.webp",
+    "path": "pictures/heinrich-gogarten/wood-gatherer-returning-home-by-a-frozen-stream/thumb-e18070ca.webp",
     "w": 500,
-    "h": 364
+    "h": 364,
+    "bytes": 45726
    },
    "title": "Wood Gatherer Returning Home by a Frozen Stream",
    "year": "unknown"
@@ -661,9 +689,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/wanderer-in-a-winter-landscape/thumb.webp",
+    "path": "pictures/heinrich-gogarten/wanderer-in-a-winter-landscape/thumb-452c842d.webp",
     "w": 500,
-    "h": 381
+    "h": 381,
+    "bytes": 34414
    },
    "title": "Wanderer in a Winter Landscape",
    "year": "c. 1900"
@@ -683,9 +712,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/sunset-in-winter/thumb.webp",
+    "path": "pictures/heinrich-gogarten/sunset-in-winter/thumb-e90686d9.webp",
     "w": 430,
-    "h": 500
+    "h": 500,
+    "bytes": 46194
    },
    "title": "Sunset in Winter",
    "year": "1890"
@@ -704,9 +734,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-landscape-with-crows/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-landscape-with-crows/thumb-81a21de8.webp",
     "w": 397,
-    "h": 500
+    "h": 500,
+    "bytes": 45342
    },
    "title": "Winter Landscape with Crows",
    "year": "1887"
@@ -726,9 +757,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/thaw/thumb.webp",
+    "path": "pictures/heinrich-gogarten/thaw/thumb-596e1f1c.webp",
     "w": 382,
-    "h": 500
+    "h": 500,
+    "bytes": 38122
    },
    "title": "Thaw",
    "year": "c. 1895"
@@ -748,9 +780,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/lake-nemi-in-the-alban-hills/thumb.webp",
+    "path": "pictures/heinrich-gogarten/lake-nemi-in-the-alban-hills/thumb-d66c1dbb.webp",
     "w": 500,
-    "h": 302
+    "h": 302,
+    "bytes": 34268
    },
    "title": "Lake Nemi in the Alban Hills",
    "year": "1886"
@@ -770,9 +803,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "heinrich-gogarten/snow-covered-alpine-rocks-in-evening-light/thumb.webp",
+    "path": "pictures/heinrich-gogarten/snow-covered-alpine-rocks-in-evening-light/thumb-3523855f.webp",
     "w": 500,
-    "h": 390
+    "h": 390,
+    "bytes": 46798
    },
    "title": "Snow-Covered Alpine Rocks in Evening Light",
    "year": "1880"
@@ -792,9 +826,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "heinrich-gogarten/the-hollental-and-the-zugspitze/thumb.webp",
+    "path": "pictures/heinrich-gogarten/the-hollental-and-the-zugspitze/thumb-4b034747.webp",
     "w": 373,
-    "h": 500
+    "h": 500,
+    "bytes": 38608
    },
    "title": "The Höllental and the Zugspitze",
    "year": "unknown"
@@ -814,9 +849,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-landscape-with-a-wood-gatherer/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-landscape-with-a-wood-gatherer/thumb-90744726.webp",
     "w": 390,
-    "h": 500
+    "h": 500,
+    "bytes": 52926
    },
    "title": "Winter Landscape with a Wood Gatherer",
    "year": "1899"
@@ -836,9 +872,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/woman-gathering-wood-in-a-snowy-forest/thumb.webp",
+    "path": "pictures/heinrich-gogarten/woman-gathering-wood-in-a-snowy-forest/thumb-cafeab4a.webp",
     "w": 500,
-    "h": 352
+    "h": 352,
+    "bytes": 57010
    },
    "title": "Woman Gathering Wood in a Snowy Forest",
    "year": "unknown"
@@ -858,9 +895,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-evening-in-the-forest/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-evening-in-the-forest/thumb-76ddc7d8.webp",
     "w": 500,
-    "h": 365
+    "h": 365,
+    "bytes": 50884
    },
    "title": "Winter Evening in the Forest",
    "year": "unknown"
@@ -880,9 +918,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "heinrich-gogarten/harbour-view-at-sunset/thumb.webp",
+    "path": "pictures/heinrich-gogarten/harbour-view-at-sunset/thumb-a302d19f.webp",
     "w": 387,
-    "h": 500
+    "h": 500,
+    "bytes": 43388
    },
    "title": "Harbour View at Sunset",
    "year": "1891"
@@ -902,9 +941,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-evening-landscape-with-figures/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-evening-landscape-with-figures/thumb-9b42408f.webp",
     "w": 365,
-    "h": 500
+    "h": 500,
+    "bytes": 65812
    },
    "title": "Winter Evening Landscape with Figures",
    "year": "1894"
@@ -924,9 +964,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/crow-on-a-branch-in-a-winter-landscape/thumb.webp",
+    "path": "pictures/heinrich-gogarten/crow-on-a-branch-in-a-winter-landscape/thumb-0a7a62f5.webp",
     "w": 392,
-    "h": 500
+    "h": 500,
+    "bytes": 31054
    },
    "title": "Crow on a Branch in a Winter Landscape",
    "year": "unknown"
@@ -946,9 +987,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/spring-landscape/thumb.webp",
+    "path": "pictures/heinrich-gogarten/spring-landscape/thumb-a3624e31.webp",
     "w": 500,
-    "h": 411
+    "h": 411,
+    "bytes": 31764
    },
    "title": "Spring Landscape",
    "year": "1896"
@@ -968,9 +1010,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/idyllic-landscape-with-farmstead-and-grazing-cattle/thumb.webp",
+    "path": "pictures/heinrich-gogarten/idyllic-landscape-with-farmstead-and-grazing-cattle/thumb-acd21f32.webp",
     "w": 500,
-    "h": 304
+    "h": 304,
+    "bytes": 33812
    },
    "title": "Idyllic Landscape with Farmstead and Grazing Cattle",
    "year": "1884"
@@ -990,9 +1033,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-landscape-1894/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-landscape-1894/thumb-7a8ceced.webp",
     "w": 500,
-    "h": 323
+    "h": 323,
+    "bytes": 32750
    },
    "title": "Winter Landscape",
    "year": "1894"
@@ -1012,9 +1056,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/wood-gatherer-in-winter/thumb.webp",
+    "path": "pictures/heinrich-gogarten/wood-gatherer-in-winter/thumb-cbad2327.webp",
     "w": 500,
-    "h": 394
+    "h": 394,
+    "bytes": 41884
    },
    "title": "Wood Gatherer in Winter",
    "year": "1896"
@@ -1034,9 +1079,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/small-winter-landscape-with-a-windmill-by-a-stream/thumb.webp",
+    "path": "pictures/heinrich-gogarten/small-winter-landscape-with-a-windmill-by-a-stream/thumb-c11bcead.webp",
     "w": 500,
-    "h": 383
+    "h": 383,
+    "bytes": 77308
    },
    "title": "Small Winter Landscape with a Windmill by a Stream",
    "year": "1897"
@@ -1056,9 +1102,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/landscape-at-sunset/thumb.webp",
+    "path": "pictures/heinrich-gogarten/landscape-at-sunset/thumb-4304188f.webp",
     "w": 360,
-    "h": 500
+    "h": 500,
+    "bytes": 22134
    },
    "title": "Landscape at Sunset",
    "year": "1880"
@@ -1078,9 +1125,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/village-in-winter/thumb.webp",
+    "path": "pictures/heinrich-gogarten/village-in-winter/thumb-f445a542.webp",
     "w": 500,
-    "h": 363
+    "h": 363,
+    "bytes": 53730
    },
    "title": "Village in Winter",
    "year": "unknown"
@@ -1100,9 +1148,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-fun-on-the-ice/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-fun-on-the-ice/thumb-121983a5.webp",
     "w": 500,
-    "h": 389
+    "h": 389,
+    "bytes": 55910
    },
    "title": "Winter Fun on the Ice",
    "year": "unknown"
@@ -1122,9 +1171,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/wild-boar-in-a-winter-forest/thumb.webp",
+    "path": "pictures/heinrich-gogarten/wild-boar-in-a-winter-forest/thumb-3b5dbc9b.webp",
     "w": 407,
-    "h": 500
+    "h": 500,
+    "bytes": 63002
    },
    "title": "Wild Boar in a Winter Forest",
    "year": "1881"
@@ -1144,9 +1194,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "heinrich-gogarten/mountain-waterfall/thumb.webp",
+    "path": "pictures/heinrich-gogarten/mountain-waterfall/thumb-b060be0a.webp",
     "w": 394,
-    "h": 500
+    "h": 500,
+    "bytes": 37706
    },
    "title": "Mountain Waterfall",
    "year": "1886"
@@ -1166,9 +1217,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/the-bleaching-ground/thumb.webp",
+    "path": "pictures/heinrich-gogarten/the-bleaching-ground/thumb-81400107.webp",
     "w": 500,
-    "h": 392
+    "h": 392,
+    "bytes": 33642
    },
    "title": "The Bleaching Ground",
    "year": "1876"
@@ -1188,9 +1240,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/autumn-landscape-with-figures/thumb.webp",
+    "path": "pictures/heinrich-gogarten/autumn-landscape-with-figures/thumb-d5e7503e.webp",
     "w": 259,
-    "h": 500
+    "h": 500,
+    "bytes": 43298
    },
    "title": "Autumn Landscape with Figures",
    "year": "1893"
@@ -1210,9 +1263,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-forest-with-a-frozen-stream-and-crows/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-forest-with-a-frozen-stream-and-crows/thumb-cdcb0c1b.webp",
     "w": 423,
-    "h": 500
+    "h": 500,
+    "bytes": 60842
    },
    "title": "Winter Forest with a Frozen Stream and Crows",
    "year": "1899"
@@ -1232,9 +1286,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-scene-with-a-windmill/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-scene-with-a-windmill/thumb-2fb36d41.webp",
     "w": 379,
-    "h": 500
+    "h": 500,
+    "bytes": 17214
    },
    "title": "Winter Scene with a Windmill",
    "year": "unknown"
@@ -1254,9 +1309,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/wood-gatherers-near-rome/thumb.webp",
+    "path": "pictures/heinrich-gogarten/wood-gatherers-near-rome/thumb-d872e3c6.webp",
     "w": 402,
-    "h": 500
+    "h": 500,
+    "bytes": 63188
    },
    "title": "Wood Gatherers near Rome",
    "year": "unknown"
@@ -1276,9 +1332,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/summer-landscape/thumb.webp",
+    "path": "pictures/heinrich-gogarten/summer-landscape/thumb-ecef4908.webp",
     "w": 382,
-    "h": 500
+    "h": 500,
+    "bytes": 25502
    },
    "title": "Summer Landscape",
    "year": "1888"
@@ -1298,9 +1355,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "heinrich-gogarten/winter-landscape-1888/thumb.webp",
+    "path": "pictures/heinrich-gogarten/winter-landscape-1888/thumb-e24f21ec.webp",
     "w": 381,
-    "h": 500
+    "h": 500,
+    "bytes": 33438
    },
    "title": "Winter Landscape",
    "year": "1888"
@@ -1320,9 +1378,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "heinrich-gogarten/dachau-landscape/thumb.webp",
+    "path": "pictures/heinrich-gogarten/dachau-landscape/thumb-dedc6df0.webp",
     "w": 368,
-    "h": 500
+    "h": 500,
+    "bytes": 32704
    },
    "title": "Dachau Landscape",
    "year": "1882"

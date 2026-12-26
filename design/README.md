@@ -9,7 +9,7 @@ An exact copy of the design artifact, as a backup. Never edit it by hand, and ne
 - **`assets/`:** all 72 uploaded pictures, named by their ID. No artboard uses the 15 `.jpg` files: they are small photos of John Martin paintings from the deleted first ideas. They have no recorded source or licence, and the owner approved publishing them here on 2026-12-24. That covers only this copy, not the site.
 - **Fonts:** none are uploaded. The artboards load Figtree and JetBrains Mono from Google Fonts. Copies are in `site/fonts/`.
 
-The other paintings are the same files as in `site/images/`. Their sources, licences and credits are in `collection/artists/`, and "Pictures" in the main README applies to them too.
+The other paintings are thumbnails from the collection. Their sources, licences and credits are in `collection/artists/`, and "Pictures" in the main README applies to them too.
 
 ## Update it
 

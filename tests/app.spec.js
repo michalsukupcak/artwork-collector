@@ -1,7 +1,18 @@
 // What people do on the site every day, through the real page.
 // The paintings are looked up in the built collection, so adding or hiding works doesn't break a test.
 const { test, expect } = require('@playwright/test');
-const collection = require('../_site/data/collection.json');
+const fs = require('fs');
+const path = require('path');
+const collection = require('../_data/collection.json');
+
+// The bucket, as the page asks for it. The tests answer in its place, so nothing here needs the internet.
+const BUCKET = 'https://firebasestorage.googleapis.com/v0/b/artwork-collector.firebasestorage.app/o/';
+const addressOf = (p) => BUCKET + encodeURIComponent(p) + '?alt=media';
+const COLLECTION = addressOf('v1/collection.json');
+const ANY_PICTURE = (url) => url.href.startsWith(BUCKET + 'pictures');
+const PICTURE = fs.readFileSync(path.join(__dirname, 'picture.webp')); // 500 x 334 px, stands in for all of them
+const headers = { 'Access-Control-Allow-Origin': '*' };
+const givePicture = (r) => r.fulfill({ body: PICTURE, contentType: 'image/webp', headers });
 
 const shown = (a) => Object.entries(a.works).filter(([, w]) => w.status !== 'hidden');
 const inBrowsing = (a) => Object.entries(a.works).filter(([, w]) => w.status === 'browsing' && w.thumb);
@@ -14,10 +25,12 @@ const card = (page, wid) => page.locator(`.wk[data-wid="${wid}"]`);
 const viewer = (page) => page.getByRole('dialog');
 
 let problems;
-test.beforeEach(({ context, page, baseURL }) => {
+test.beforeEach(async ({ context, page, baseURL }) => {
   problems = [];
-  // everything the site needs comes from the site itself
-  context.on('request', (r) => { if (!r.url().startsWith(baseURL)) problems.push(`asked another site for ${r.url()}`); });
+  await context.route((url) => url.href === COLLECTION, (r) => r.fulfill({ json: collection, headers }));
+  await context.route(ANY_PICTURE, givePicture);
+  // everything the site needs comes from the site itself or its bucket
+  context.on('request', (r) => { if (!r.url().startsWith(baseURL) && !r.url().startsWith(BUCKET)) problems.push(`asked another site for ${r.url()}`); });
   page.on('console', (m) => { if (/Content Security Policy/.test(m.text())) problems.push(m.text()); });
   // a quick second click cuts the first page's animation short, which is fine
   page.on('pageerror', (e) => { if (!/^Transition was (skipped|aborted)/.test(e.message)) problems.push(e.message); });
@@ -28,7 +41,7 @@ test.afterEach(() => expect(problems, 'errors in the page').toEqual([]));
 async function openWith(page, address, change) {
   const data = structuredClone(collection);
   change(data.artists.find((a) => a.id === painter.id).works);
-  await page.route('**/data/collection.json', (r) => r.fulfill({ json: data }));
+  await page.route((url) => url.href === COLLECTION, (r) => r.fulfill({ json: data, headers }));
   await page.goto(address);
 }
 
@@ -69,7 +82,7 @@ test('a painting opens from the artist page, steps to the next one and closes', 
   await card(page, id).locator('a.hit').click();
   await expect(viewer(page).getByRole('heading', { level: 2 })).toHaveText(work.title);
   await expect(page.locator('#vImg')).toBeVisible();
-  expect(await page.locator('#vImg').evaluate((img) => img.naturalWidth)).toBe(work.thumb.w);
+  await expect(page.locator('#vImg')).toHaveAttribute('src', addressOf((work.display || work.thumb).path));
   await expect(viewer(page).locator('dl a').first()).toHaveAttribute('href', work.source.pageUrl);
   await page.keyboard.press('ArrowRight');
   await expect(viewer(page).getByRole('heading', { level: 2 })).not.toHaveText(work.title);
@@ -97,7 +110,7 @@ test.describe('when pictures do not load', () => {
 
   test('the viewer says so, and Try again brings the painting', async ({ page }) => {
     let broken = true;
-    await page.route('**/images/**', (r) => (broken ? r.abort() : r.continue()));
+    await page.route(ANY_PICTURE, (r) => (broken ? r.abort() : givePicture(r)));
     await page.goto(`#work--${painter.id}--${slug}`);
     const message = viewer(page).getByText('The picture didn’t load. Check your connection and try again.');
     const again = viewer(page).getByRole('button', { name: 'Try again' });
@@ -120,7 +133,7 @@ test.describe('when pictures do not load', () => {
   });
 
   test('the cards in a grid say so, and still open and select', async ({ page }) => {
-    await page.route(`**/images/${id}/thumb.webp`, (r) => r.abort());
+    await page.route((url) => url.href.startsWith(BUCKET + encodeURIComponent(`pictures/${id}/`)), (r) => r.abort());
     await page.goto(`#artist--${painter.id}`);
     await expect(card(page, id)).toContainText('Picture didn’t load');
     await expect(card(page, id2)).not.toContainText('Picture didn’t load');
@@ -130,18 +143,18 @@ test.describe('when pictures do not load', () => {
     await expect(viewer(page).getByRole('button', { name: 'Try again' })).toBeVisible();
   });
 
-  test('a Gallery work shows whichever of its two pictures loads', async ({ page }) => {
-    // the second work's thumbnail stands in for the high-resolution picture
-    const change = (works) => { Object.assign(works[slug], { status: 'gallery', display: { ...work2.thumb, path: `${id2}/thumb.webp` } }); };
-    let missing = `${id}/thumb.webp`;
-    await page.route('**/images/**', (r) => (r.request().url().endsWith(missing) ? r.abort() : r.continue()));
+  test('the viewer shows whichever of the two sizes loads', async ({ page }) => {
+    const small = addressOf(work.thumb.path), large = addressOf(`pictures/${id}/display-00000000.webp`);
+    const change = (works) => { works[slug].display = { path: `pictures/${id}/display-00000000.webp`, w: 2560, h: 1710, bytes: 1 }; };
+    let missing = small;
+    await page.route(ANY_PICTURE, (r) => (r.request().url() === missing ? r.abort() : givePicture(r)));
     await openWith(page, `#work--${painter.id}--${slug}`, change);
     await expect(page.locator('#vImg')).toBeVisible();
-    await expect(page.locator('#vImg')).toHaveAttribute('src', `images/${id2}/thumb.webp`);
-    missing = `${id2}/thumb.webp`;
+    await expect(page.locator('#vImg')).toHaveAttribute('src', large);
+    missing = large;
     await page.reload();
     await expect(page.locator('#vImg')).toBeVisible();
-    await expect(page.locator('#vImg')).toHaveAttribute('src', `images/${id}/thumb.webp`);
+    await expect(page.locator('#vImg')).toHaveAttribute('src', small);
     await expect(viewer(page).getByRole('button', { name: 'Try again' })).toHaveCount(0);
   });
 });
@@ -231,7 +244,7 @@ test('what has been seen opens without a connection', async ({ page, context }) 
   await page.waitForFunction(() => navigator.serviceWorker.controller);
   await page.goto(`#work--${painter.id}--${slug}`);
   await expect(page.locator('#vImg')).toBeVisible();
-  await page.waitForFunction((u) => caches.match(u), `images/${work.thumb.path}`);
+  await page.waitForFunction((u) => caches.match(u), addressOf((work.display || work.thumb).path));
   await context.setOffline(true);
   await page.reload();
   await expect(viewer(page).getByRole('heading', { level: 2 })).toHaveText(work.title);
@@ -254,7 +267,7 @@ test('on a slow connection the saved copy comes first, and the update follows', 
   const news = structuredClone(collection);
   news.artists.find((a) => a.id === longest.id).works[second].title = 'Renamed since the last visit';
   await context.route(baseURL, async (r) => { await answered; await r.continue(); });
-  await context.route('**/data/collection.json', async (r) => { await answered; await r.fulfill({ json: news }); });
+  await context.route((url) => url.href === COLLECTION, async (r) => { await answered; await r.fulfill({ json: news, headers }); });
 
   await page.reload({ waitUntil: 'commit' });
   await expect(card(page, secondId)).toContainText(renamed.title);
@@ -290,7 +303,7 @@ test.describe('with a changed collection', () => {
   });
 
   test('a collection that cannot be reached is explained', async ({ page }) => {
-    await page.route('**/data/collection.json', (r) => r.abort());
+    await page.route((url) => url.href === COLLECTION, (r) => r.abort());
     await page.goto('./');
     await expect(page.locator('#main')).toContainText('Try again later');
   });

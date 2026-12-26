@@ -51,9 +51,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "ludwig-munthe/fishing-village-on-the-norwegian-coast/thumb.webp",
+    "path": "pictures/ludwig-munthe/fishing-village-on-the-norwegian-coast/thumb-058a0449.webp",
     "w": 500,
-    "h": 307
+    "h": 307,
+    "bytes": 26984
    },
    "title": "Fishing Village on the Norwegian Coast",
    "year": "1878"
@@ -76,9 +77,10 @@
    "title": "Winter Landscape",
    "year": "1873",
    "thumb": {
-    "path": "ludwig-munthe/winter-landscape-1873/thumb.webp",
+    "path": "pictures/ludwig-munthe/winter-landscape-1873/thumb-123db66e.webp",
     "w": 500,
-    "h": 268
+    "h": 268,
+    "bytes": 18922
    }
   },
   "snow-scene": {
@@ -98,9 +100,10 @@
    "title": "Snow Scene",
    "year": "1873",
    "thumb": {
-    "path": "ludwig-munthe/snow-scene/thumb.webp",
+    "path": "pictures/ludwig-munthe/snow-scene/thumb-e584284c.webp",
     "w": 500,
-    "h": 300
+    "h": 300,
+    "bytes": 19762
    }
   },
   "digging-potatoes": {
@@ -118,9 +121,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ludwig-munthe/digging-potatoes/thumb.webp",
+    "path": "pictures/ludwig-munthe/digging-potatoes/thumb-360eb9ab.webp",
     "w": 500,
-    "h": 305
+    "h": 305,
+    "bytes": 21586
    },
    "title": "Digging Potatoes",
    "year": "1873"
@@ -139,9 +143,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "ludwig-munthe/alleestrasse-in-dusseldorf/thumb.webp",
+    "path": "pictures/ludwig-munthe/alleestrasse-in-dusseldorf/thumb-46bfb5b4.webp",
     "w": 382,
-    "h": 500
+    "h": 500,
+    "bytes": 42588
    },
    "title": "Alleestraße in Düsseldorf",
    "year": "1891"
@@ -161,9 +166,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ludwig-munthe/afternoon-in-autumn/thumb.webp",
+    "path": "pictures/ludwig-munthe/afternoon-in-autumn/thumb-7e45d7de.webp",
     "w": 500,
-    "h": 320
+    "h": 320,
+    "bytes": 28942
    },
    "title": "Afternoon in Autumn",
    "year": "1882"
@@ -183,9 +189,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ludwig-munthe/winter-in-germany/thumb.webp",
+    "path": "pictures/ludwig-munthe/winter-in-germany/thumb-1cacffe1.webp",
     "w": 452,
-    "h": 500
+    "h": 500,
+    "bytes": 67584
    },
    "title": "Winter in Germany",
    "year": "1869"
@@ -205,9 +212,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ludwig-munthe/wooded-landscape-in-snow/thumb.webp",
+    "path": "pictures/ludwig-munthe/wooded-landscape-in-snow/thumb-ec3f92bf.webp",
     "w": 500,
-    "h": 343
+    "h": 343,
+    "bytes": 28340
    },
    "title": "Wooded Landscape in Snow",
    "year": "1870"
@@ -227,9 +235,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ludwig-munthe/winter-landscape-at-sunset-1868/thumb.webp",
+    "path": "pictures/ludwig-munthe/winter-landscape-at-sunset-1868/thumb-01ad0846.webp",
     "w": 500,
-    "h": 357
+    "h": 357,
+    "bytes": 24778
    },
    "title": "Winter Landscape at Sunset",
    "year": "1868"
@@ -249,9 +258,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ludwig-munthe/winter-landscape-1868/thumb.webp",
+    "path": "pictures/ludwig-munthe/winter-landscape-1868/thumb-52d27057.webp",
     "w": 500,
-    "h": 344
+    "h": 344,
+    "bytes": 44914
    },
    "title": "Winter Landscape",
    "year": "1868"
@@ -271,9 +281,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ludwig-munthe/winter-landscape-in-evening-light/thumb.webp",
+    "path": "pictures/ludwig-munthe/winter-landscape-in-evening-light/thumb-a06c700b.webp",
     "w": 500,
-    "h": 321
+    "h": 321,
+    "bytes": 32558
    },
    "title": "Winter Landscape in Evening Light",
    "year": "before 1896"
@@ -293,9 +304,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "ludwig-munthe/dutch-fisherfolk/thumb.webp",
+    "path": "pictures/ludwig-munthe/dutch-fisherfolk/thumb-a60e289f.webp",
     "w": 500,
-    "h": 415
+    "h": 415,
+    "bytes": 51938
    },
    "title": "Dutch Fisherfolk",
    "year": "before 1896"
@@ -314,9 +326,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ludwig-munthe/winter-landscape-antwerp/thumb.webp",
+    "path": "pictures/ludwig-munthe/winter-landscape-antwerp/thumb-d79f4d6e.webp",
     "w": 500,
-    "h": 279
+    "h": 279,
+    "bytes": 20942
    },
    "title": "Winter Landscape",
    "year": "unknown"
@@ -336,9 +349,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ludwig-munthe/village-street-in-holland/thumb.webp",
+    "path": "pictures/ludwig-munthe/village-street-in-holland/thumb-0fffca51.webp",
     "w": 500,
-    "h": 367
+    "h": 367,
+    "bytes": 33418
    },
    "title": "Village Street in Holland",
    "year": "1895"
@@ -360,9 +374,10 @@
    "title": "Winter Landscape, Sunset",
    "year": "c. 1870–85",
    "thumb": {
-    "path": "ludwig-munthe/winter-landscape-sunset/thumb.webp",
+    "path": "pictures/ludwig-munthe/winter-landscape-sunset/thumb-0ea95d09.webp",
     "w": 500,
-    "h": 296
+    "h": 296,
+    "bytes": 14890
    }
   },
   "winter-scene-sunset": {
@@ -382,9 +397,10 @@
    "title": "Winter Scene, Sunset",
    "year": "c. 1870–85",
    "thumb": {
-    "path": "ludwig-munthe/winter-scene-sunset/thumb.webp",
+    "path": "pictures/ludwig-munthe/winter-scene-sunset/thumb-f0b9d1b6.webp",
     "w": 500,
-    "h": 321
+    "h": 321,
+    "bytes": 15014
    }
   },
   "winter-scene": {
@@ -401,9 +417,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ludwig-munthe/winter-scene/thumb.webp",
+    "path": "pictures/ludwig-munthe/winter-scene/thumb-2197d7b7.webp",
     "w": 500,
-    "h": 306
+    "h": 306,
+    "bytes": 22070
    },
    "title": "Winter Scene",
    "year": "unknown"
@@ -426,9 +443,10 @@
    "title": "Moonlit Night",
    "year": "unknown",
    "thumb": {
-    "path": "ludwig-munthe/moonlit-night/thumb.webp",
+    "path": "pictures/ludwig-munthe/moonlit-night/thumb-57a4faa0.webp",
     "w": 373,
-    "h": 500
+    "h": 500,
+    "bytes": 28692
    }
   },
   "hunters-returning-home-at-sunset": {
@@ -446,9 +464,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ludwig-munthe/hunters-returning-home-at-sunset/thumb.webp",
+    "path": "pictures/ludwig-munthe/hunters-returning-home-at-sunset/thumb-c5f3fece.webp",
     "w": 500,
-    "h": 244
+    "h": 244,
+    "bytes": 22062
    },
    "title": "Hunters Returning Home at Sunset",
    "year": "1876"
@@ -468,9 +487,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ludwig-munthe/washerwomen-by-the-river/thumb.webp",
+    "path": "pictures/ludwig-munthe/washerwomen-by-the-river/thumb-3cb16df5.webp",
     "w": 500,
-    "h": 299
+    "h": 299,
+    "bytes": 49874
    },
    "title": "Washerwomen by the River",
    "year": "1894"
@@ -490,9 +510,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ludwig-munthe/landscape/thumb.webp",
+    "path": "pictures/ludwig-munthe/landscape/thumb-795cfcea.webp",
     "w": 500,
-    "h": 412
+    "h": 412,
+    "bytes": 61112
    },
    "title": "Landscape",
    "year": "unknown"
@@ -512,9 +533,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ludwig-munthe/waterfall/thumb.webp",
+    "path": "pictures/ludwig-munthe/waterfall/thumb-a0392baf.webp",
     "w": 377,
-    "h": 500
+    "h": 500,
+    "bytes": 53624
    },
    "title": "Waterfall",
    "year": "unknown"
@@ -536,9 +558,10 @@
    "title": "A Winter Landscape with Figures at Sunset",
    "year": "unknown",
    "thumb": {
-    "path": "ludwig-munthe/winter-landscape-with-figures-at-sunset/thumb.webp",
+    "path": "pictures/ludwig-munthe/winter-landscape-with-figures-at-sunset/thumb-e24ad638.webp",
     "w": 384,
-    "h": 500
+    "h": 500,
+    "bytes": 15718
    }
   },
   "autumnal-town-canal": {
@@ -556,9 +579,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "ludwig-munthe/autumnal-town-canal/thumb.webp",
+    "path": "pictures/ludwig-munthe/autumnal-town-canal/thumb-b4d1e0d2.webp",
     "w": 367,
-    "h": 500
+    "h": 500,
+    "bytes": 39212
    },
    "title": "Autumnal Town Canal",
    "year": "1890"
@@ -578,9 +602,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ludwig-munthe/winter-landscape-in-the-evening/thumb.webp",
+    "path": "pictures/ludwig-munthe/winter-landscape-in-the-evening/thumb-5318613e.webp",
     "w": 393,
-    "h": 500
+    "h": 500,
+    "bytes": 24576
    },
    "title": "Winter Landscape in the Evening",
    "year": "1885"
@@ -599,9 +624,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ludwig-munthe/snow-covered-landscape-at-sunset/thumb.webp",
+    "path": "pictures/ludwig-munthe/snow-covered-landscape-at-sunset/thumb-3de0528f.webp",
     "w": 500,
-    "h": 269
+    "h": 269,
+    "bytes": 20014
    },
    "title": "Snow-covered Landscape at Sunset",
    "year": "unknown"
@@ -620,9 +646,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ludwig-munthe/sunset-over-a-lake/thumb.webp",
+    "path": "pictures/ludwig-munthe/sunset-over-a-lake/thumb-5a7fd224.webp",
     "w": 372,
-    "h": 500
+    "h": 500,
+    "bytes": 25684
    },
    "title": "Sunset over a Lake",
    "year": "unknown"

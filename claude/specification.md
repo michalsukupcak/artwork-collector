@@ -2,7 +2,7 @@
 
 What the Artwork Collector app does and how it looks (agreed 2026-12-14). How it's built is in `claude/architecture.md`: record fields, page addresses, picture files and sizes, reuse terms and limits. Each fact lives in only one of the two docs, and the other points to it. Decisions and their reasons are in `docs/decisions.md`, open work is in `docs/todo.md`, and loose ends per artist are in `claude/history.md`. Step-by-step instructions for Claude are in `claude/procedures/`.
 
-**The app:** "Artwork Collector", https://michalsukupcak.github.io/artwork-collector/ (a public website since 2026-12-22; before that, a Claude artifact).
+**The app:** "Artwork Collector", https://artwork-collector.web.app/ (on Firebase since 2026-12-26; on GitHub Pages from 2026-12-22, and a Claude artifact before that).
 
 ## Principles
 - A personal app for browsing artworks by favorite artists. Painters for now; more artists and kinds of art may come later.
@@ -130,7 +130,6 @@ All 14 are researched, with dates, nationality and movements checked: 732 works 
 - Themed collections.
 - Uploading from inside the app.
 - Limiting who can change things.
-- An Android app: built and then removed at the owner's request on 2026-12-22. The website can be added to a phone's home screen instead.
 
 ## Working across chats
-Each chat starts with an empty workspace. This repository carries everything between chats: the records and pictures (the source of truth), these docs, and the procedures in `claude/procedures/`. The design canvas is the one part kept elsewhere, with a backup copy in `design/`.
+Each chat starts with an empty workspace. This repository carries everything between chats: the records (the source of truth), these docs, and the procedures in `claude/procedures/`. The design canvas is the one part kept elsewhere, with a backup copy in `design/`.

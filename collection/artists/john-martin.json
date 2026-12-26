@@ -49,9 +49,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-martin/belshazzars-feast/thumb.webp",
+    "path": "pictures/john-martin/belshazzars-feast/thumb-3f116a5e.webp",
     "w": 500,
-    "h": 334
+    "h": 334,
+    "bytes": 22236
    },
    "title": "Belshazzar's Feast",
    "year": "1820"
@@ -70,9 +71,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-martin/the-great-day-of-his-wrath/thumb.webp",
+    "path": "pictures/john-martin/the-great-day-of-his-wrath/thumb-595c14c5.webp",
     "w": 500,
-    "h": 322
+    "h": 322,
+    "bytes": 34202
    },
    "title": "The Great Day of His Wrath",
    "year": "1851–53"
@@ -91,9 +93,10 @@
    "status": "browsing",
    "subject": "history",
    "thumb": {
-    "path": "john-martin/the-destruction-of-pompeii-and-herculaneum/thumb.webp",
+    "path": "pictures/john-martin/the-destruction-of-pompeii-and-herculaneum/thumb-527f26e5.webp",
     "w": 500,
-    "h": 311
+    "h": 311,
+    "bytes": 29890
    },
    "title": "The Destruction of Pompeii and Herculaneum",
    "year": "1822"
@@ -112,9 +115,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-martin/the-deluge/thumb.webp",
+    "path": "pictures/john-martin/the-deluge/thumb-a147c9e6.webp",
     "w": 500,
-    "h": 326
+    "h": 326,
+    "bytes": 22996
    },
    "title": "The Deluge",
    "year": "1834"
@@ -133,9 +137,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-martin/joshua-commanding-the-sun-to-stand-still-upon-gibeon-1816/thumb.webp",
+    "path": "pictures/john-martin/joshua-commanding-the-sun-to-stand-still-upon-gibeon-1816/thumb-4536817d.webp",
     "w": 500,
-    "h": 329
+    "h": 329,
+    "bytes": 22102
    },
    "title": "Joshua Commanding the Sun to Stand Still upon Gibeon",
    "year": "1816"
@@ -154,9 +159,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-martin/the-last-judgement/thumb.webp",
+    "path": "pictures/john-martin/the-last-judgement/thumb-d2e01a43.webp",
     "w": 500,
-    "h": 301
+    "h": 301,
+    "bytes": 23346
    },
    "title": "The Last Judgement",
    "year": "1853"
@@ -175,9 +181,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-martin/the-plains-of-heaven/thumb.webp",
+    "path": "pictures/john-martin/the-plains-of-heaven/thumb-034df74f.webp",
     "w": 500,
-    "h": 320
+    "h": 320,
+    "bytes": 24248
    },
    "title": "The Plains of Heaven",
    "year": "1851–53"
@@ -196,9 +203,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-martin/sadak-in-search-of-the-waters-of-oblivion-saint-louis/thumb.webp",
+    "path": "pictures/john-martin/sadak-in-search-of-the-waters-of-oblivion-saint-louis/thumb-15dafde6.webp",
     "w": 356,
-    "h": 500
+    "h": 500,
+    "bytes": 13580
    },
    "title": "Sadak in Search of the Waters of Oblivion",
    "year": "1812"
@@ -217,9 +225,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-martin/the-destruction-of-sodom-and-gomorrah-1852/thumb.webp",
+    "path": "pictures/john-martin/the-destruction-of-sodom-and-gomorrah-1852/thumb-790788b9.webp",
     "w": 500,
-    "h": 319
+    "h": 319,
+    "bytes": 25928
    },
    "title": "The Destruction of Sodom and Gomorrah",
    "year": "1852"
@@ -238,9 +247,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-martin/pandemonium/thumb.webp",
+    "path": "pictures/john-martin/pandemonium/thumb-5cecfe5b.webp",
     "w": 500,
-    "h": 334
+    "h": 334,
+    "bytes": 21646
    },
    "title": "Pandemonium",
    "year": "1841"
@@ -259,9 +269,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-martin/the-bard-yale/thumb.webp",
+    "path": "pictures/john-martin/the-bard-yale/thumb-7207c933.webp",
     "w": 398,
-    "h": 500
+    "h": 500,
+    "bytes": 27500
    },
    "title": "The Bard",
    "year": "c. 1817"
@@ -283,9 +294,10 @@
    "title": "The Seventh Plague of Egypt",
    "year": "1823",
    "thumb": {
-    "path": "john-martin/the-seventh-plague-of-egypt/thumb.webp",
+    "path": "pictures/john-martin/the-seventh-plague-of-egypt/thumb-1f259e6d.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 30576
    }
   },
   "macbeth": {
@@ -302,9 +314,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-martin/macbeth/thumb.webp",
+    "path": "pictures/john-martin/macbeth/thumb-e10d5ee9.webp",
     "w": 500,
-    "h": 357
+    "h": 357,
+    "bytes": 29546
    },
    "title": "Macbeth",
    "year": "c. 1820"
@@ -323,9 +336,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-martin/the-destruction-of-tyre/thumb.webp",
+    "path": "pictures/john-martin/the-destruction-of-tyre/thumb-9416c51b.webp",
     "w": 500,
-    "h": 383
+    "h": 383,
+    "bytes": 27498
    },
    "title": "The Destruction of Tyre",
    "year": "1840"
@@ -344,9 +358,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-martin/the-eve-of-the-deluge/thumb.webp",
+    "path": "pictures/john-martin/the-eve-of-the-deluge/thumb-4bbd1277.webp",
     "w": 500,
-    "h": 326
+    "h": 326,
+    "bytes": 22772
    },
    "title": "The Eve of the Deluge",
    "year": "1840"
@@ -368,9 +383,10 @@
    "title": "The Assuaging of the Waters",
    "year": "1840",
    "thumb": {
-    "path": "john-martin/the-assuaging-of-the-waters/thumb.webp",
+    "path": "pictures/john-martin/the-assuaging-of-the-waters/thumb-bf4d573b.webp",
     "w": 500,
-    "h": 327
+    "h": 327,
+    "bytes": 33110
    }
   },
   "the-coronation-of-queen-victoria": {
@@ -390,9 +406,10 @@
    "title": "The Coronation of Queen Victoria",
    "year": "1839",
    "thumb": {
-    "path": "john-martin/the-coronation-of-queen-victoria/thumb.webp",
+    "path": "pictures/john-martin/the-coronation-of-queen-victoria/thumb-c1f08d49.webp",
     "w": 392,
-    "h": 500
+    "h": 500,
+    "bytes": 35460
    }
   },
   "the-last-man": {
@@ -412,9 +429,10 @@
    "title": "The Last Man",
    "year": "1849",
    "thumb": {
-    "path": "john-martin/the-last-man/thumb.webp",
+    "path": "pictures/john-martin/the-last-man/thumb-0e9f35aa.webp",
     "w": 500,
-    "h": 309
+    "h": 309,
+    "bytes": 26506
    }
   },
   "christ-stilleth-the-tempest": {
@@ -434,9 +452,10 @@
    "title": "Christ Stilleth the Tempest",
    "year": "1852",
    "thumb": {
-    "path": "john-martin/christ-stilleth-the-tempest/thumb.webp",
+    "path": "pictures/john-martin/christ-stilleth-the-tempest/thumb-249c3a0c.webp",
     "w": 500,
-    "h": 330
+    "h": 330,
+    "bytes": 35432
    }
   },
   "the-celestial-city-and-the-river-of-bliss": {
@@ -453,9 +472,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-martin/the-celestial-city-and-the-river-of-bliss/thumb.webp",
+    "path": "pictures/john-martin/the-celestial-city-and-the-river-of-bliss/thumb-048b2c30.webp",
     "w": 500,
-    "h": 363
+    "h": 363,
+    "bytes": 19644
    },
    "title": "The Celestial City and the River of Bliss",
    "year": "1841"
@@ -474,9 +494,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-martin/joshua-commanding-the-sun-to-stand-still-1840/thumb.webp",
+    "path": "pictures/john-martin/joshua-commanding-the-sun-to-stand-still-1840/thumb-172a1fa3.webp",
     "w": 500,
-    "h": 377
+    "h": 377,
+    "bytes": 13674
    },
    "title": "Joshua Commanding the Sun to Stand Still",
    "year": "c. 1840"
@@ -498,9 +519,10 @@
    "title": "Arthur and Aegle in the Happy Valley",
    "year": "1849",
    "thumb": {
-    "path": "john-martin/arthur-and-aegle-in-the-happy-valley/thumb.webp",
+    "path": "pictures/john-martin/arthur-and-aegle-in-the-happy-valley/thumb-cd82c30c.webp",
     "w": 500,
-    "h": 333
+    "h": 333,
+    "bytes": 26500
    }
   },
   "adams-first-sight-of-eve": {
@@ -520,9 +542,10 @@
    "title": "Adam's First Sight of Eve",
    "year": "1812",
    "thumb": {
-    "path": "john-martin/adams-first-sight-of-eve/thumb.webp",
+    "path": "pictures/john-martin/adams-first-sight-of-eve/thumb-c204ae95.webp",
     "w": 500,
-    "h": 339
+    "h": 339,
+    "bytes": 23480
    }
   },
   "clytie": {
@@ -542,9 +565,10 @@
    "title": "Clytie",
    "year": "1814",
    "thumb": {
-    "path": "john-martin/clytie/thumb.webp",
+    "path": "pictures/john-martin/clytie/thumb-da4ceb3d.webp",
     "w": 500,
-    "h": 329
+    "h": 329,
+    "bytes": 19538
    }
   },
   "ruins-of-an-ancient-city": {
@@ -564,9 +588,10 @@
    "title": "Ruins of an Ancient City",
    "year": "c. 1810–20",
    "thumb": {
-    "path": "john-martin/ruins-of-an-ancient-city/thumb.webp",
+    "path": "pictures/john-martin/ruins-of-an-ancient-city/thumb-f8668bea.webp",
     "w": 500,
-    "h": 402
+    "h": 402,
+    "bytes": 17830
    }
   },
   "the-expulsion-of-adam-and-eve-from-paradise": {
@@ -586,9 +611,10 @@
    "title": "The Expulsion of Adam and Eve from Paradise",
    "year": "1823–27",
    "thumb": {
-    "path": "john-martin/the-expulsion-of-adam-and-eve-from-paradise/thumb.webp",
+    "path": "pictures/john-martin/the-expulsion-of-adam-and-eve-from-paradise/thumb-e5bfd5ef.webp",
     "w": 500,
-    "h": 344
+    "h": 344,
+    "bytes": 30896
    }
   },
   "alpheus-and-arethusa": {
@@ -605,9 +631,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-martin/alpheus-and-arethusa/thumb.webp",
+    "path": "pictures/john-martin/alpheus-and-arethusa/thumb-cf41e9eb.webp",
     "w": 500,
-    "h": 327
+    "h": 327,
+    "bytes": 20470
    },
    "title": "Alpheus and Arethusa",
    "year": "1832"
@@ -626,9 +653,10 @@
    "status": "browsing",
    "subject": "biblical/apocalyptic",
    "thumb": {
-    "path": "john-martin/the-repentance-of-nineveh/thumb.webp",
+    "path": "pictures/john-martin/the-repentance-of-nineveh/thumb-fdb44c7f.webp",
     "w": 500,
-    "h": 424
+    "h": 424,
+    "bytes": 20130
    },
    "title": "The Repentance of Nineveh",
    "year": "1840"
@@ -650,9 +678,10 @@
    "title": "Adam and Eve Entertaining the Angel Raphael",
    "year": "1823",
    "thumb": {
-    "path": "john-martin/adam-and-eve-entertaining-the-angel-raphael/thumb.webp",
+    "path": "pictures/john-martin/adam-and-eve-entertaining-the-angel-raphael/thumb-02f0b194.webp",
     "w": 500,
-    "h": 330
+    "h": 330,
+    "bytes": 22778
    }
   },
   "adam-listening-to-the-voice-of-god-the-almighty": {
@@ -672,9 +701,10 @@
    "title": "Adam Listening to the Voice of God the Almighty",
    "year": "c. 1823–27",
    "thumb": {
-    "path": "john-martin/adam-listening-to-the-voice-of-god-the-almighty/thumb.webp",
+    "path": "pictures/john-martin/adam-listening-to-the-voice-of-god-the-almighty/thumb-97bb36a5.webp",
     "w": 500,
-    "h": 342
+    "h": 342,
+    "bytes": 14362
    }
   },
   "fall-of-the-rebel-angels": {
@@ -691,9 +721,10 @@
    "status": "browsing",
    "subject": "literary/mythological",
    "thumb": {
-    "path": "john-martin/fall-of-the-rebel-angels/thumb.webp",
+    "path": "pictures/john-martin/fall-of-the-rebel-angels/thumb-d3fba822.webp",
     "w": 346,
-    "h": 500
+    "h": 500,
+    "bytes": 23510
    },
    "title": "Fall of the Rebel Angels",
    "year": "unknown"
@@ -715,9 +746,10 @@
    "title": "Marcus Curtius",
    "year": "1827",
    "thumb": {
-    "path": "john-martin/marcus-curtius/thumb.webp",
+    "path": "pictures/john-martin/marcus-curtius/thumb-26052892.webp",
     "w": 500,
-    "h": 318
+    "h": 318,
+    "bytes": 26804
    }
   },
   "battle-scene-the-fire-worshippers": {
@@ -737,9 +769,10 @@
    "title": "Battle Scene: The Fire-Worshippers",
    "year": "1837",
    "thumb": {
-    "path": "john-martin/battle-scene-the-fire-worshippers/thumb.webp",
+    "path": "pictures/john-martin/battle-scene-the-fire-worshippers/thumb-233eb045.webp",
     "w": 500,
-    "h": 393
+    "h": 393,
+    "bytes": 47050
    }
   },
   "diogenes-throwing-away-his-cup": {
@@ -756,9 +789,10 @@
    "status": "browsing",
    "subject": "history",
    "thumb": {
-    "path": "john-martin/diogenes-throwing-away-his-cup/thumb.webp",
+    "path": "pictures/john-martin/diogenes-throwing-away-his-cup/thumb-af031bbd.webp",
     "w": 500,
-    "h": 334
+    "h": 334,
+    "bytes": 54894
    },
    "title": "Diogenes Throwing Away His Cup",
    "year": "1833"
@@ -780,9 +814,10 @@
    "title": "Alexander and Diogenes",
    "year": "unknown",
    "thumb": {
-    "path": "john-martin/alexander-and-diogenes/thumb.webp",
+    "path": "pictures/john-martin/alexander-and-diogenes/thumb-d708d035.webp",
     "w": 500,
-    "h": 322
+    "h": 322,
+    "bytes": 25472
    }
   },
   "jonah-preaching-before-nineveh": {
@@ -802,9 +837,10 @@
    "title": "Jonah Preaching before Nineveh",
    "year": "c. 1840",
    "thumb": {
-    "path": "john-martin/jonah-preaching-before-nineveh/thumb.webp",
+    "path": "pictures/john-martin/jonah-preaching-before-nineveh/thumb-7973344e.webp",
     "w": 500,
-    "h": 366
+    "h": 366,
+    "bytes": 32936
    }
   },
   "edwin-and-angelina": {
@@ -824,9 +860,10 @@
    "title": "Edwin and Angelina",
    "year": "1816",
    "thumb": {
-    "path": "john-martin/edwin-and-angelina/thumb.webp",
+    "path": "pictures/john-martin/edwin-and-angelina/thumb-61ad6c47.webp",
     "w": 500,
-    "h": 329
+    "h": 329,
+    "bytes": 31904
    }
   },
   "an-arcadian-landscape": {
@@ -843,9 +880,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-martin/an-arcadian-landscape/thumb.webp",
+    "path": "pictures/john-martin/an-arcadian-landscape/thumb-d91e4ecd.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 23464
    },
    "title": "An Arcadian Landscape",
    "year": "c. 1810–14"
@@ -867,9 +905,10 @@
    "title": "Landscape Composition",
    "year": "1823",
    "thumb": {
-    "path": "john-martin/landscape-composition/thumb.webp",
+    "path": "pictures/john-martin/landscape-composition/thumb-47e1e1b2.webp",
     "w": 500,
-    "h": 313
+    "h": 313,
+    "bytes": 29514
    }
   },
   "view-of-the-river-wye-looking-towards-chepstow-castle": {
@@ -889,9 +928,10 @@
    "title": "View of the River Wye Looking Towards Chepstow Castle",
    "year": "1844",
    "thumb": {
-    "path": "john-martin/view-of-the-river-wye-looking-towards-chepstow-castle/thumb.webp",
+    "path": "pictures/john-martin/view-of-the-river-wye-looking-towards-chepstow-castle/thumb-28b82551.webp",
     "w": 500,
-    "h": 210
+    "h": 210,
+    "bytes": 15942
    }
   },
   "the-isle-of-man": {
@@ -911,9 +951,10 @@
    "title": "The Isle of Man",
    "year": "1848–54",
    "thumb": {
-    "path": "john-martin/the-isle-of-man/thumb.webp",
+    "path": "pictures/john-martin/the-isle-of-man/thumb-81c24649.webp",
     "w": 500,
-    "h": 323
+    "h": 323,
+    "bytes": 24582
    }
   },
   "distant-view-of-london": {
@@ -933,9 +974,10 @@
    "title": "Distant View of London",
    "year": "1815",
    "thumb": {
-    "path": "john-martin/distant-view-of-london/thumb.webp",
+    "path": "pictures/john-martin/distant-view-of-london/thumb-3f0a1519.webp",
     "w": 500,
-    "h": 296
+    "h": 296,
+    "bytes": 24012
    }
   },
   "kensington-gardens-1815-b1993-30-21": {
@@ -952,9 +994,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-martin/kensington-gardens-1815-b1993-30-21/thumb.webp",
+    "path": "pictures/john-martin/kensington-gardens-1815-b1993-30-21/thumb-39713ee5.webp",
     "w": 500,
-    "h": 327
+    "h": 327,
+    "bytes": 22260
    },
    "title": "Kensington Gardens",
    "year": "1815"
@@ -973,9 +1016,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-martin/kensington-gardens-1815-b1993-30-22/thumb.webp",
+    "path": "pictures/john-martin/kensington-gardens-1815-b1993-30-22/thumb-58a74885.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 19688
    },
    "title": "Kensington Gardens",
    "year": "1815"
@@ -997,9 +1041,10 @@
    "title": "Solitude",
    "year": "1843",
    "thumb": {
-    "path": "john-martin/solitude/thumb.webp",
+    "path": "pictures/john-martin/solitude/thumb-fc3d7f72.webp",
     "w": 500,
-    "h": 275
+    "h": 275,
+    "bytes": 14900
    }
   },
   "view-of-the-entrance-of-carisbrooke-castle-isle-of-wight": {
@@ -1019,9 +1064,10 @@
    "title": "View of the Entrance of Carisbrooke Castle, Isle of Wight",
    "year": "1815",
    "thumb": {
-    "path": "john-martin/view-of-the-entrance-of-carisbrooke-castle-isle-of-wight/thumb.webp",
+    "path": "pictures/john-martin/view-of-the-entrance-of-carisbrooke-castle-isle-of-wight/thumb-09a0ac8b.webp",
     "w": 500,
-    "h": 327
+    "h": 327,
+    "bytes": 34344
    }
   },
   "twilight-in-the-woodlands": {
@@ -1041,9 +1087,10 @@
    "title": "Twilight in the Woodlands",
    "year": "1850",
    "thumb": {
-    "path": "john-martin/twilight-in-the-woodlands/thumb.webp",
+    "path": "pictures/john-martin/twilight-in-the-woodlands/thumb-dd8b8f7a.webp",
     "w": 500,
-    "h": 246
+    "h": 246,
+    "bytes": 19864
    }
   },
   "landscape-view-in-richmond-park": {
@@ -1063,9 +1110,10 @@
    "title": "Landscape: View in Richmond Park",
    "year": "1850",
    "thumb": {
-    "path": "john-martin/landscape-view-in-richmond-park/thumb.webp",
+    "path": "pictures/john-martin/landscape-view-in-richmond-park/thumb-08b706bd.webp",
     "w": 500,
-    "h": 276
+    "h": 276,
+    "bytes": 33204
    }
   },
   "mountain-landscape-with-rocks": {
@@ -1085,9 +1133,10 @@
    "title": "Mountain Landscape with Rocks",
    "year": "c. 1851",
    "thumb": {
-    "path": "john-martin/mountain-landscape-with-rocks/thumb.webp",
+    "path": "pictures/john-martin/mountain-landscape-with-rocks/thumb-dcdb7b97.webp",
     "w": 500,
-    "h": 348
+    "h": 348,
+    "bytes": 33496
    }
   },
   "shore-scene-evening": {
@@ -1107,9 +1156,10 @@
    "title": "Shore Scene, Evening",
    "year": "early 19th century",
    "thumb": {
-    "path": "john-martin/shore-scene-evening/thumb.webp",
+    "path": "pictures/john-martin/shore-scene-evening/thumb-a3678e3b.webp",
     "w": 500,
-    "h": 358
+    "h": 358,
+    "bytes": 32420
    }
   },
   "italian-landscape": {
@@ -1129,9 +1179,10 @@
    "title": "Italian Landscape",
    "year": "c. 1830–50",
    "thumb": {
-    "path": "john-martin/italian-landscape/thumb.webp",
+    "path": "pictures/john-martin/italian-landscape/thumb-3adca571.webp",
     "w": 500,
-    "h": 356
+    "h": 356,
+    "bytes": 20248
    }
   },
   "landscape-possibly-the-isle-of-wight-or-richmond-hill": {
@@ -1148,9 +1199,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-martin/landscape-possibly-the-isle-of-wight-or-richmond-hill/thumb.webp",
+    "path": "pictures/john-martin/landscape-possibly-the-isle-of-wight-or-richmond-hill/thumb-251fb304.webp",
     "w": 500,
-    "h": 369
+    "h": 369,
+    "bytes": 23802
    },
    "title": "Landscape, Possibly the Isle of Wight or Richmond Hill",
    "year": "1815"
@@ -1169,9 +1221,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-martin/hyde-park/thumb.webp",
+    "path": "pictures/john-martin/hyde-park/thumb-c24ee670.webp",
     "w": 500,
-    "h": 341
+    "h": 341,
+    "bytes": 36374
    },
    "title": "Hyde Park",
    "year": "c. 1815"
@@ -1190,9 +1243,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-martin/kensington-gardens-1815-16/thumb.webp",
+    "path": "pictures/john-martin/kensington-gardens-1815-16/thumb-12ded4b1.webp",
     "w": 500,
-    "h": 331
+    "h": 331,
+    "bytes": 23316
    },
    "title": "Kensington Gardens",
    "year": "1815–16"
@@ -1211,9 +1265,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "john-martin/landscape-with-a-castle/thumb.webp",
+    "path": "pictures/john-martin/landscape-with-a-castle/thumb-720ea2bf.webp",
     "w": 500,
-    "h": 357
+    "h": 357,
+    "bytes": 21944
    },
    "title": "Landscape with a Castle",
    "year": "1815–20"
@@ -1235,9 +1290,10 @@
    "title": "Sadak in Search of the Waters of Oblivion",
    "year": "1812",
    "thumb": {
-    "path": "john-martin/sadak-in-search-of-the-waters-of-oblivion-boston/thumb.webp",
+    "path": "pictures/john-martin/sadak-in-search-of-the-waters-of-oblivion-boston/thumb-4cdd5bd7.webp",
     "w": 330,
-    "h": 403
+    "h": 403,
+    "bytes": 44718
    }
   },
   "sadak-in-search-of-the-waters-of-oblivion-southampton": {
@@ -1257,9 +1313,10 @@
    "title": "Sadak in Search of the Waters of Oblivion",
    "year": "1812",
    "thumb": {
-    "path": "john-martin/sadak-in-search-of-the-waters-of-oblivion-southampton/thumb.webp",
+    "path": "pictures/john-martin/sadak-in-search-of-the-waters-of-oblivion-southampton/thumb-41fefa3b.webp",
     "w": 412,
-    "h": 500
+    "h": 500,
+    "bytes": 19510
    }
   },
   "joshua-commanding-the-sun-to-stand-still-upon-gibeon-1848": {
@@ -1279,9 +1336,10 @@
    "title": "Joshua Commanding the Sun to Stand Still upon Gibeon",
    "year": "1848",
    "thumb": {
-    "path": "john-martin/joshua-commanding-the-sun-to-stand-still-upon-gibeon-1848/thumb.webp",
+    "path": "pictures/john-martin/joshua-commanding-the-sun-to-stand-still-upon-gibeon-1848/thumb-59a8ccb4.webp",
     "w": 500,
-    "h": 311
+    "h": 311,
+    "bytes": 41500
    }
   },
   "joshua-commanding-the-sun-to-stand-still-ashmolean": {
@@ -1301,9 +1359,10 @@
    "title": "Joshua Commanding the Sun to Stand Still",
    "year": "unknown",
    "thumb": {
-    "path": "john-martin/joshua-commanding-the-sun-to-stand-still-ashmolean/thumb.webp",
+    "path": "pictures/john-martin/joshua-commanding-the-sun-to-stand-still-ashmolean/thumb-b2b7e047.webp",
     "w": 500,
-    "h": 415
+    "h": 415,
+    "bytes": 18504
    }
   },
   "the-destruction-of-herculaneum-and-pompeii-tabley": {
@@ -1323,9 +1382,10 @@
    "title": "The Destruction of Herculaneum and Pompeii",
    "year": "unknown",
    "thumb": {
-    "path": "john-martin/the-destruction-of-herculaneum-and-pompeii-tabley/thumb.webp",
+    "path": "pictures/john-martin/the-destruction-of-herculaneum-and-pompeii-tabley/thumb-eacd654c.webp",
     "w": 500,
-    "h": 346
+    "h": 346,
+    "bytes": 26006
    }
   },
   "the-bard-laing": {
@@ -1345,9 +1405,10 @@
    "title": "The Bard",
    "year": "c. 1817",
    "thumb": {
-    "path": "john-martin/the-bard-laing/thumb.webp",
+    "path": "pictures/john-martin/the-bard-laing/thumb-e0c27918.webp",
     "w": 359,
-    "h": 500
+    "h": 500,
+    "bytes": 16796
    }
   },
   "the-destruction-of-sodom-and-gomorrah-scarborough": {
@@ -1367,9 +1428,10 @@
    "title": "The Destruction of Sodom and Gomorrah",
    "year": "unknown",
    "thumb": {
-    "path": "john-martin/the-destruction-of-sodom-and-gomorrah-scarborough/thumb.webp",
+    "path": "pictures/john-martin/the-destruction-of-sodom-and-gomorrah-scarborough/thumb-73229444.webp",
     "w": 500,
-    "h": 326
+    "h": 326,
+    "bytes": 31474
    }
   }
  }

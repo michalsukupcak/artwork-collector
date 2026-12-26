@@ -10,8 +10,8 @@ Each work id is the part between `- ` and ` | `. The pasted request is the go-ah
 
 ## Steps
 1. Find each work in `collection/artists/<artist>.json`. Skip and report any that are missing or already `hidden`. If one is in `gallery`, ask the owner first.
-2. Set `status: "hidden"` and `hiddenAt` (today, ISO). Remove `thumb` and `display`. Keep every other field.
-3. Delete `site/images/<artist>/<work-slug>/`.
+2. Set `status: "hidden"` and `hiddenAt` (today, ISO). Remove `thumb`, `display`, `original` and `lowRes`. Keep every other field.
+3. Leave the picture files alone. Publishing deletes them from the bucket once no record names them.
 4. If a hidden work was the artist's `cover`, set `cover` to the best-ranked work that isn't hidden and has a thumbnail.
 5. Update the artist's row and the totals in `claude/specification.md`. The first hidden works fill screens that were empty: check that the design canvas still matches. Run `python3 scripts/build.py --check`, commit, push to `main`, and check that the publishing run succeeded.
 6. Report how many works were hidden, anything skipped and why, and any cover change.
@@ -19,4 +19,4 @@ Each work id is the part between `- ` and ` | `. The pasted request is the go-ah
 Never delete a work's record, and never hide works that weren't in the request.
 
 ## Un-hiding (only if the owner asks)
-Restore the pictures from git history (`git log --all -- site/images/<artist>/<work-slug>`), put `thumb` (and `display`) back in the record, set `status` to what it was, and remove `hiddenAt`. Then do step 5.
+Find the picture fields in the record's git history and put them back. If the files are gone from the bucket, fetch the picture again from `source`, as in `claude/procedures/add-artwork-to-gallery.md`. Then set `status` to what it was, and remove `hiddenAt`. Then do step 5.

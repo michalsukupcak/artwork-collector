@@ -1,0 +1,7 @@
+{
+  "name": "artwork-collector-infra",
+  "private": true,
+  "devDependencies": {
+    "firebase-tools": "16.0.1"
+  }
+}

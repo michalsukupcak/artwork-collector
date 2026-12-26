@@ -50,9 +50,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/cathedral-in-winter/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/cathedral-in-winter/thumb-a474ffa2.webp",
     "w": 386,
-    "h": 500
+    "h": 500,
+    "bytes": 31324
    },
    "title": "Cathedral in Winter",
    "year": "1821"
@@ -74,9 +75,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/procession-in-the-fog/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/procession-in-the-fog/thumb-42c1e8e2.webp",
     "w": 500,
-    "h": 383
+    "h": 383,
+    "bytes": 17378
    },
    "title": "Procession in the Fog",
    "year": "1828"
@@ -96,9 +98,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/moonlit-night-on-the-gulf-of-salerno/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/moonlit-night-on-the-gulf-of-salerno/thumb-e5fb3004.webp",
     "w": 500,
-    "h": 367
+    "h": 367,
+    "bytes": 20718
    },
    "title": "Moonlit Night on the Gulf of Salerno",
    "year": "1827"
@@ -118,9 +121,10 @@
    "status": "browsing",
    "subject": "nocturne",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/scharfenberg-castle-by-night/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/scharfenberg-castle-by-night/thumb-8acada95.webp",
     "w": 500,
-    "h": 341
+    "h": 341,
+    "bytes": 43276
    },
    "title": "Scharfenberg Castle by Night",
    "year": "1827"
@@ -140,9 +144,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/silent-christmas/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/silent-christmas/thumb-905e886f.webp",
     "w": 412,
-    "h": 500
+    "h": 500,
+    "bytes": 19260
    },
    "title": "Silent Christmas (Meissen in Winter)",
    "year": "between 1832 and 1840"
@@ -162,9 +167,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/colditz-castle/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/colditz-castle/thumb-3b772e40.webp",
     "w": 424,
-    "h": 500
+    "h": 500,
+    "bytes": 38958
    },
    "title": "Colditz Castle",
    "year": "1828"
@@ -184,9 +190,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/hohnstein-castle/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/hohnstein-castle/thumb-6685937c.webp",
     "w": 500,
-    "h": 355
+    "h": 355,
+    "bytes": 37854
    },
    "title": "Hohnstein Castle in Saxon Switzerland",
    "year": "1827"
@@ -208,9 +215,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/meissen-in-winter/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/meissen-in-winter/thumb-513296b3.webp",
     "w": 426,
-    "h": 500
+    "h": 500,
+    "bytes": 25554
    },
    "title": "Meissen in Winter",
    "year": "1854"
@@ -232,9 +240,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/chapel-by-the-lake/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/chapel-by-the-lake/thumb-c4e7161b.webp",
     "w": 500,
-    "h": 340
+    "h": 340,
+    "bytes": 30030
    },
    "title": "Chapel by the Lake",
    "year": "1837"
@@ -253,9 +262,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/villa-deste-in-tivoli/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/villa-deste-in-tivoli/thumb-297a5e65.webp",
     "w": 500,
-    "h": 330
+    "h": 330,
+    "bytes": 27534
    },
    "title": "Villa d'Este in Tivoli",
    "year": "1833"
@@ -275,9 +285,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/view-from-st-afra-towards-meissen-cathedral/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/view-from-st-afra-towards-meissen-cathedral/thumb-84e2811f.webp",
     "w": 402,
-    "h": 500
+    "h": 500,
+    "bytes": 47814
    },
    "title": "View from St Afra towards Meissen Cathedral",
    "year": "c. 1828–29"
@@ -297,9 +308,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/landscape-with-sleeping-girl/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/landscape-with-sleeping-girl/thumb-78c4e690.webp",
     "w": 500,
-    "h": 343
+    "h": 343,
+    "bytes": 46170
    },
    "title": "Landscape with Sleeping Girl",
    "year": "1853"
@@ -319,9 +331,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/view-of-stolpen/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/view-of-stolpen/thumb-a976d815.webp",
     "w": 500,
-    "h": 328
+    "h": 328,
+    "bytes": 23160
    },
    "title": "View of Stolpen",
    "year": "c. 1840"
@@ -341,9 +354,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/the-wetterhorn/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/the-wetterhorn/thumb-c0c0b131.webp",
     "w": 500,
-    "h": 380
+    "h": 380,
+    "bytes": 34856
    },
    "title": "The Wetterhorn",
    "year": "1829"
@@ -363,9 +377,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/thunderstorm-near-the-village-of-kaditz/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/thunderstorm-near-the-village-of-kaditz/thumb-b843562f.webp",
     "w": 500,
-    "h": 348
+    "h": 348,
+    "bytes": 38398
    },
    "title": "Thunderstorm near the Village of Kaditz",
    "year": "1838"
@@ -387,9 +402,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/the-greifensteine/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/the-greifensteine/thumb-d310691c.webp",
     "w": 500,
-    "h": 345
+    "h": 345,
+    "bytes": 23960
    },
    "title": "The Greifensteine in the Saxon Ore Mountains",
    "year": "1840"
@@ -409,9 +425,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/miners-at-prayer/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/miners-at-prayer/thumb-ccaff022.webp",
     "w": 500,
-    "h": 350
+    "h": 350,
+    "bytes": 23130
    },
    "title": "Ore Mountains Landscape with Miners at Prayer",
    "year": "1826"
@@ -431,9 +448,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/forest-interior/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/forest-interior/thumb-9daef92b.webp",
     "w": 500,
-    "h": 412
+    "h": 412,
+    "bytes": 69366
    },
    "title": "Forest Interior",
    "year": "1821–22"
@@ -453,9 +471,10 @@
    "status": "browsing",
    "subject": "winter",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/mountain-chapel-in-winter/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/mountain-chapel-in-winter/thumb-23186695.webp",
     "w": 500,
-    "h": 353
+    "h": 353,
+    "bytes": 25646
    },
    "title": "Mountain Chapel in Winter",
    "year": "1842"
@@ -475,9 +494,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/the-watermill/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/the-watermill/thumb-5f06e8c8.webp",
     "w": 500,
-    "h": 355
+    "h": 355,
+    "bytes": 37506
    },
    "title": "The Watermill",
    "year": "1844"
@@ -497,9 +517,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/mountainous-landscape-with-trees-and-a-chapel/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/mountainous-landscape-with-trees-and-a-chapel/thumb-a37fff3c.webp",
     "w": 500,
-    "h": 356
+    "h": 356,
+    "bytes": 52940
    },
    "title": "Mountainous Landscape with Trees and a Chapel",
    "year": "1842"
@@ -521,9 +542,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/naudersberg-castle-in-tyrol/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/naudersberg-castle-in-tyrol/thumb-cdc1c963.webp",
     "w": 500,
-    "h": 379
+    "h": 379,
+    "bytes": 40706
    },
    "title": "Naudersberg Castle in Tyrol",
    "year": "1828"
@@ -543,9 +565,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/landscape-near-maxen/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/landscape-near-maxen/thumb-22a0d09a.webp",
     "w": 500,
-    "h": 367
+    "h": 367,
+    "bytes": 24924
    },
    "title": "Landscape near Maxen",
    "year": "1838"
@@ -565,9 +588,10 @@
    "status": "browsing",
    "subject": "mountain",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/tyrolean-landscape-with-naudersberg-castle/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/tyrolean-landscape-with-naudersberg-castle/thumb-fe028450.webp",
     "w": 500,
-    "h": 343
+    "h": 343,
+    "bytes": 42306
    },
    "title": "Tyrolean Landscape with Naudersberg Castle",
    "year": "1847"
@@ -587,9 +611,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/the-mill-in-the-eichtal/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/the-mill-in-the-eichtal/thumb-9ae9054c.webp",
     "w": 500,
-    "h": 352
+    "h": 352,
+    "bytes": 40932
    },
    "title": "The Mill in the Eichtal",
    "year": "1839"
@@ -609,9 +634,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/the-ruins-of-kamaik-in-bohemia/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/the-ruins-of-kamaik-in-bohemia/thumb-50189430.webp",
     "w": 500,
-    "h": 335
+    "h": 335,
+    "bytes": 27854
    },
    "title": "The Ruins of Kamaik in Bohemia",
    "year": "c. 1852"
@@ -631,9 +657,10 @@
    "status": "browsing",
    "subject": "architecture",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/the-entrance-to-scharfenberg-castle/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/the-entrance-to-scharfenberg-castle/thumb-82f1d5fb.webp",
     "w": 500,
-    "h": 393
+    "h": 393,
+    "bytes": 23292
    },
    "title": "The Entrance to Scharfenberg Castle",
    "year": "unknown"
@@ -653,9 +680,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/the-bastei-bridge-in-saxon-switzerland/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/the-bastei-bridge-in-saxon-switzerland/thumb-5487434c.webp",
     "w": 329,
-    "h": 500
+    "h": 500,
+    "bytes": 34372
    },
    "title": "The Bastei Bridge in Saxon Switzerland",
    "year": "unknown"
@@ -677,9 +705,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "ernst-ferdinand-oehme/the-gulf-of-naples/thumb.webp",
+    "path": "pictures/ernst-ferdinand-oehme/the-gulf-of-naples/thumb-33f44e7f.webp",
     "w": 500,
-    "h": 363
+    "h": 363,
+    "bytes": 29314
    },
    "title": "The Gulf of Naples",
    "year": "unknown"

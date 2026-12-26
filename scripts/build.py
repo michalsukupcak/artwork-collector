@@ -1,9 +1,11 @@
 #!/usr/bin/env python3
-"""Check collection/ and build the site into _site/.
+"""Check collection/, and build the site into _site/ and the collection into _data/collection.json.
 
-Usage: python3 scripts/build.py [--check | --add-addresses]
+Usage: python3 scripts/build.py [--check | --add-addresses | --preview]
 --check only validates. --add-addresses first lists new artists and works in
-collection/addresses.txt; it never takes one off. Uses the standard library only.
+collection/addresses.txt; it never takes one off. --preview builds a site that reads
+the collection from this computer instead of the published one. Pictures always come
+from the bucket. Uses the standard library only.
 """
 import base64
 import hashlib
@@ -12,18 +14,22 @@ import re
 import shutil
 import sys
 from pathlib import Path
+from urllib.parse import quote
 
 ROOT = Path(__file__).resolve().parent.parent
-SITE, OUT = ROOT / "site", ROOT / "_site"
+SITE, OUT, DATA = ROOT / "site", ROOT / "_site", ROOT / "_data"
+BUCKET = "artwork-collector.firebasestorage.app"
+FILES = f"https://firebasestorage.googleapis.com/v0/b/{BUCKET}/o/"
+COLLECTION = "v1/collection.json"  # a change that would break an app in use goes to v2/
 SLUG = re.compile(r"[a-z0-9]+(-[a-z0-9]+)*")
 HTTPS = re.compile(r"https://[^\s\"'<>]+", re.I)  # the app drops any other link
 OPEN_LICENCE = re.compile(r"Public domain|CC0|CC BY(-SA)? \d\.\d")
 ONE_YEAR = re.compile(r"(?:c\. )?(\d{4})")
-MAX_SITE_BYTES = 1_000_000_000  # GitHub Pages allows 1 GB
+PICTURE = re.compile(r"pictures/([a-z0-9-]+/[a-z0-9-]+)/(thumb|display|original)-([0-9a-f]{8})\.(webp|jpg|png)")
+BOX = {"thumb": 800, "display": 2560}  # px, both sides
 
 
-def webp_size(path):
-    b = path.read_bytes()[:30]
+def webp_size(b):
     if b[:4] != b"RIFF" or b[8:12] != b"WEBP":
         return None
     kind = b[12:16]
@@ -75,7 +81,7 @@ def check_artist(aid, artist, works):
     return errors
 
 
-def check_work(wid, w, artist, subjects, images):
+def check_work(wid, w, artist, subjects):
     errors = []
     if not SLUG.fullmatch(wid.split("/")[1]):
         errors.append(f"{wid}: bad work slug")
@@ -115,7 +121,9 @@ def check_work(wid, w, artist, subjects, images):
         errors.append(f"{wid}: in Gallery without a display picture")
     if status != "hidden" and may_publish and not w.get("thumb"):
         errors.append(f"{wid}: its thumbnail is gone from the record")
-    for kind in ("thumb", "display"):
+    if w.get("lowRes", True) is not True:
+        errors.append(f"{wid}: lowRes is either true or left out")
+    for kind in ("thumb", "display", "original"):
         pic = w.get(kind)
         if not pic:
             continue
@@ -123,14 +131,42 @@ def check_work(wid, w, artist, subjects, images):
             errors.append(f"{wid}: hidden but still has {kind}")
         if not licence or not may_publish:
             errors.append(f"{wid}: has {kind} but its licence isn't confirmed or approved by the owner")
-        if pic.get("path") != f"{wid}/{kind}.webp":
-            errors.append(f"{wid}: {kind} path should be {wid}/{kind}.webp")
+        elif kind != "thumb" and not OPEN_LICENCE.fullmatch(licence):
+            errors.append(f"{wid}: has {kind}, but the owner approved only its thumbnail")
+        if kind == "original" and status != "gallery":
+            errors.append(f"{wid}: has original but isn't in Gallery")
+        name = PICTURE.fullmatch(str(pic.get("path")))
+        if not name or name[1] != wid or name[2] != kind or (kind in BOX and name[4] != "webp"):
+            errors.append(f"{wid}: bad {kind} path {pic.get('path')!r}")
+        if any(type(pic.get(key)) is not int or pic[key] < 1 for key in ("w", "h", "bytes")):
+            errors.append(f"{wid}: {kind} needs w, h and bytes")
+        elif max(pic["w"], pic["h"]) > BOX.get(kind, 10**6):
+            errors.append(f"{wid}: {kind} is larger than {BOX[kind]} px")
+    return errors
+
+
+def pictures_of(artists):
+    """Every picture that a record names, by its path."""
+    return {w[kind]["path"]: w[kind] for a in artists for w in a["works"].values()
+            for kind in ("thumb", "display", "original") if w.get(kind, {}).get("path")}
+
+
+def check_pictures(root, artists):
+    """Pictures wait in pictures/ until they are uploaded. Their names must match their content."""
+    errors, named = [], pictures_of(artists)
+    for file in sorted(f for f in (root / "pictures").rglob("*") if f.is_file()):
+        path = file.relative_to(root).as_posix()
+        name, content = PICTURE.fullmatch(path), file.read_bytes()
+        if not name:
+            errors.append(f"{path}: bad picture name")
             continue
-        file = images / pic["path"]
-        if not file.is_file():
-            errors.append(f"{wid}: {kind} file is missing")
-        elif webp_size(file) != (pic.get("w"), pic.get("h")):
-            errors.append(f"{wid}: {kind} is {webp_size(file)}, the record says {pic.get('w')}x{pic.get('h')}")
+        if hashlib.sha256(content).hexdigest()[:8] != name[3]:
+            errors.append(f"{path}: the name doesn't match the picture")
+        pic = named.get(path)
+        if pic and pic.get("bytes") != len(content):
+            errors.append(f"{path}: is {len(content)} bytes, the record says {pic.get('bytes')}")
+        if pic and name[4] == "webp" and webp_size(content) != (pic.get("w"), pic.get("h")):
+            errors.append(f"{path}: is {webp_size(content)}, the record says {pic.get('w')}x{pic.get('h')}")
     return errors
 
 
@@ -148,8 +184,7 @@ def check_addresses(root, artists):
 
 
 def load(root=ROOT):
-    errors, artists, used = [], [], set()
-    images = root / "site" / "images"
+    errors, artists = [], []
     settings = json.loads((root / "collection" / "settings.json").read_text("utf-8"))
     for path in sorted((root / "collection" / "artists").glob("*.json")):
         aid = path.stem
@@ -161,12 +196,8 @@ def load(root=ROOT):
         artist, works = doc["artist"], doc["works"]
         errors += check_artist(aid, artist, works)
         for slug, w in works.items():
-            errors += check_work(f"{aid}/{slug}", w, artist, settings["subjects"], images)
-            used |= {images / w[kind]["path"] for kind in ("thumb", "display") if w.get(kind, {}).get("path")}
+            errors += check_work(f"{aid}/{slug}", w, artist, settings["subjects"])
         artists.append({"id": aid, "artist": artist, "works": works})
-    for file in images.rglob("*"):
-        if file.is_file() and file not in used:
-            errors.append(f"{file.relative_to(root)}: no record uses this picture")
     return {"settings": settings, "artists": artists}, errors
 
 
@@ -176,6 +207,12 @@ def add_addresses(root, artists):
     new = addresses_of(artists) - listed
     path.write_text("\n".join(sorted(listed | new)) + "\n", "utf-8")
     print(f"{len(new)} new addresses listed")
+
+
+def fill_in(text, preview):
+    """Put the addresses of the bucket into the page and the service worker."""
+    collection = "data/collection.json" if preview else FILES + quote(COLLECTION, safe="") + "?alt=media"
+    return text.replace("%FILES%", FILES).replace("%COLLECTION%", collection)
 
 
 def allow_script(html):
@@ -191,24 +228,25 @@ def main():
     data, errors = load()
     if "--add-addresses" in sys.argv:
         add_addresses(ROOT, data["artists"])
-    errors += check_addresses(ROOT, data["artists"])
+    errors += check_addresses(ROOT, data["artists"]) + check_pictures(ROOT, data["artists"])
     works = sum(len(a["works"]) for a in data["artists"])
     print(f"{len(data['artists'])} artists, {works} works")
     if errors:
         sys.exit("\n".join(errors))
-    if len(sys.argv) > 1:
+    preview = "--preview" in sys.argv
+    if len(sys.argv) > 1 and not preview:
         return
+    DATA.mkdir(exist_ok=True)
+    collection = DATA / "collection.json"
+    collection.write_text(json.dumps(data, ensure_ascii=False, separators=(",", ":")), "utf-8")
     shutil.rmtree(OUT, ignore_errors=True)
     shutil.copytree(SITE, OUT)
-    page = OUT / "index.html"
-    page.write_text(allow_script(page.read_text("utf-8")), "utf-8")
-    (OUT / "data").mkdir()
-    (OUT / "data" / "collection.json").write_text(
-        json.dumps(data, ensure_ascii=False, separators=(",", ":")), "utf-8")
-    size = sum(f.stat().st_size for f in OUT.rglob("*") if f.is_file())
-    print(f"_site is {size / 1e6:.1f} MB")
-    if size > MAX_SITE_BYTES:
-        sys.exit("The site is over the 1 GB limit of GitHub Pages")
+    page, worker = OUT / "index.html", OUT / "sw.js"
+    page.write_text(allow_script(fill_in(page.read_text("utf-8"), preview)), "utf-8")
+    worker.write_text(fill_in(worker.read_text("utf-8"), preview), "utf-8")
+    if preview:
+        (OUT / "data").mkdir()
+        shutil.copy(collection, OUT / "data")
 
 
 if __name__ == "__main__":

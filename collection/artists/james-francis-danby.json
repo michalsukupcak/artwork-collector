@@ -48,9 +48,10 @@
    "title": "The Houses of Parliament from the River",
    "year": "1864",
    "thumb": {
-    "path": "james-francis-danby/the-houses-of-parliament-from-the-river/thumb.webp",
+    "path": "pictures/james-francis-danby/the-houses-of-parliament-from-the-river/thumb-326c77cb.webp",
     "w": 500,
-    "h": 295
+    "h": 295,
+    "bytes": 7500
    }
   },
   "view-of-westminster-bridge-and-the-houses-of-parliament-with-a-hay-barge": {
@@ -67,9 +68,10 @@
    "status": "browsing",
    "subject": "city view",
    "thumb": {
-    "path": "james-francis-danby/view-of-westminster-bridge-and-the-houses-of-parliament-with-a-hay-barge/thumb.webp",
+    "path": "pictures/james-francis-danby/view-of-westminster-bridge-and-the-houses-of-parliament-with-a-hay-barge/thumb-8260a38e.webp",
     "w": 500,
-    "h": 327
+    "h": 327,
+    "bytes": 29710
    },
    "title": "View of Westminster Bridge and the Houses of Parliament with a Hay Barge",
    "year": "1859"
@@ -88,9 +90,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "james-francis-danby/shipwreck-at-sunset/thumb.webp",
+    "path": "pictures/james-francis-danby/shipwreck-at-sunset/thumb-4ff2c669.webp",
     "w": 500,
-    "h": 305
+    "h": 305,
+    "bytes": 20296
    },
    "title": "Shipwreck at Sunset",
    "year": "1856"
@@ -109,9 +112,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "james-francis-danby/port-of-london-greenwich-palace/thumb.webp",
+    "path": "pictures/james-francis-danby/port-of-london-greenwich-palace/thumb-59d80700.webp",
     "w": 500,
-    "h": 329
+    "h": 329,
+    "bytes": 26756
    },
    "title": "Port of London: Greenwich Palace",
    "year": "1871"
@@ -133,9 +137,10 @@
    "title": "The Last Gleam of Sunset",
    "year": "unknown",
    "thumb": {
-    "path": "james-francis-danby/the-last-gleam-of-sunset/thumb.webp",
+    "path": "pictures/james-francis-danby/the-last-gleam-of-sunset/thumb-4e208d65.webp",
     "w": 500,
-    "h": 373
+    "h": 373,
+    "bytes": 19902
    }
   },
   "castle-of-chillon-lake-geneva": {
@@ -152,9 +157,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "james-francis-danby/castle-of-chillon-lake-geneva/thumb.webp",
+    "path": "pictures/james-francis-danby/castle-of-chillon-lake-geneva/thumb-11fdba36.webp",
     "w": 500,
-    "h": 308
+    "h": 308,
+    "bytes": 17532
    },
    "title": "Castle of Chillon, Lake Geneva",
    "year": "1857"
@@ -173,9 +179,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "james-francis-danby/caernarvon-castle-at-sunset/thumb.webp",
+    "path": "pictures/james-francis-danby/caernarvon-castle-at-sunset/thumb-16862bdd.webp",
     "w": 500,
-    "h": 332
+    "h": 332,
+    "bytes": 16430
    },
    "title": "Caernarvon Castle at Sunset",
    "year": "1855"
@@ -194,9 +201,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "james-francis-danby/the-thames-at-sunset/thumb.webp",
+    "path": "pictures/james-francis-danby/the-thames-at-sunset/thumb-5e046525.webp",
     "w": 500,
-    "h": 320
+    "h": 320,
+    "bytes": 16322
    },
    "title": "The Thames at Sunset",
    "year": "1869"
@@ -218,9 +226,10 @@
    "title": "Sunset at Greenwich",
    "year": "1867",
    "thumb": {
-    "path": "james-francis-danby/sunset-at-greenwich/thumb.webp",
+    "path": "pictures/james-francis-danby/sunset-at-greenwich/thumb-d820a80e.webp",
     "w": 500,
-    "h": 316
+    "h": 316,
+    "bytes": 14690
    }
   },
   "sunset-behind-elizabeth-castle-jersey": {
@@ -240,9 +249,10 @@
    "title": "Sunset behind Elizabeth Castle, Jersey",
    "year": "1867",
    "thumb": {
-    "path": "james-francis-danby/sunset-behind-elizabeth-castle-jersey/thumb.webp",
+    "path": "pictures/james-francis-danby/sunset-behind-elizabeth-castle-jersey/thumb-bfb82763.webp",
     "w": 500,
-    "h": 281
+    "h": 281,
+    "bytes": 17296
    }
   },
   "boatmen-along-the-aegean-coast-at-sunset": {
@@ -259,9 +269,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "james-francis-danby/boatmen-along-the-aegean-coast-at-sunset/thumb.webp",
+    "path": "pictures/james-francis-danby/boatmen-along-the-aegean-coast-at-sunset/thumb-218dd0a3.webp",
     "w": 500,
-    "h": 292
+    "h": 292,
+    "bytes": 9836
    },
    "title": "Boatmen along the Aegean Coast at Sunset",
    "year": "1868"
@@ -283,9 +294,10 @@
    "title": "A Boat and Breakwater by the Seashore at Sunset",
    "year": "1871",
    "thumb": {
-    "path": "james-francis-danby/a-boat-and-breakwater-by-the-seashore-at-sunset/thumb.webp",
+    "path": "pictures/james-francis-danby/a-boat-and-breakwater-by-the-seashore-at-sunset/thumb-5b2298a7.webp",
     "w": 500,
-    "h": 303
+    "h": 303,
+    "bytes": 19686
    }
   },
   "ship-on-fire": {
@@ -305,9 +317,10 @@
    "title": "Ship on Fire",
    "year": "1873",
    "thumb": {
-    "path": "james-francis-danby/ship-on-fire/thumb.webp",
+    "path": "pictures/james-francis-danby/ship-on-fire/thumb-32707b8c.webp",
     "w": 500,
-    "h": 299
+    "h": 299,
+    "bytes": 13440
    }
   },
   "loch-fyne-with-inveraray-castle": {
@@ -324,9 +337,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "james-francis-danby/loch-fyne-with-inveraray-castle/thumb.webp",
+    "path": "pictures/james-francis-danby/loch-fyne-with-inveraray-castle/thumb-33e3d934.webp",
     "w": 500,
-    "h": 310
+    "h": 310,
+    "bytes": 22068
    },
    "title": "Loch Fyne with Inverary Castle from the South West",
    "year": "1852"
@@ -345,9 +359,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "james-francis-danby/east-cliff-hastings/thumb.webp",
+    "path": "pictures/james-francis-danby/east-cliff-hastings/thumb-37313161.webp",
     "w": 500,
-    "h": 293
+    "h": 293,
+    "bytes": 19184
    },
    "title": "East Cliff, Hastings",
    "year": "1845"
@@ -369,9 +384,10 @@
    "title": "Sunset after the Storm",
    "year": "1869",
    "thumb": {
-    "path": "james-francis-danby/sunset-after-the-storm/thumb.webp",
+    "path": "pictures/james-francis-danby/sunset-after-the-storm/thumb-9f38525a.webp",
     "w": 500,
-    "h": 293
+    "h": 293,
+    "bytes": 11682
    }
   },
   "southend-beach": {
@@ -388,9 +404,10 @@
    "status": "browsing",
    "subject": "marine",
    "thumb": {
-    "path": "james-francis-danby/southend-beach/thumb.webp",
+    "path": "pictures/james-francis-danby/southend-beach/thumb-8017baef.webp",
     "w": 500,
-    "h": 322
+    "h": 322,
+    "bytes": 21992
    },
    "title": "Southend Beach",
    "year": "1865"
@@ -409,9 +426,10 @@
    "status": "browsing",
    "subject": "history",
    "thumb": {
-    "path": "james-francis-danby/action-between-bonne-citoyenne-and-la-furieuse/thumb.webp",
+    "path": "pictures/james-francis-danby/action-between-bonne-citoyenne-and-la-furieuse/thumb-e155d630.webp",
     "w": 500,
-    "h": 318
+    "h": 318,
+    "bytes": 21034
    },
    "title": "Action between HM Sloop 'Bonne Citoyenne' and the French Frigate 'La Furieuse'",
    "year": "unknown"
@@ -430,9 +448,10 @@
    "status": "browsing",
    "subject": "history",
    "thumb": {
-    "path": "james-francis-danby/bonne-citoyenne-taking-la-furieuse-in-tow/thumb.webp",
+    "path": "pictures/james-francis-danby/bonne-citoyenne-taking-la-furieuse-in-tow/thumb-9db0cd3b.webp",
     "w": 500,
-    "h": 282
+    "h": 282,
+    "bytes": 15590
    },
    "title": "HM Sloop 'Bonne Citoyenne' Taking the French Frigate 'La Furieuse' in Tow",
    "year": "unknown"
@@ -451,9 +470,10 @@
    "status": "browsing",
    "subject": "landscape",
    "thumb": {
-    "path": "james-francis-danby/landscape-1862/thumb.webp",
+    "path": "pictures/james-francis-danby/landscape-1862/thumb-ff640963.webp",
     "w": 500,
-    "h": 289
+    "h": 289,
+    "bytes": 23768
    },
    "title": "Landscape",
    "year": "1862"
@@ -475,9 +495,10 @@
    "title": "Isle of Arran",
    "year": "unknown",
    "thumb": {
-    "path": "james-francis-danby/isle-of-arran/thumb.webp",
+    "path": "pictures/james-francis-danby/isle-of-arran/thumb-c5c56250.webp",
     "w": 500,
-    "h": 351
+    "h": 351,
+    "bytes": 24884
    }
   },
   "lake-scene": {
@@ -497,9 +518,10 @@
    "title": "Lake Scene",
    "year": "unknown",
    "thumb": {
-    "path": "james-francis-danby/lake-scene/thumb.webp",
+    "path": "pictures/james-francis-danby/lake-scene/thumb-649989c2.webp",
     "w": 500,
-    "h": 305
+    "h": 305,
+    "bytes": 14694
    }
   },
   "dinas-braun-neath": {
@@ -519,9 +541,10 @@
    "title": "Dinas Braun, Neath",
    "year": "c. 1840",
    "thumb": {
-    "path": "james-francis-danby/dinas-braun-neath/thumb.webp",
+    "path": "pictures/james-francis-danby/dinas-braun-neath/thumb-9caa5354.webp",
     "w": 500,
-    "h": 406
+    "h": 406,
+    "bytes": 19838
    }
   }
  }
