@@ -2,6 +2,18 @@
 
 Important decisions and why they were made, newest first. Old ones are never edited, only marked as replaced. "The owner's choice" means that the owner was asked, and the reason doesn't matter for later work.
 
+## 2026-12-26: The Android app's package name is `sk.sukupcak.artworkcollector`
+
+- **Why:** The owner chose it. It can never change, because phones would treat a renamed app as a different one.
+- **Rejected:** `io.github.michalsukupcak.artworkcollector`, the name of the first Android app.
+- **Status:** valid
+
+## 2026-12-26: The Android app is native and behaves like an Android app
+
+- **Why:** The owner wants it beside the web app, but copying the web app's animations went badly the first time. It uses Material 3 components and Android's usual navigation and motion, and keeps only the colors, font and icon. An artist's timeline is a list by decade, because dots on a chart are too small for a finger. The owner approved all 60 screens.
+- **Rejected:** Frosted glass, the glow from the painting, shapes that change, cards that grow into pages, and extras from the web app. A web page inside an app.
+- **Status:** valid
+
 ## 2026-12-26: The apps read the collection and its pictures from a Firebase bucket
 
 - **Why:** The owner wants high quality pictures and an Android app beside the web app, and storage is no longer a limit. Both apps stay read-only. The web app moves to Firebase Hosting and the repository becomes private. The GitHub Pages site stays until the owner can use the new one.
@@ -60,7 +72,7 @@ Important decisions and why they were made, newest first. Old ones are never edi
 
 - **Why:** The owner's choice. The owner tried a web-based and a native Android app, then had everything made for them deleted the same day. The site can be added to a phone's home screen.
 - **Rejected:** Both Android versions.
-- **Status:** replaced on 2026-12-26 by "The apps read the collection and its pictures from a Firebase bucket"
+- **Status:** replaced on 2026-12-26 by "The Android app is native and behaves like an Android app"
 
 ## 2026-12-22: 79 thumbnails without a confirmed open licence are published
 

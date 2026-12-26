@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <string name="app_name">Artwork Collector</string>
+
+    <string name="artists">Artists</string>
+    <string name="gallery">Gallery</string>
+    <string name="timeline">Timeline</string>
+    <string name="browsing">Browsing</string>
+    <string name="hidden">Hidden</string>
+    <string name="paintings">Paintings</string>
+
+    <string name="back">Back</string>
+    <string name="sort">Sort</string>
+    <string name="sort_now">Sort by, now %1$s</string>
+    <string name="try_again">Try again</string>
+    <string name="details">Details</string>
+    <string name="select">Select</string>
+    <string name="is_selected">Selected</string>
+    <string name="stop_choosing">Stop choosing</string>
+    <string name="clear">Clear</string>
+    <string name="all">All</string>
+
+    <string name="loading">Loading the collection</string>
+    <string name="load_failed">Could not load the collection</string>
+    <string name="load_failed_hint">Check your connection. Once it has loaded, it also opens offline.</string>
+    <string name="offline">You’re offline. This is the saved collection.</string>
+    <string name="no_artists">No artists yet</string>
+    <string name="no_artists_hint">Ask Claude in chat to add the first artist.</string>
+    <string name="artist_count">%1$d %2$s</string>
+    <string name="order_born">Birth year</string>
+    <string name="order_surname">Surname</string>
+    <string name="order_movement">Movement</string>
+    <string name="order_nationality">Nationality</string>
+    <string name="order_year">Year, oldest first</string>
+    <string name="order_title">Title</string>
+    <string name="order_artist">Artist</string>
+    <string name="unknown_movement">Unknown movement</string>
+    <string name="unknown_nationality">Unknown nationality</string>
+    <plurals name="works">
+        <item quantity="one">%1$d work</item>
+        <item quantity="other">%1$d works</item>
+    </plurals>
+    <string name="in_gallery_count">%1$d in Gallery</string>
+    <string name="no_works">No works yet</string>
+    <string name="no_works_hint">Ask Claude in chat to add paintings by %1$s.</string>
+
+    <string name="search">Search artists and titles</string>
+    <string name="search_hint">Finds artists and paintings, also by their original title.</string>
+    <string name="nothing_found">Nothing found</string>
+    <string name="nothing_found_hint">No artist or painting title matches “%1$s”.</string>
+    <string name="year_unknown">year unknown</string>
+
+    <string name="about">About %1$s</string>
+    <string name="life">Life</string>
+    <string name="style">Style</string>
+    <string name="read_more">Read more</string>
+    <string name="show_on_timeline">Show on the timeline</string>
+    <string name="artist_page">Artist page</string>
+    <string name="tab_count">%1$s %2$d</string>
+    <string name="in_gallery">In Gallery</string>
+    <string name="picture_failed">Picture didn’t load</string>
+    <string name="no_picture">No picture yet</string>
+    <string name="nothing_in_gallery">Nothing in Gallery yet</string>
+    <string name="artist_gallery_hint">Press and hold a painting in Browsing to choose it, then send the request to Claude.</string>
+    <string name="gallery_hint">Open an artist, press and hold the paintings you like, and send the request to Claude.</string>
+    <string name="see_artists">See the artists</string>
+    <string name="nothing_hidden">Nothing hidden</string>
+    <string name="nothing_hidden_hint">Paintings you ask Claude to hide are listed here, without their pictures.</string>
+    <string name="original_image">Original image</string>
+    <string name="source_page">Source page</string>
+
+    <!-- “selected” stays the same for every number. -->
+    <string name="selected_count" tools:ignore="PluralsCandidate">%1$d selected</string>
+    <string name="move_to_gallery">Move to Gallery</string>
+    <string name="hide">Hide</string>
+    <plurals name="move_title">
+        <item quantity="one">Move %1$d work to Gallery</item>
+        <item quantity="other">Move %1$d works to Gallery</item>
+    </plurals>
+    <plurals name="hide_title">
+        <item quantity="one">Hide %1$d work</item>
+        <item quantity="other">Hide %1$d works</item>
+    </plurals>
+    <string name="move_hint">Send this request to a chat with Claude. The works then get the largest picture that can be found.</string>
+    <string name="hide_hint">Send this request to a chat with Claude. The works then leave Browsing, search and the timeline.</string>
+    <string name="copy">Copy</string>
+    <string name="copied">Copied</string>
+    <string name="share">Share</string>
+
+    <string name="decade">%1$ds</string>
+    <string name="undated">Year unknown</string>
+    <string name="age">age %1$d–%2$d</string>
+    <string name="born">Born %1$d</string>
+    <string name="died">Died %1$d</string>
+
+    <string name="position">%1$d of %2$d</string>
+    <string name="small_picture">small picture</string>
+    <string name="small_picture_hint">This is the largest picture available for now.</string>
+    <string name="loading_picture">Loading the large picture</string>
+    <string name="large_failed">The large picture didn’t load.</string>
+    <string name="check_connection">Check your connection.</string>
+    <string name="no_picture_hint">The details and source are still here.</string>
+    <string name="attribution">Attribution</string>
+    <string name="attributed_to">Attributed to %1$s</string>
+    <string name="subject">Subject</string>
+    <string name="medium">Medium</string>
+    <string name="dimensions">Dimensions</string>
+    <string name="location">Location</string>
+    <string name="source">Source</string>
+    <string name="photo">Photo</string>
+    <string name="photo_credit">%1$s, %2$s, resized</string>
+    <string name="open_original">Open the original</string>
+    <string name="no_app">No app can open this.</string>
+</resources>

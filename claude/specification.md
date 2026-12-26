@@ -124,13 +124,21 @@ All 14 are researched, with dates, nationality and movements checked: 732 works 
 - **Timeline:** the lifespan bar grows into the artist's chart as it opens, and the preview card springs out of its dot.
 - **Motion (added 2026-12-14):** Material 3 Expressive springs throughout. The artist card grows into the artist header, grids glide into their new order when sorted or filtered, selected works and pressed buttons change shape, and the Gallery viewer opens out of the thumbnail and flies back into it. Swiping follows the finger. All motion turns off when the device asks for reduced motion.
 
+## Android app
+A native app beside the web app, for phones and tablets, decided on 2026-12-26. It shows the same collection and is read-only too, with no sign-in yet. The design canvas has all its screens: on "Design - Mobile", in the lower part of "Design - Tablet" and on "Icon". The web app's phone screens are on "Design - Web".
+- **Look:** Lumen's colors, font and icon on standard Material 3 components, dark only. No frosted glass, glow or changing shapes.
+- **Motion:** what Android usually does, never a copy of the web app's. Pages slide in and Back reverses them, tabs fade, sheets slide up, and swiping follows the finger. It follows the phone's setting for turning animations off.
+- **Same as on the web:** the three main pages, search, sorting, subject filters, Browsing, Gallery and Hidden, and the text of the requests.
+- **Different from the web:** works are chosen by pressing and holding one, the request can be shared straight to a chat as well as copied, and an artist's timeline is a list by decade. No keyboard shortcuts, preview cards or legends.
+- **Pictures:** small copies only in grids and lists. A painting opens in its largest copy; for Gallery works the original follows when someone zooms in far enough to need it. A painting with only a small copy says so.
+- **Offline:** it opens with the saved collection, and on Wi-Fi it saves every small copy.
+
 ## Dropped or deferred
 - Favorites: replaced by the Browsing → Gallery flow.
 - Personal notes on works.
 - Themed collections.
 - Uploading from inside the app.
 - Limiting who can change things.
-- An Android app: built and then removed at the owner's request on 2026-12-22. The website can be added to a phone's home screen instead.
 
 ## Working across chats
 Each chat starts with an empty workspace. This repository carries everything between chats: the records and pictures (the source of truth), these docs, and the procedures in `claude/procedures/`. The design canvas is the one part kept elsewhere, with a backup copy in `design/`.
