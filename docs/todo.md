@@ -13,9 +13,10 @@ Finished and dropped lines are deleted. Loose ends per artist, such as missing p
 - [ ] Design, Tablet page: draw an artist's Gallery, search, sorting and filters, empty pages, loading and errors, and landscape. Offered to the owner, no answer yet.
 - [ ] Try the site in Safari on an iPhone. The tests run in Chromium only.
 - [ ] Eduard Stiegel has no research file, because his list was lost. Make a new one before looking for more of his works.
+- [ ] Add Google sign-in that lets in only the owner's account, in the web app and the planned Android app. The owner decided on 2026-12-26 to build it later, not now.
 
 ## Ideas
 
 - More works by artists already in the app, up to 50 at a time. Good candidates that just missed the first 100 are noted for Church, Grimshaw, Turner and Klever.
 - More artists, and other kinds of art than painting.
-- Firebase for hosting, sign-in and a database, once a feature needs a backend, such as moving works to Gallery from the site itself. Until then GitHub Pages is enough.
+- Firebase for hosting and a database, once a feature needs a backend, such as moving works to Gallery from the site itself. Until then GitHub Pages is enough.
